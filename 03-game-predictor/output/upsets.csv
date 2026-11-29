@@ -14,6 +14,7 @@ d,winner,loser,score,home_won,p_winner,elo_gap,missed
 2026-10-29,MEM,POR,103-124,False,0.19,258,margin 21 | no pre-game signal: noise
 2026-10-30,WSH,CHA,95-79,True,0.198,327,margin 16 | no pre-game signal: noise
 2026-11-23,IND,OKC,125-120,True,0.198,286,margin 5 | both on B2B
+2026-11-28,MIL,OKC,119-111,True,0.198,309,margin 8 | no pre-game signal: noise
 2026-11-13,CHI,ATL,125-117,True,0.238,262,margin 8 | H2H favoured winner 75%
 2026-10-30,DAL,HOU,116-111,True,0.25,217,margin 5 | no pre-game signal: noise
 2026-10-30,GS,LAL,112-95,True,0.269,182,margin 17 | no pre-game signal: noise

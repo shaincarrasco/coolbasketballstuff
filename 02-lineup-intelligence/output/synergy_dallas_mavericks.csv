@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Cooper Flagg,Kyrie Irving,455,49.033,8.625,40.41
-Kyrie Irving,Moussa Cisse,455,47.2,6.792,40.41
-Cooper Flagg,Moussa Cisse,455,47.117,6.71,40.41
-Cooper Flagg,Zaccharie Risacher,455,46.324,5.917,40.41
-Kyrie Irving,Zaccharie Risacher,455,46.24,5.833,40.41
-Cooper Flagg,Dereck Lively II,455,46.204,5.796,40.41
-Kyrie Irving,Marcus Sasser,455,46.025,5.617,40.41
-Kyrie Irving,Dereck Lively II,455,45.912,5.504,40.41
-Kyrie Irving,Naji Marshall,455,45.381,4.973,40.41
-Cooper Flagg,Santi Aldama,455,45.249,4.841,40.41
-Kyrie Irving,Daniel Gafford,455,45.196,4.788,40.41
-Cooper Flagg,Naji Marshall,455,44.728,4.321,40.41
-Kyrie Irving,Santi Aldama,455,44.611,4.204,40.41
-P.J. Washington,Kyrie Irving,455,44.546,4.138,40.41
-Cooper Flagg,Marcus Sasser,455,44.504,4.096,40.41
-Kyrie Irving,Tobi Lawal,455,44.472,4.064,40.41
-Cooper Flagg,P.J. Washington,455,44.211,3.804,40.41
-Cooper Flagg,Daniel Gafford,455,44.004,3.596,40.41
-Kyrie Irving,Morez Johnson Jr.,455,43.647,3.239,40.41
-Kyrie Irving,Caleb Martin,455,43.629,3.221,40.41
-Cooper Flagg,Tobi Lawal,455,43.58,3.172,40.41
-Moussa Cisse,Dereck Lively II,455,43.396,2.989,40.41
-Naji Marshall,Moussa Cisse,455,43.38,2.973,40.41
-Zaccharie Risacher,Naji Marshall,455,43.285,2.878,40.41
-Cooper Flagg,Morez Johnson Jr.,455,43.265,2.857,40.41
-Kyrie Irving,Jett Howard,455,43.05,2.642,40.41
-Cooper Flagg,Jett Howard,455,43.018,2.61,40.41
-Cooper Flagg,Caleb Martin,455,42.864,2.457,40.41
-Kyrie Irving,Max Christie,455,42.842,2.435,40.41
-Naji Marshall,Dereck Lively II,455,42.816,2.409,40.41
-Marcus Sasser,Moussa Cisse,455,42.762,2.355,40.41
-Kyrie Irving,Sergio de Larrea,455,42.585,2.177,40.41
-Zaccharie Risacher,Moussa Cisse,455,42.558,2.151,40.41
-Zaccharie Risacher,Dereck Lively II,455,42.051,1.643,40.41
-Naji Marshall,Marcus Sasser,455,41.957,1.549,40.41
-Cooper Flagg,Max Christie,455,41.897,1.49,40.41
-Zaccharie Risacher,Marcus Sasser,455,41.825,1.417,40.41
-Cooper Flagg,Sergio de Larrea,455,41.809,1.402,40.41
-Naji Marshall,Santi Aldama,455,41.779,1.371,40.41
-Santi Aldama,Moussa Cisse,455,41.689,1.281,40.41
-Kyrie Irving,Walter Clayton Jr.,455,41.609,1.201,40.41
-Caleb Martin,Marcus Sasser,455,41.509,1.102,40.41
-Marcus Sasser,Dereck Lively II,455,41.472,1.065,40.41
-Naji Marshall,Tobi Lawal,455,41.458,1.051,40.41
-Santi Aldama,Dereck Lively II,455,41.276,0.869,40.41
-Daniel Gafford,Marcus Sasser,455,41.241,0.833,40.41
-Daniel Gafford,Dereck Lively II,455,41.225,0.817,40.41
-Daniel Gafford,Moussa Cisse,455,41.162,0.755,40.41
-Caleb Martin,Moussa Cisse,455,41.096,0.689,40.41
-Marcus Sasser,Tobi Lawal,455,41.095,0.687,40.41
-P.J. Washington,Naji Marshall,455,40.979,0.571,40.41
-Tobi Lawal,Dereck Lively II,455,40.971,0.564,40.41
-Daniel Gafford,Naji Marshall,455,40.96,0.553,40.41
-Caleb Martin,Dereck Lively II,455,40.952,0.545,40.41
-Morez Johnson Jr.,Dereck Lively II,455,40.706,0.299,40.41
-Naji Marshall,Jett Howard,455,40.637,0.23,40.41
-Zaccharie Risacher,Tobi Lawal,455,40.559,0.151,40.41
-Zaccharie Risacher,Daniel Gafford,455,40.471,0.064,40.41
-Naji Marshall,Morez Johnson Jr.,455,40.433,0.026,40.41
-Naji Marshall,Caleb Martin,455,40.377,-0.03,40.41
-Morez Johnson Jr.,Marcus Sasser,455,40.328,-0.08,40.41
-Morez Johnson Jr.,Moussa Cisse,455,40.273,-0.135,40.41
-P.J. Washington,Moussa Cisse,455,40.272,-0.135,40.41
-Zaccharie Risacher,Caleb Martin,455,40.262,-0.146,40.41
-P.J. Washington,Marcus Sasser,455,40.215,-0.192,40.41
-Daniel Gafford,Caleb Martin,455,40.161,-0.246,40.41
-Zaccharie Risacher,Santi Aldama,455,40.142,-0.265,40.41
-P.J. Washington,Dereck Lively II,455,40.041,-0.366,40.41
-Moussa Cisse,Tobi Lawal,455,40.02,-0.387,40.41
-Marcus Sasser,Santi Aldama,455,39.981,-0.427,40.41
-Caleb Martin,Tobi Lawal,455,39.929,-0.478,40.41
-Naji Marshall,Sergio de Larrea,455,39.882,-0.525,40.41
-Zaccharie Risacher,Morez Johnson Jr.,455,39.798,-0.609,40.41
-P.J. Washington,Zaccharie Risacher,455,39.639,-0.769,40.41
-Cooper Flagg,Walter Clayton Jr.,455,39.638,-0.77,40.41
-Daniel Gafford,Santi Aldama,455,39.635,-0.773,40.41
-Caleb Martin,Santi Aldama,455,39.569,-0.838,40.41
-Morez Johnson Jr.,Tobi Lawal,455,39.496,-0.912,40.41
-Santi Aldama,Tobi Lawal,455,39.43,-0.977,40.41
-Naji Marshall,Max Christie,455,39.345,-1.062,40.41
-Jett Howard,Dereck Lively II,455,39.297,-1.11,40.41
-Caleb Martin,Morez Johnson Jr.,455,39.173,-1.235,40.41
-Morez Johnson Jr.,Santi Aldama,455,39.124,-1.283,40.41
-Tobi Lawal,Jett Howard,455,39.08,-1.328,40.41
-Moussa Cisse,Jett Howard,455,38.917,-1.49,40.41
-Marcus Sasser,Sergio de Larrea,455,38.898,-1.51,40.41
-P.J. Washington,Tobi Lawal,455,38.895,-1.513,40.41
-P.J. Washington,Caleb Martin,455,38.869,-1.539,40.41
-Sergio de Larrea,Dereck Lively II,455,38.852,-1.555,40.41
-Marcus Sasser,Jett Howard,455,38.81,-1.598,40.41
-Zaccharie Risacher,Jett Howard,455,38.799,-1.608,40.41
-Daniel Gafford,Tobi Lawal,455,38.577,-1.831,40.41
-Zaccharie Risacher,Sergio de Larrea,455,38.489,-1.918,40.41
-Caleb Martin,Walter Clayton Jr.,455,38.477,-1.931,40.41
-Max Christie,Moussa Cisse,455,38.436,-1.972,40.41
-Walter Clayton Jr.,Moussa Cisse,455,38.431,-1.976,40.41
-P.J. Washington,Santi Aldama,455,38.42,-1.987,40.41
-Max Christie,Marcus Sasser,455,38.387,-2.02,40.41
-P.J. Washington,Daniel Gafford,455,38.379,-2.028,40.41
-Sergio de Larrea,Tobi Lawal,455,38.36,-2.048,40.41
-Walter Clayton Jr.,Marcus Sasser,455,38.323,-2.084,40.41
-Caleb Martin,Sergio de Larrea,455,38.299,-2.109,40.41
-P.J. Washington,Morez Johnson Jr.,455,38.192,-2.215,40.41
-Daniel Gafford,Jett Howard,455,38.177,-2.23,40.41
-Sergio de Larrea,Moussa Cisse,455,38.158,-2.25,40.41
-Max Christie,Dereck Lively II,455,38.133,-2.274,40.41
-Caleb Martin,Jett Howard,455,38.113,-2.294,40.41
-Daniel Gafford,Morez Johnson Jr.,455,38.102,-2.306,40.41
-Zaccharie Risacher,Walter Clayton Jr.,455,38.075,-2.333,40.41
-Morez Johnson Jr.,Jett Howard,455,38.014,-2.393,40.41
-Santi Aldama,Sergio de Larrea,455,37.765,-2.642,40.41
-Walter Clayton Jr.,Dereck Lively II,455,37.754,-2.654,40.41
-Zaccharie Risacher,Max Christie,455,37.729,-2.679,40.41
-Morez Johnson Jr.,Sergio de Larrea,455,37.718,-2.69,40.41
-Caleb Martin,Max Christie,455,37.695,-2.713,40.41
-Santi Aldama,Jett Howard,455,37.658,-2.75,40.41
-P.J. Washington,Jett Howard,455,37.61,-2.798,40.41
-Naji Marshall,Walter Clayton Jr.,455,37.599,-2.809,40.41
-Daniel Gafford,Sergio de Larrea,455,37.404,-3.003,40.41
-Max Christie,Tobi Lawal,455,37.388,-3.02,40.41
-Walter Clayton Jr.,Morez Johnson Jr.,455,37.376,-3.031,40.41
-Walter Clayton Jr.,Tobi Lawal,455,37.244,-3.163,40.41
-Daniel Gafford,Max Christie,455,37.233,-3.175,40.41
-Walter Clayton Jr.,Santi Aldama,455,37.072,-3.336,40.41
-Sergio de Larrea,Jett Howard,455,37.034,-3.374,40.41
-P.J. Washington,Sergio de Larrea,455,37.004,-3.404,40.41
-Morez Johnson Jr.,Max Christie,455,36.814,-3.593,40.41
-Max Christie,Santi Aldama,455,36.713,-3.695,40.41
-Daniel Gafford,Walter Clayton Jr.,455,36.687,-3.72,40.41
-P.J. Washington,Walter Clayton Jr.,455,36.45,-3.958,40.41
-P.J. Washington,Max Christie,455,36.269,-4.138,40.41
-Walter Clayton Jr.,Jett Howard,455,36.1,-4.308,40.41
-Walter Clayton Jr.,Sergio de Larrea,455,35.623,-4.784,40.41
-Max Christie,Sergio de Larrea,455,35.454,-4.954,40.41
-Max Christie,Jett Howard,455,35.446,-4.961,40.41
-Walter Clayton Jr.,Max Christie,455,35.44,-4.968,40.41
+Cooper Flagg,Kyrie Irving,455,48.791,8.196,40.59
+Kyrie Irving,Moussa Cisse,455,47.344,6.749,40.59
+Cooper Flagg,Moussa Cisse,455,46.989,6.395,40.59
+Cooper Flagg,Dereck Lively II,455,46.36,5.765,40.59
+Kyrie Irving,Dereck Lively II,455,46.319,5.724,40.59
+Kyrie Irving,Zaccharie Risacher,455,46.227,5.633,40.59
+Cooper Flagg,Zaccharie Risacher,455,46.209,5.614,40.59
+Kyrie Irving,Marcus Sasser,455,45.957,5.362,40.59
+Kyrie Irving,Naji Marshall,455,45.451,4.856,40.59
+Cooper Flagg,Santi Aldama,455,45.18,4.585,40.59
+Kyrie Irving,Santi Aldama,455,44.853,4.259,40.59
+Kyrie Irving,Daniel Gafford,455,44.847,4.252,40.59
+Kyrie Irving,Tobi Lawal,455,44.587,3.993,40.59
+Cooper Flagg,Marcus Sasser,455,44.563,3.968,40.59
+P.J. Washington,Kyrie Irving,455,44.562,3.967,40.59
+Cooper Flagg,Naji Marshall,455,44.409,3.814,40.59
+Cooper Flagg,P.J. Washington,455,44.102,3.508,40.59
+Kyrie Irving,Morez Johnson Jr.,455,43.994,3.399,40.59
+Moussa Cisse,Dereck Lively II,455,43.917,3.322,40.59
+Cooper Flagg,Tobi Lawal,455,43.701,3.106,40.59
+Cooper Flagg,Daniel Gafford,455,43.661,3.066,40.59
+Kyrie Irving,Caleb Martin,455,43.586,2.991,40.59
+Kyrie Irving,Jett Howard,455,43.485,2.89,40.59
+Cooper Flagg,Morez Johnson Jr.,455,43.368,2.773,40.59
+Cooper Flagg,Jett Howard,455,43.365,2.77,40.59
+Kyrie Irving,Max Christie,455,43.117,2.522,40.59
+Kyrie Irving,Sergio de Larrea,455,43.025,2.431,40.59
+Naji Marshall,Moussa Cisse,455,42.953,2.358,40.59
+Naji Marshall,Dereck Lively II,455,42.942,2.347,40.59
+Zaccharie Risacher,Naji Marshall,455,42.924,2.329,40.59
+Zaccharie Risacher,Dereck Lively II,455,42.868,2.273,40.59
+Cooper Flagg,Caleb Martin,455,42.841,2.246,40.59
+Zaccharie Risacher,Moussa Cisse,455,42.573,1.979,40.59
+Marcus Sasser,Moussa Cisse,455,42.302,1.707,40.59
+Cooper Flagg,Max Christie,455,42.079,1.484,40.59
+Santi Aldama,Dereck Lively II,455,42.048,1.454,40.59
+Cooper Flagg,Sergio de Larrea,455,42.031,1.437,40.59
+Tobi Lawal,Dereck Lively II,455,42.027,1.432,40.59
+Caleb Martin,Dereck Lively II,455,41.982,1.388,40.59
+Naji Marshall,Marcus Sasser,455,41.857,1.263,40.59
+Marcus Sasser,Dereck Lively II,455,41.821,1.226,40.59
+Kyrie Irving,Walter Clayton Jr.,455,41.757,1.162,40.59
+Caleb Martin,Marcus Sasser,455,41.753,1.158,40.59
+Naji Marshall,Santi Aldama,455,41.716,1.121,40.59
+Daniel Gafford,Dereck Lively II,455,41.607,1.013,40.59
+Zaccharie Risacher,Marcus Sasser,455,41.504,0.91,40.59
+Morez Johnson Jr.,Dereck Lively II,455,41.494,0.9,40.59
+Santi Aldama,Moussa Cisse,455,41.461,0.866,40.59
+Naji Marshall,Tobi Lawal,455,41.344,0.75,40.59
+Marcus Sasser,Tobi Lawal,455,41.02,0.425,40.59
+Caleb Martin,Moussa Cisse,455,41.016,0.422,40.59
+Zaccharie Risacher,Tobi Lawal,455,40.962,0.368,40.59
+Naji Marshall,Jett Howard,455,40.781,0.187,40.59
+Daniel Gafford,Moussa Cisse,455,40.772,0.177,40.59
+P.J. Washington,Dereck Lively II,455,40.739,0.144,40.59
+Jett Howard,Dereck Lively II,455,40.738,0.143,40.59
+P.J. Washington,Naji Marshall,455,40.591,-0.004,40.59
+Daniel Gafford,Marcus Sasser,455,40.575,-0.02,40.59
+Daniel Gafford,Naji Marshall,455,40.512,-0.083,40.59
+Zaccharie Risacher,Daniel Gafford,455,40.454,-0.141,40.59
+Naji Marshall,Morez Johnson Jr.,455,40.427,-0.168,40.59
+Zaccharie Risacher,Caleb Martin,455,40.369,-0.225,40.59
+Zaccharie Risacher,Santi Aldama,455,40.342,-0.253,40.59
+Morez Johnson Jr.,Marcus Sasser,455,40.308,-0.287,40.59
+Caleb Martin,Tobi Lawal,455,40.284,-0.311,40.59
+Naji Marshall,Caleb Martin,455,40.279,-0.315,40.59
+Zaccharie Risacher,Morez Johnson Jr.,455,40.221,-0.373,40.59
+Morez Johnson Jr.,Moussa Cisse,455,40.195,-0.399,40.59
+P.J. Washington,Moussa Cisse,455,40.111,-0.484,40.59
+Moussa Cisse,Tobi Lawal,455,40.053,-0.542,40.59
+Morez Johnson Jr.,Tobi Lawal,455,40.023,-0.571,40.59
+Daniel Gafford,Caleb Martin,455,40.013,-0.582,40.59
+Cooper Flagg,Walter Clayton Jr.,455,40.005,-0.59,40.59
+Marcus Sasser,Santi Aldama,455,39.975,-0.62,40.59
+Caleb Martin,Santi Aldama,455,39.957,-0.638,40.59
+Tobi Lawal,Jett Howard,455,39.952,-0.643,40.59
+P.J. Washington,Marcus Sasser,455,39.901,-0.694,40.59
+Sergio de Larrea,Dereck Lively II,455,39.886,-0.708,40.59
+Naji Marshall,Sergio de Larrea,455,39.883,-0.711,40.59
+P.J. Washington,Zaccharie Risacher,455,39.833,-0.762,40.59
+Santi Aldama,Tobi Lawal,455,39.832,-0.762,40.59
+Zaccharie Risacher,Jett Howard,455,39.505,-1.09,40.59
+Daniel Gafford,Santi Aldama,455,39.476,-1.119,40.59
+Caleb Martin,Morez Johnson Jr.,455,39.428,-1.167,40.59
+Morez Johnson Jr.,Santi Aldama,455,39.416,-1.179,40.59
+Naji Marshall,Max Christie,455,39.305,-1.29,40.59
+P.J. Washington,Tobi Lawal,455,39.198,-1.397,40.59
+Moussa Cisse,Jett Howard,455,39.195,-1.4,40.59
+P.J. Washington,Caleb Martin,455,39.134,-1.461,40.59
+Zaccharie Risacher,Sergio de Larrea,455,39.067,-1.528,40.59
+Sergio de Larrea,Tobi Lawal,455,39.043,-1.551,40.59
+Marcus Sasser,Sergio de Larrea,455,39.035,-1.56,40.59
+Max Christie,Dereck Lively II,455,39.007,-1.588,40.59
+Marcus Sasser,Jett Howard,455,39.0,-1.595,40.59
+Caleb Martin,Sergio de Larrea,455,38.998,-1.596,40.59
+Caleb Martin,Jett Howard,455,38.9,-1.695,40.59
+Morez Johnson Jr.,Jett Howard,455,38.808,-1.787,40.59
+Caleb Martin,Walter Clayton Jr.,455,38.692,-1.902,40.59
+Daniel Gafford,Tobi Lawal,455,38.687,-1.907,40.59
+P.J. Washington,Morez Johnson Jr.,455,38.495,-2.1,40.59
+P.J. Washington,Santi Aldama,455,38.492,-2.103,40.59
+Daniel Gafford,Jett Howard,455,38.405,-2.19,40.59
+Max Christie,Marcus Sasser,455,38.328,-2.267,40.59
+Santi Aldama,Jett Howard,455,38.314,-2.28,40.59
+P.J. Washington,Daniel Gafford,455,38.31,-2.285,40.59
+Max Christie,Moussa Cisse,455,38.304,-2.29,40.59
+Sergio de Larrea,Moussa Cisse,455,38.292,-2.302,40.59
+Santi Aldama,Sergio de Larrea,455,38.224,-2.371,40.59
+Walter Clayton Jr.,Marcus Sasser,455,38.222,-2.373,40.59
+Walter Clayton Jr.,Moussa Cisse,455,38.16,-2.435,40.59
+P.J. Washington,Jett Howard,455,38.132,-2.462,40.59
+Zaccharie Risacher,Walter Clayton Jr.,455,38.129,-2.466,40.59
+Daniel Gafford,Morez Johnson Jr.,455,38.115,-2.48,40.59
+Sergio de Larrea,Jett Howard,455,38.073,-2.522,40.59
+Walter Clayton Jr.,Dereck Lively II,455,38.064,-2.531,40.59
+Morez Johnson Jr.,Sergio de Larrea,455,38.062,-2.533,40.59
+Zaccharie Risacher,Max Christie,455,38.024,-2.571,40.59
+Caleb Martin,Max Christie,455,37.958,-2.637,40.59
+Max Christie,Tobi Lawal,455,37.808,-2.787,40.59
+Naji Marshall,Walter Clayton Jr.,455,37.533,-3.061,40.59
+Walter Clayton Jr.,Morez Johnson Jr.,455,37.52,-3.075,40.59
+Daniel Gafford,Sergio de Larrea,455,37.49,-3.105,40.59
+P.J. Washington,Sergio de Larrea,455,37.427,-3.167,40.59
+Walter Clayton Jr.,Tobi Lawal,455,37.402,-3.193,40.59
+Morez Johnson Jr.,Max Christie,455,37.287,-3.308,40.59
+Walter Clayton Jr.,Santi Aldama,455,37.158,-3.437,40.59
+Daniel Gafford,Max Christie,455,37.088,-3.506,40.59
+Max Christie,Santi Aldama,455,37.082,-3.513,40.59
+Walter Clayton Jr.,Jett Howard,455,36.464,-4.131,40.59
+Daniel Gafford,Walter Clayton Jr.,455,36.463,-4.132,40.59
+P.J. Washington,Max Christie,455,36.418,-4.176,40.59
+P.J. Washington,Walter Clayton Jr.,455,36.362,-4.233,40.59
+Max Christie,Jett Howard,455,36.183,-4.412,40.59
+Max Christie,Sergio de Larrea,455,36.173,-4.422,40.59
+Walter Clayton Jr.,Sergio de Larrea,455,35.599,-4.996,40.59
+Walter Clayton Jr.,Max Christie,455,35.572,-5.023,40.59
