@@ -29,6 +29,7 @@ d,winner,loser,score,home_won,p_winner,elo_gap,missed
 2026-11-16,PHX,DEN,105-117,False,0.324,132,margin 12 | no pre-game signal: noise
 2026-11-18,ATL,OKC,112-117,False,0.324,119,margin 5 | no pre-game signal: noise
 2026-11-27,ATL,BOS,86-87,False,0.324,80,margin 1 | winner hotter L10 (+0.2) | winner streak edge +3
+2026-11-29,ORL,DET,101-108,False,0.324,179,margin 7 | no pre-game signal: noise
 2026-10-27,NY,DET,111-97,True,0.33,193,margin 14 | no pre-game signal: noise
 2026-10-31,NO,ATL,121-99,True,0.33,202,margin 22 | no pre-game signal: noise
 2026-11-04,BKN,CHA,114-104,True,0.33,231,margin 10 | winner streak edge +3
@@ -38,6 +39,7 @@ d,winner,loser,score,home_won,p_winner,elo_gap,missed
 2026-11-22,WSH,ORL,116-96,True,0.33,194,margin 20 | no pre-game signal: noise
 2026-11-22,GS,BOS,88-87,True,0.33,227,margin 1 | favourite on B2B
 2026-11-23,CHI,CLE,122-108,True,0.33,177,margin 14 | no pre-game signal: noise
+2026-11-29,UTAH,PHX,112-105,True,0.33,259,margin 7 | no pre-game signal: noise
 2026-11-18,WSH,TOR,99-103,False,0.332,165,margin 4 | favourite on B2B
 2026-11-09,CHA,CLE,124-112,True,0.336,128,margin 12 | no pre-game signal: noise
 2026-11-16,MIA,HOU,128-110,True,0.336,130,margin 18 | favourite on B2B
