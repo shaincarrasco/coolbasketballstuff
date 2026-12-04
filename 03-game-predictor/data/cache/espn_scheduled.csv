@@ -1,7 +1,4 @@
 game_id,date,season,home_team,away_team,home_pts,away_pts,status,neutral,cup_final,home_name,away_name,season_type,tip_utc,espn_id
-E401910086,2026-12-03,2026-27,MIA,WSH,,,STATUS_SCHEDULED,False,False,Miami Heat,Washington Wizards,2,2026-12-04T00:30Z,401910086
-E401910087,2026-12-03,2026-27,CHI,CLE,,,STATUS_SCHEDULED,False,False,Chicago Bulls,Cleveland Cavaliers,2,2026-12-04T01:00Z,401910087
-E401910089,2026-12-03,2026-27,POR,UTAH,,,STATUS_SCHEDULED,False,False,Portland Trail Blazers,Utah Jazz,2,2026-12-04T03:00Z,401910089
 E401909450,2026-12-04,2026-27,ATL,PHI,,,STATUS_SCHEDULED,False,False,Atlanta Hawks,Philadelphia 76ers,2,2026-12-05T00:00Z,401909450
 E401909451,2026-12-04,2026-27,DAL,SA,,,STATUS_SCHEDULED,False,False,Dallas Mavericks,San Antonio Spurs,2,2026-12-05T02:30Z,401909451
 E401909452,2026-12-05,2026-27,DET,BOS,,,STATUS_SCHEDULED,False,False,Detroit Pistons,Boston Celtics,2,2026-12-06T00:30Z,401909452
