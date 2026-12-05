@@ -324,8 +324,8 @@ date,id,h,a,ph,eh,ea,ep,pick,rh,ra,eid,t,hp,ap,w,ok,drivers
 2026-12-03,E401910086,MIA,WSH,0.864,1645,1310,0.916,MIA,2,3,401910086,7:30 PM,125.0,121.0,MIA,True,Elo +335 ↑ | season win% +.32 ↑ | L10 margin +16.4 ↑
 2026-12-03,E401910089,POR,UTAH,0.864,1652,1345,0.903,POR,2,2,401910089,10:00 PM,118.0,109.0,POR,True,Elo +307 ↑ | season win% +.44 ↑ | Elo p(home) 90% ↑
 2026-12-03,E401910087,CHI,CLE,0.613,1450,1432,0.637,CHI,2,2,401910087,8:00 PM,104.0,116.0,CLE,False,L10 defence +6.4 pts ↑ | home/away split +.18 ↑ | L10 margin +8.3 ↑
-2026-12-04,E401909451,DAL,SA,0.269,1499,1704,0.327,SA,2,2,401909451,9:30 PM,,,,,Elo -205 ↓ | season win% -.21 ↓ | L10 margin -13.1 ↓
-2026-12-04,E401909450,ATL,PHI,0.527,1587,1633,0.549,ATL,2,2,401909450,7:00 PM,,,,,season win% -.16 ↓ | home/away split -.24 ↓ | L10 defence +5.5 pts ↑
+2026-12-04,E401909451,DAL,SA,0.269,1499,1704,0.327,SA,2,2,401909451,9:30 PM,122.0,129.0,SA,True,Elo -205 ↓ | season win% -.21 ↓ | L10 margin -13.1 ↓
+2026-12-04,E401909450,ATL,PHI,0.527,1587,1633,0.549,ATL,2,2,401909450,7:00 PM,107.0,98.0,ATL,True,season win% -.16 ↓ | home/away split -.24 ↓ | L10 defence +5.5 pts ↑
 2026-12-05,E401909453,POR,MEM,0.529,1656,1531,0.765,POR,2,3,401909453,10:00 PM,,,,,Elo +125 ↑ | L10 defence -0.7 pts ↓ | home/away split -.07 ↓
 2026-12-05,E401909452,DET,BOS,0.527,1652,1679,0.575,DET,3,3,401909452,7:30 PM,,,,,season win% +.03 ↑ | home/away split +.06 ↓ | Elo -28 ↑
 2026-12-06,E401937100,MIN,LAC,0.864,1668,1379,0.893,MIN,4,4,401937100,7:00 PM,,,,,Elo +288 ↑ | season win% +.50 ↑ | L10 margin +13.6 ↑
@@ -350,3 +350,11 @@ date,id,h,a,ph,eh,ea,ep,pick,rh,ra,eid,t,hp,ap,w,ok,drivers
 2026-12-10,E401937110,BKN,NO,0.527,1328,1339,0.598,BKN,3,3,401937110,7:30 PM,,,,,home/away split -.17 ↓ | L10 defence -6.8 pts ↓ | L10 margin -7.1 ↓
 2026-12-10,E401937112,MIL,TOR,0.527,1358,1442,0.495,MIL,4,3,401937112,8:00 PM,,,,,season win% -.16 ↓ | home/away split -.09 ↓ | L10 defence -6.2 pts ↓
 2026-12-10,E401937114,GS,DEN,0.527,1432,1530,0.474,GS,3,4,401937114,10:00 PM,,,,,Elo -98 ↓ | home/away split +.23 ↑ | L10 defence +4.6 pts ↑
+2026-12-12,E401910090,MEM,MIL,0.81,1531,1358,0.811,MEM,7,2,401910090,5:00 PM,,,,,Elo +173 ↑ | season win% +.43 ↑ | L10 defence +11.0 pts ↑
+2026-12-12,E401910095,PHX,MIN,0.33,1472,1668,0.34,MIN,2,2,401910095,9:00 PM,,,,,Elo -195 ↓ | season win% -.26 ↓ | home/away split -.30 ↓
+2026-12-12,E401910094,MIA,NY,0.613,1648,1520,0.768,MIA,2,2,401910094,8:30 PM,,,,,Elo +128 ↑ | L10 defence -5.7 pts ↓ | L10 margin +7.8 ↑
+2026-12-12,E401910092,PHI,ORL,0.599,1612,1552,0.691,PHI,7,2,401910092,7:30 PM,,,,,season win% +.25 ↑ | L10 defence -7.3 pts ↓ | L10 margin -2.3 ↓
+2026-12-12,E401910093,CLE,GS,0.599,1466,1432,0.659,CLE,2,2,401910093,8:00 PM,,,,,season win% -.07 ↓ | L10 margin +9.2 ↑ | L10 defence -7.8 pts ↓
+2026-12-12,E401910096,UTAH,DEN,0.462,1341,1530,0.348,DEN,2,2,401910096,9:30 PM,,,,,Elo -189 ↓ | season win% -.33 ↓ | L10 margin +2.4 ↑
+2026-12-12,E401910091,WSH,CHA,0.529,1308,1384,0.505,WSH,2,2,401910091,7:00 PM,,,,,L10 defence -9.8 pts ↓ | season win% +.07 ↑ | home/away split +.19 ↑
+2026-12-12,E401910097,POR,ATL,0.527,1656,1607,0.678,POR,7,7,401910097,10:00 PM,,,,,season win% +.05 ↑ | L10 defence -0.9 pts ↓ | home/away split +.03 ↓
