@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Jalen Slawson,Tyrese Haliburton,455,53.282,10.627,42.65
-Larry Nance Jr.,Tyrese Haliburton,455,52.163,9.509,42.65
-Braden Smith,Tyrese Haliburton,455,51.722,9.067,42.65
-Obi Toppin,Tyrese Haliburton,455,49.847,7.193,42.65
-Tyrese Haliburton,T.J. McConnell,455,49.575,6.921,42.65
-Tyrese Haliburton,Johnny Furphy,455,49.388,6.734,42.65
-Kelly Oubre Jr.,Tyrese Haliburton,455,48.894,6.24,42.65
-Pascal Siakam,Tyrese Haliburton,455,48.811,6.157,42.65
-Ivica Zubac,Tyrese Haliburton,455,48.673,6.019,42.65
-Jay Huff,Tyrese Haliburton,455,48.591,5.937,42.65
-Quenton Jackson,Tyrese Haliburton,455,48.247,5.593,42.65
-Jarace Walker,Tyrese Haliburton,455,47.71,5.056,42.65
-Jalen Slawson,Braden Smith,455,47.688,5.034,42.65
-Andrew Nembhard,Tyrese Haliburton,455,47.685,5.03,42.65
-Tyrese Haliburton,Kobe Brown,455,47.649,4.995,42.65
-Tyrese Haliburton,Ben Sheppard,455,47.397,4.743,42.65
-Larry Nance Jr.,Braden Smith,455,46.639,3.984,42.65
-Jalen Slawson,Larry Nance Jr.,455,46.482,3.828,42.65
-Obi Toppin,Braden Smith,455,46.043,3.388,42.65
-Aaron Nesmith,Tyrese Haliburton,455,46.04,3.385,42.65
-Obi Toppin,Jalen Slawson,455,46.008,3.354,42.65
-Braden Smith,T.J. McConnell,455,45.996,3.342,42.65
-Jalen Slawson,T.J. McConnell,455,45.955,3.301,42.65
-Larry Nance Jr.,T.J. McConnell,455,45.685,3.031,42.65
-Obi Toppin,Larry Nance Jr.,455,45.009,2.355,42.65
-Pascal Siakam,Jalen Slawson,455,44.586,1.931,42.65
-Braden Smith,Johnny Furphy,455,44.496,1.841,42.65
-Quenton Jackson,Braden Smith,455,44.456,1.802,42.65
-Quenton Jackson,Jalen Slawson,455,44.417,1.763,42.65
-Obi Toppin,T.J. McConnell,455,44.323,1.669,42.65
-Andrew Nembhard,Braden Smith,455,44.203,1.549,42.65
-Kelly Oubre Jr.,Braden Smith,455,44.014,1.36,42.65
-Pascal Siakam,Braden Smith,455,44.008,1.354,42.65
-Ivica Zubac,Braden Smith,455,44.001,1.347,42.65
-Andrew Nembhard,Larry Nance Jr.,455,43.945,1.291,42.65
-Pascal Siakam,Larry Nance Jr.,455,43.889,1.234,42.65
-Jalen Slawson,Johnny Furphy,455,43.723,1.069,42.65
-Andrew Nembhard,Jalen Slawson,455,43.672,1.017,42.65
-Quenton Jackson,Larry Nance Jr.,455,43.595,0.941,42.65
-Kelly Oubre Jr.,Jalen Slawson,455,43.584,0.93,42.65
-Pascal Siakam,Obi Toppin,455,43.555,0.901,42.65
-Quenton Jackson,T.J. McConnell,455,43.486,0.832,42.65
-Jalen Slawson,Jay Huff,455,43.472,0.818,42.65
-Jay Huff,Braden Smith,455,43.454,0.8,42.65
-Andrew Nembhard,T.J. McConnell,455,43.245,0.591,42.65
-Pascal Siakam,T.J. McConnell,455,43.058,0.404,42.65
-Kelly Oubre Jr.,T.J. McConnell,455,43.049,0.394,42.65
-Braden Smith,Kobe Brown,455,43.025,0.371,42.65
-Ivica Zubac,Jalen Slawson,455,43.004,0.35,42.65
-Jay Huff,T.J. McConnell,455,42.945,0.291,42.65
-T.J. McConnell,Johnny Furphy,455,42.855,0.201,42.65
-Kelly Oubre Jr.,Obi Toppin,455,42.855,0.201,42.65
-Andrew Nembhard,Obi Toppin,455,42.813,0.159,42.65
-Braden Smith,Ben Sheppard,455,42.784,0.129,42.65
-Obi Toppin,Jay Huff,455,42.782,0.128,42.65
-Obi Toppin,Johnny Furphy,455,42.726,0.072,42.65
-Larry Nance Jr.,Johnny Furphy,455,42.726,0.071,42.65
-Kelly Oubre Jr.,Larry Nance Jr.,455,42.717,0.063,42.65
-Jarace Walker,Braden Smith,455,42.675,0.02,42.65
-Quenton Jackson,Obi Toppin,455,42.625,-0.03,42.65
-T.J. McConnell,Ben Sheppard,455,42.614,-0.04,42.65
-Ivica Zubac,Obi Toppin,455,42.547,-0.107,42.65
-Jay Huff,Larry Nance Jr.,455,42.512,-0.142,42.65
-T.J. McConnell,Kobe Brown,455,42.485,-0.169,42.65
-Pascal Siakam,Jay Huff,455,42.441,-0.213,42.65
-Jarace Walker,Jalen Slawson,455,42.405,-0.249,42.65
-Ivica Zubac,Larry Nance Jr.,455,42.365,-0.289,42.65
-Andrew Nembhard,Ivica Zubac,455,42.34,-0.315,42.65
-Pascal Siakam,Kelly Oubre Jr.,455,42.204,-0.451,42.65
-Ivica Zubac,T.J. McConnell,455,42.038,-0.617,42.65
-Pascal Siakam,Andrew Nembhard,455,42.016,-0.639,42.65
-Andrew Nembhard,Quenton Jackson,455,41.858,-0.797,42.65
-Aaron Nesmith,Braden Smith,455,41.838,-0.816,42.65
-Jalen Slawson,Ben Sheppard,455,41.824,-0.83,42.65
-Obi Toppin,Kobe Brown,455,41.812,-0.843,42.65
-Pascal Siakam,Ivica Zubac,455,41.802,-0.852,42.65
-Andrew Nembhard,Johnny Furphy,455,41.75,-0.904,42.65
-Obi Toppin,Ben Sheppard,455,41.704,-0.95,42.65
-Jalen Slawson,Kobe Brown,455,41.692,-0.963,42.65
-Pascal Siakam,Quenton Jackson,455,41.652,-1.003,42.65
-Jarace Walker,T.J. McConnell,455,41.628,-1.026,42.65
-Jarace Walker,Larry Nance Jr.,455,41.608,-1.046,42.65
-Andrew Nembhard,Kelly Oubre Jr.,455,41.574,-1.08,42.65
-Larry Nance Jr.,Ben Sheppard,455,41.552,-1.102,42.65
-Andrew Nembhard,Jay Huff,455,41.441,-1.214,42.65
-Pascal Siakam,Johnny Furphy,455,41.399,-1.255,42.65
-Larry Nance Jr.,Kobe Brown,455,41.395,-1.259,42.65
-Obi Toppin,Jarace Walker,455,41.337,-1.318,42.65
-Quenton Jackson,Johnny Furphy,455,41.333,-1.321,42.65
-Andrew Nembhard,Kobe Brown,455,41.301,-1.353,42.65
-Quenton Jackson,Ivica Zubac,455,41.201,-1.453,42.65
-Pascal Siakam,Jarace Walker,455,41.038,-1.616,42.65
-Aaron Nesmith,T.J. McConnell,455,41.036,-1.618,42.65
-Quenton Jackson,Jay Huff,455,40.902,-1.752,42.65
-Kelly Oubre Jr.,Quenton Jackson,455,40.819,-1.835,42.65
-Pascal Siakam,Kobe Brown,455,40.784,-1.87,42.65
-Andrew Nembhard,Ben Sheppard,455,40.781,-1.873,42.65
-Pascal Siakam,Ben Sheppard,455,40.682,-1.973,42.65
-Kelly Oubre Jr.,Johnny Furphy,455,40.649,-2.005,42.65
-Quenton Jackson,Kobe Brown,455,40.494,-2.16,42.65
-Andrew Nembhard,Jarace Walker,455,40.407,-2.247,42.65
-Jay Huff,Johnny Furphy,455,40.374,-2.28,42.65
-Quenton Jackson,Ben Sheppard,455,40.358,-2.296,42.65
-Aaron Nesmith,Larry Nance Jr.,455,40.306,-2.348,42.65
-Kelly Oubre Jr.,Ivica Zubac,455,40.252,-2.402,42.65
-Aaron Nesmith,Obi Toppin,455,40.25,-2.405,42.65
-Ivica Zubac,Johnny Furphy,455,40.165,-2.489,42.65
-Aaron Nesmith,Jalen Slawson,455,40.162,-2.492,42.65
-Kelly Oubre Jr.,Jay Huff,455,40.035,-2.619,42.65
-Ivica Zubac,Jay Huff,455,39.939,-2.715,42.65
-Pascal Siakam,Aaron Nesmith,455,39.914,-2.74,42.65
-Ben Sheppard,Johnny Furphy,455,39.822,-2.832,42.65
-Kelly Oubre Jr.,Kobe Brown,455,39.755,-2.899,42.65
-Quenton Jackson,Jarace Walker,455,39.737,-2.917,42.65
-Ivica Zubac,Ben Sheppard,455,39.733,-2.921,42.65
-Kobe Brown,Johnny Furphy,455,39.705,-2.949,42.65
-Andrew Nembhard,Aaron Nesmith,455,39.653,-3.002,42.65
-Jarace Walker,Johnny Furphy,455,39.558,-3.097,42.65
-Kelly Oubre Jr.,Ben Sheppard,455,39.532,-3.123,42.65
-Ivica Zubac,Kobe Brown,455,39.374,-3.281,42.65
-Jay Huff,Ben Sheppard,455,39.249,-3.405,42.65
-Kobe Brown,Ben Sheppard,455,39.145,-3.509,42.65
-Kelly Oubre Jr.,Jarace Walker,455,39.13,-3.525,42.65
-Jay Huff,Kobe Brown,455,39.127,-3.527,42.65
-Aaron Nesmith,Quenton Jackson,455,39.073,-3.581,42.65
-Jarace Walker,Ben Sheppard,455,38.736,-3.918,42.65
-Jarace Walker,Jay Huff,455,38.72,-3.934,42.65
-Jarace Walker,Kobe Brown,455,38.713,-3.941,42.65
-Ivica Zubac,Jarace Walker,455,38.683,-3.971,42.65
-Aaron Nesmith,Johnny Furphy,455,38.362,-4.292,42.65
-Aaron Nesmith,Ivica Zubac,455,38.288,-4.367,42.65
-Aaron Nesmith,Kobe Brown,455,37.904,-4.75,42.65
-Aaron Nesmith,Kelly Oubre Jr.,455,37.8,-4.854,42.65
-Aaron Nesmith,Ben Sheppard,455,37.669,-4.986,42.65
-Aaron Nesmith,Jay Huff,455,37.426,-5.228,42.65
-Aaron Nesmith,Jarace Walker,455,37.124,-5.531,42.65
+Jalen Slawson,Tyrese Haliburton,455,52.29,10.094,42.2
+Larry Nance Jr.,Tyrese Haliburton,455,51.514,9.318,42.2
+Braden Smith,Tyrese Haliburton,455,50.683,8.488,42.2
+Obi Toppin,Tyrese Haliburton,455,49.432,7.237,42.2
+Tyrese Haliburton,T.J. McConnell,455,48.71,6.515,42.2
+Pascal Siakam,Tyrese Haliburton,455,48.622,6.426,42.2
+Ivica Zubac,Tyrese Haliburton,455,48.489,6.294,42.2
+Tyrese Haliburton,Johnny Furphy,455,48.415,6.219,42.2
+Kelly Oubre Jr.,Tyrese Haliburton,455,48.255,6.059,42.2
+Jay Huff,Tyrese Haliburton,455,47.421,5.226,42.2
+Quenton Jackson,Tyrese Haliburton,455,47.263,5.068,42.2
+Jarace Walker,Tyrese Haliburton,455,46.855,4.66,42.2
+Andrew Nembhard,Tyrese Haliburton,455,46.692,4.496,42.2
+Jalen Slawson,Braden Smith,455,46.683,4.488,42.2
+Tyrese Haliburton,Kobe Brown,455,46.552,4.357,42.2
+Jalen Slawson,Larry Nance Jr.,455,46.261,4.066,42.2
+Tyrese Haliburton,Ben Sheppard,455,45.993,3.797,42.2
+Larry Nance Jr.,Braden Smith,455,45.86,3.665,42.2
+Obi Toppin,Jalen Slawson,455,45.586,3.391,42.2
+Obi Toppin,Braden Smith,455,45.119,2.923,42.2
+Jalen Slawson,T.J. McConnell,455,45.076,2.88,42.2
+Braden Smith,T.J. McConnell,455,45.01,2.814,42.2
+Larry Nance Jr.,T.J. McConnell,455,45.003,2.808,42.2
+Aaron Nesmith,Tyrese Haliburton,455,44.94,2.745,42.2
+Obi Toppin,Larry Nance Jr.,455,44.877,2.681,42.2
+Pascal Siakam,Jalen Slawson,455,44.279,2.084,42.2
+Pascal Siakam,Larry Nance Jr.,455,43.872,1.677,42.2
+Quenton Jackson,Jalen Slawson,455,43.843,1.647,42.2
+Pascal Siakam,Obi Toppin,455,43.606,1.411,42.2
+Pascal Siakam,Braden Smith,455,43.586,1.39,42.2
+Ivica Zubac,Braden Smith,455,43.567,1.371,42.2
+Obi Toppin,T.J. McConnell,455,43.528,1.333,42.2
+Ivica Zubac,Jalen Slawson,455,43.481,1.286,42.2
+Braden Smith,Johnny Furphy,455,43.481,1.286,42.2
+Jalen Slawson,Johnny Furphy,455,43.415,1.22,42.2
+Kelly Oubre Jr.,Jalen Slawson,455,43.409,1.213,42.2
+Kelly Oubre Jr.,Braden Smith,455,43.322,1.126,42.2
+Andrew Nembhard,Larry Nance Jr.,455,43.302,1.107,42.2
+Quenton Jackson,Braden Smith,455,43.262,1.067,42.2
+Andrew Nembhard,Braden Smith,455,43.243,1.047,42.2
+Quenton Jackson,Larry Nance Jr.,455,43.185,0.99,42.2
+Jalen Slawson,Jay Huff,455,42.959,0.764,42.2
+Ivica Zubac,Larry Nance Jr.,455,42.911,0.715,42.2
+Andrew Nembhard,Jalen Slawson,455,42.838,0.642,42.2
+Ivica Zubac,Obi Toppin,455,42.78,0.584,42.2
+Kelly Oubre Jr.,Larry Nance Jr.,455,42.768,0.573,42.2
+Kelly Oubre Jr.,Obi Toppin,455,42.72,0.524,42.2
+Larry Nance Jr.,Johnny Furphy,455,42.64,0.445,42.2
+Quenton Jackson,T.J. McConnell,455,42.574,0.379,42.2
+Kelly Oubre Jr.,T.J. McConnell,455,42.556,0.361,42.2
+Pascal Siakam,T.J. McConnell,455,42.518,0.323,42.2
+Obi Toppin,Johnny Furphy,455,42.502,0.306,42.2
+Obi Toppin,Jay Huff,455,42.417,0.222,42.2
+Jay Huff,Braden Smith,455,42.376,0.181,42.2
+Jay Huff,Larry Nance Jr.,455,42.33,0.135,42.2
+Andrew Nembhard,T.J. McConnell,455,42.316,0.121,42.2
+Pascal Siakam,Kelly Oubre Jr.,455,42.259,0.063,42.2
+Jarace Walker,Jalen Slawson,455,42.21,0.014,42.2
+Quenton Jackson,Obi Toppin,455,42.169,-0.026,42.2
+Andrew Nembhard,Obi Toppin,455,42.133,-0.063,42.2
+Jarace Walker,Braden Smith,455,42.117,-0.079,42.2
+Pascal Siakam,Jay Huff,455,42.109,-0.086,42.2
+Pascal Siakam,Ivica Zubac,455,42.105,-0.09,42.2
+Andrew Nembhard,Ivica Zubac,455,41.999,-0.197,42.2
+T.J. McConnell,Johnny Furphy,455,41.914,-0.282,42.2
+Jay Huff,T.J. McConnell,455,41.848,-0.348,42.2
+Braden Smith,Kobe Brown,455,41.821,-0.374,42.2
+Pascal Siakam,Andrew Nembhard,455,41.771,-0.424,42.2
+T.J. McConnell,Kobe Brown,455,41.731,-0.464,42.2
+T.J. McConnell,Ben Sheppard,455,41.626,-0.569,42.2
+Jarace Walker,Larry Nance Jr.,455,41.574,-0.621,42.2
+Ivica Zubac,T.J. McConnell,455,41.574,-0.621,42.2
+Braden Smith,Ben Sheppard,455,41.528,-0.668,42.2
+Obi Toppin,Kobe Brown,455,41.456,-0.74,42.2
+Pascal Siakam,Quenton Jackson,455,41.401,-0.794,42.2
+Obi Toppin,Ben Sheppard,455,41.217,-0.978,42.2
+Obi Toppin,Jarace Walker,455,41.211,-0.985,42.2
+Jalen Slawson,Ben Sheppard,455,41.203,-0.993,42.2
+Jarace Walker,T.J. McConnell,455,41.196,-0.999,42.2
+Jalen Slawson,Kobe Brown,455,41.194,-1.001,42.2
+Quenton Jackson,Ivica Zubac,455,41.163,-1.032,42.2
+Pascal Siakam,Johnny Furphy,455,41.157,-1.039,42.2
+Pascal Siakam,Jarace Walker,455,41.09,-1.106,42.2
+Andrew Nembhard,Kelly Oubre Jr.,455,40.978,-1.218,42.2
+Andrew Nembhard,Quenton Jackson,455,40.948,-1.247,42.2
+Andrew Nembhard,Johnny Furphy,455,40.929,-1.267,42.2
+Larry Nance Jr.,Kobe Brown,455,40.922,-1.274,42.2
+Aaron Nesmith,Braden Smith,455,40.896,-1.3,42.2
+Kelly Oubre Jr.,Ivica Zubac,455,40.808,-1.388,42.2
+Larry Nance Jr.,Ben Sheppard,455,40.804,-1.391,42.2
+Ivica Zubac,Johnny Furphy,455,40.685,-1.511,42.2
+Quenton Jackson,Johnny Furphy,455,40.657,-1.539,42.2
+Kelly Oubre Jr.,Johnny Furphy,455,40.631,-1.564,42.2
+Andrew Nembhard,Jay Huff,455,40.56,-1.635,42.2
+Pascal Siakam,Kobe Brown,455,40.54,-1.656,42.2
+Kelly Oubre Jr.,Quenton Jackson,455,40.528,-1.668,42.2
+Andrew Nembhard,Kobe Brown,455,40.487,-1.709,42.2
+Aaron Nesmith,T.J. McConnell,455,40.459,-1.737,42.2
+Quenton Jackson,Jay Huff,455,40.351,-1.844,42.2
+Ivica Zubac,Jay Huff,455,40.349,-1.847,42.2
+Jay Huff,Johnny Furphy,455,40.329,-1.866,42.2
+Pascal Siakam,Ben Sheppard,455,40.272,-1.924,42.2
+Aaron Nesmith,Larry Nance Jr.,455,39.999,-2.197,42.2
+Aaron Nesmith,Obi Toppin,455,39.979,-2.216,42.2
+Kelly Oubre Jr.,Jay Huff,455,39.946,-2.25,42.2
+Aaron Nesmith,Jalen Slawson,455,39.86,-2.335,42.2
+Andrew Nembhard,Ben Sheppard,455,39.86,-2.335,42.2
+Pascal Siakam,Aaron Nesmith,455,39.856,-2.34,42.2
+Ivica Zubac,Ben Sheppard,455,39.801,-2.394,42.2
+Andrew Nembhard,Jarace Walker,455,39.8,-2.396,42.2
+Quenton Jackson,Kobe Brown,455,39.789,-2.406,42.2
+Quenton Jackson,Ben Sheppard,455,39.567,-2.629,42.2
+Ivica Zubac,Kobe Brown,455,39.514,-2.682,42.2
+Kobe Brown,Johnny Furphy,455,39.477,-2.718,42.2
+Kelly Oubre Jr.,Kobe Brown,455,39.475,-2.721,42.2
+Jarace Walker,Johnny Furphy,455,39.467,-2.728,42.2
+Quenton Jackson,Jarace Walker,455,39.443,-2.752,42.2
+Ben Sheppard,Johnny Furphy,455,39.244,-2.951,42.2
+Kelly Oubre Jr.,Jarace Walker,455,39.228,-2.968,42.2
+Ivica Zubac,Jarace Walker,455,39.214,-2.982,42.2
+Kelly Oubre Jr.,Ben Sheppard,455,39.097,-3.099,42.2
+Andrew Nembhard,Aaron Nesmith,455,39.018,-3.178,42.2
+Jay Huff,Kobe Brown,455,38.786,-3.409,42.2
+Jay Huff,Ben Sheppard,455,38.763,-3.433,42.2
+Jarace Walker,Jay Huff,455,38.695,-3.5,42.2
+Aaron Nesmith,Quenton Jackson,455,38.563,-3.632,42.2
+Aaron Nesmith,Ivica Zubac,455,38.52,-3.676,42.2
+Jarace Walker,Kobe Brown,455,38.442,-3.753,42.2
+Kobe Brown,Ben Sheppard,455,38.43,-3.765,42.2
+Jarace Walker,Ben Sheppard,455,38.286,-3.91,42.2
+Aaron Nesmith,Johnny Furphy,455,38.201,-3.995,42.2
+Aaron Nesmith,Kelly Oubre Jr.,455,37.701,-4.495,42.2
+Aaron Nesmith,Kobe Brown,455,37.396,-4.799,42.2
+Aaron Nesmith,Jay Huff,455,37.186,-5.009,42.2
+Aaron Nesmith,Ben Sheppard,455,36.977,-5.219,42.2
+Aaron Nesmith,Jarace Walker,455,36.912,-5.283,42.2

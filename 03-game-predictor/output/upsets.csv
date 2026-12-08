@@ -13,6 +13,7 @@ d,winner,loser,score,home_won,p_winner,elo_gap,missed
 2026-11-17,UTAH,LAC,107-132,False,0.18,270,margin 25 | no pre-game signal: noise
 2026-11-18,UTAH,LAL,97-109,False,0.18,463,margin 12 | both on B2B
 2026-12-02,IND,ATL,119-127,False,0.18,256,margin 8 | both on B2B
+2026-12-06,WSH,NY,112-115,False,0.18,212,margin 3 | no pre-game signal: noise
 2026-10-28,MIA,ATL,117-129,False,0.19,188,margin 12 | H2H favoured winner 75%
 2026-10-29,MEM,POR,103-124,False,0.19,258,margin 21 | no pre-game signal: noise
 2026-12-01,LAC,PHX,94-104,False,0.19,169,margin 10 | no pre-game signal: noise
