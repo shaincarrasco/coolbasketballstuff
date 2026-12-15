@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Dru Smith,Keshad Johnson,455,55.4,10.898,44.5
-Giannis Antetokounmpo,Keshad Johnson,455,55.079,10.576,44.5
-Bam Adebayo,Dru Smith,455,54.8,10.297,44.5
-Bam Adebayo,Giannis Antetokounmpo,455,54.506,10.004,44.5
-Davion Mitchell,Bam Adebayo,455,54.157,9.655,44.5
-Davion Mitchell,Keshad Johnson,455,53.458,8.955,44.5
-Bam Adebayo,Keshad Johnson,455,53.186,8.683,44.5
-Giannis Antetokounmpo,Simone Fontecchio,455,52.569,8.066,44.5
-Giannis Antetokounmpo,Dru Smith,455,52.555,8.053,44.5
-Giannis Antetokounmpo,Vladislav Goldin,455,52.477,7.975,44.5
-Giannis Antetokounmpo,Myron Gardner,455,52.31,7.807,44.5
-Davion Mitchell,Dru Smith,455,52.131,7.629,44.5
-Simone Fontecchio,Dru Smith,455,51.965,7.462,44.5
-Myron Gardner,Dru Smith,455,51.898,7.395,44.5
-Giannis Antetokounmpo,Pelle Larsson,455,51.516,7.013,44.5
-Davion Mitchell,Giannis Antetokounmpo,455,51.149,6.646,44.5
-Bam Adebayo,Simone Fontecchio,455,51.059,6.557,44.5
-Dru Smith,Vladislav Goldin,455,50.914,6.411,44.5
-Bam Adebayo,Myron Gardner,455,50.882,6.379,44.5
-Giannis Antetokounmpo,Andrew Wiggins,455,50.824,6.322,44.5
-Bam Adebayo,Pelle Larsson,455,50.779,6.276,44.5
-Giannis Antetokounmpo,Tim Hardaway Jr.,455,50.656,6.154,44.5
-Giannis Antetokounmpo,Nikola Jovic,455,50.604,6.102,44.5
-Bam Adebayo,Vladislav Goldin,455,50.52,6.017,44.5
-Pelle Larsson,Dru Smith,455,50.457,5.954,44.5
-Giannis Antetokounmpo,Ryan Conwell,455,50.431,5.928,44.5
-Davion Mitchell,Myron Gardner,455,50.325,5.822,44.5
-Myron Gardner,Keshad Johnson,455,50.314,5.811,44.5
-Giannis Antetokounmpo,Bobby Portis,455,50.094,5.591,44.5
-Giannis Antetokounmpo,Klay Thompson,455,50.056,5.554,44.5
-Simone Fontecchio,Keshad Johnson,455,49.662,5.159,44.5
-Andrew Wiggins,Dru Smith,455,49.634,5.132,44.5
-Bam Adebayo,Andrew Wiggins,455,49.614,5.112,44.5
-Davion Mitchell,Simone Fontecchio,455,49.595,5.093,44.5
-Keshad Johnson,Vladislav Goldin,455,49.528,5.026,44.5
-Giannis Antetokounmpo,Nick Richards,455,49.527,5.024,44.5
-Bam Adebayo,Nikola Jovic,455,49.44,4.938,44.5
-Ryan Conwell,Dru Smith,455,49.413,4.91,44.5
-Bam Adebayo,Ryan Conwell,455,49.376,4.874,44.5
-Pelle Larsson,Keshad Johnson,455,49.372,4.87,44.5
-Tim Hardaway Jr.,Dru Smith,455,49.22,4.718,44.5
-Bobby Portis,Dru Smith,455,49.188,4.686,44.5
-Bam Adebayo,Tim Hardaway Jr.,455,49.144,4.642,44.5
-Bam Adebayo,Bobby Portis,455,49.076,4.573,44.5
-Nikola Jovic,Dru Smith,455,48.631,4.128,44.5
-Davion Mitchell,Pelle Larsson,455,48.383,3.881,44.5
-Bam Adebayo,Klay Thompson,455,48.293,3.791,44.5
-Andrew Wiggins,Keshad Johnson,455,48.235,3.733,44.5
-Davion Mitchell,Vladislav Goldin,455,48.069,3.566,44.5
-Klay Thompson,Dru Smith,455,47.923,3.421,44.5
-Nikola Jovic,Keshad Johnson,455,47.845,3.343,44.5
-Bobby Portis,Keshad Johnson,455,47.776,3.274,44.5
-Dru Smith,Nick Richards,455,47.725,3.223,44.5
-Ryan Conwell,Keshad Johnson,455,47.697,3.194,44.5
-Bam Adebayo,Nick Richards,455,47.619,3.116,44.5
-Tim Hardaway Jr.,Keshad Johnson,455,47.372,2.869,44.5
-Davion Mitchell,Andrew Wiggins,455,47.118,2.616,44.5
-Davion Mitchell,Ryan Conwell,455,46.875,2.373,44.5
-Davion Mitchell,Bobby Portis,455,46.837,2.335,44.5
-Myron Gardner,Simone Fontecchio,455,46.809,2.306,44.5
-Klay Thompson,Keshad Johnson,455,46.753,2.25,44.5
-Davion Mitchell,Tim Hardaway Jr.,455,46.628,2.126,44.5
-Pelle Larsson,Myron Gardner,455,46.074,1.572,44.5
-Davion Mitchell,Nikola Jovic,455,46.065,1.563,44.5
-Nick Richards,Keshad Johnson,455,46.062,1.559,44.5
-Pelle Larsson,Simone Fontecchio,455,45.919,1.417,44.5
-Davion Mitchell,Klay Thompson,455,45.875,1.373,44.5
-Myron Gardner,Vladislav Goldin,455,45.867,1.365,44.5
-Simone Fontecchio,Vladislav Goldin,455,45.836,1.334,44.5
-Davion Mitchell,Nick Richards,455,45.542,1.039,44.5
-Pelle Larsson,Vladislav Goldin,455,44.984,0.481,44.5
-Andrew Wiggins,Myron Gardner,455,44.672,0.169,44.5
-Bobby Portis,Myron Gardner,455,44.58,0.078,44.5
-Andrew Wiggins,Simone Fontecchio,455,44.452,-0.051,44.5
-Ryan Conwell,Myron Gardner,455,44.225,-0.278,44.5
-Myron Gardner,Tim Hardaway Jr.,455,44.125,-0.378,44.5
-Nikola Jovic,Myron Gardner,455,44.091,-0.411,44.5
-Bobby Portis,Simone Fontecchio,455,44.069,-0.434,44.5
-Andrew Wiggins,Pelle Larsson,455,43.746,-0.757,44.5
-Nikola Jovic,Vladislav Goldin,455,43.714,-0.788,44.5
-Pelle Larsson,Bobby Portis,455,43.681,-0.821,44.5
-Andrew Wiggins,Vladislav Goldin,455,43.656,-0.846,44.5
-Ryan Conwell,Simone Fontecchio,455,43.593,-0.909,44.5
-Tim Hardaway Jr.,Simone Fontecchio,455,43.535,-0.967,44.5
-Bobby Portis,Vladislav Goldin,455,43.523,-0.979,44.5
-Klay Thompson,Myron Gardner,455,43.454,-1.048,44.5
-Nikola Jovic,Simone Fontecchio,455,43.447,-1.055,44.5
-Pelle Larsson,Ryan Conwell,455,43.186,-1.316,44.5
-Pelle Larsson,Nikola Jovic,455,43.177,-1.325,44.5
-Klay Thompson,Simone Fontecchio,455,42.984,-1.518,44.5
-Pelle Larsson,Tim Hardaway Jr.,455,42.952,-1.551,44.5
-Tim Hardaway Jr.,Vladislav Goldin,455,42.796,-1.706,44.5
-Nick Richards,Vladislav Goldin,455,42.792,-1.71,44.5
-Ryan Conwell,Vladislav Goldin,455,42.737,-1.765,44.5
-Myron Gardner,Nick Richards,455,42.677,-1.825,44.5
-Klay Thompson,Pelle Larsson,455,42.646,-1.857,44.5
-Simone Fontecchio,Nick Richards,455,42.288,-2.214,44.5
-Klay Thompson,Vladislav Goldin,455,42.218,-2.284,44.5
-Pelle Larsson,Nick Richards,455,41.958,-2.544,44.5
-Andrew Wiggins,Bobby Portis,455,41.958,-2.545,44.5
-Andrew Wiggins,Ryan Conwell,455,41.638,-2.865,44.5
-Bobby Portis,Nikola Jovic,455,41.635,-2.867,44.5
-Andrew Wiggins,Nikola Jovic,455,41.612,-2.89,44.5
-Andrew Wiggins,Tim Hardaway Jr.,455,41.487,-3.015,44.5
-Bobby Portis,Ryan Conwell,455,41.239,-3.263,44.5
-Klay Thompson,Bobby Portis,455,41.156,-3.346,44.5
-Bobby Portis,Tim Hardaway Jr.,455,41.122,-3.381,44.5
-Nikola Jovic,Nick Richards,455,41.105,-3.398,44.5
-Nikola Jovic,Tim Hardaway Jr.,455,40.955,-3.548,44.5
-Andrew Wiggins,Klay Thompson,455,40.895,-3.608,44.5
-Ryan Conwell,Nikola Jovic,455,40.829,-3.673,44.5
-Ryan Conwell,Tim Hardaway Jr.,455,40.767,-3.735,44.5
-Andrew Wiggins,Nick Richards,455,40.636,-3.866,44.5
-Klay Thompson,Ryan Conwell,455,40.302,-4.201,44.5
-Klay Thompson,Tim Hardaway Jr.,455,40.254,-4.248,44.5
-Bobby Portis,Nick Richards,455,40.244,-4.258,44.5
-Klay Thompson,Nikola Jovic,455,40.183,-4.319,44.5
-Tim Hardaway Jr.,Nick Richards,455,39.973,-4.529,44.5
-Ryan Conwell,Nick Richards,455,39.731,-4.772,44.5
-Klay Thompson,Nick Richards,455,39.58,-4.922,44.5
-Dru Smith,Tre Donaldson,455,33.568,-10.934,44.5
-Giannis Antetokounmpo,Tre Donaldson,455,32.62,-11.883,44.5
-Davion Mitchell,Tre Donaldson,455,32.073,-12.429,44.5
-Bam Adebayo,Tre Donaldson,455,30.316,-14.187,44.5
-Keshad Johnson,Tre Donaldson,455,29.846,-14.656,44.5
-Myron Gardner,Tre Donaldson,455,29.67,-14.832,44.5
-Pelle Larsson,Tre Donaldson,455,28.948,-15.555,44.5
-Simone Fontecchio,Tre Donaldson,455,28.24,-16.262,44.5
-Tre Donaldson,Vladislav Goldin,455,27.839,-16.664,44.5
-Ryan Conwell,Tre Donaldson,455,27.559,-16.943,44.5
-Andrew Wiggins,Tre Donaldson,455,27.445,-17.057,44.5
-Nikola Jovic,Tre Donaldson,455,27.143,-17.359,44.5
-Bobby Portis,Tre Donaldson,455,27.093,-17.409,44.5
-Klay Thompson,Tre Donaldson,455,26.864,-17.639,44.5
-Tim Hardaway Jr.,Tre Donaldson,455,26.851,-17.651,44.5
-Nick Richards,Tre Donaldson,455,26.299,-18.204,44.5
+Giannis Antetokounmpo,Keshad Johnson,455,55.71,11.278,44.43
+Bam Adebayo,Giannis Antetokounmpo,455,55.247,10.815,44.43
+Dru Smith,Keshad Johnson,455,54.722,10.29,44.43
+Bam Adebayo,Dru Smith,455,54.684,10.252,44.43
+Davion Mitchell,Bam Adebayo,455,54.503,10.071,44.43
+Bam Adebayo,Keshad Johnson,455,54.045,9.613,44.43
+Davion Mitchell,Keshad Johnson,455,53.992,9.56,44.43
+Giannis Antetokounmpo,Simone Fontecchio,455,53.172,8.74,44.43
+Giannis Antetokounmpo,Dru Smith,455,52.845,8.413,44.43
+Giannis Antetokounmpo,Vladislav Goldin,455,52.591,8.159,44.43
+Giannis Antetokounmpo,Myron Gardner,455,52.454,8.022,44.43
+Davion Mitchell,Dru Smith,455,52.251,7.819,44.43
+Bam Adebayo,Simone Fontecchio,455,51.86,7.428,44.43
+Davion Mitchell,Giannis Antetokounmpo,455,51.715,7.283,44.43
+Giannis Antetokounmpo,Pelle Larsson,455,51.624,7.192,44.43
+Bam Adebayo,Myron Gardner,455,51.322,6.89,44.43
+Giannis Antetokounmpo,Andrew Wiggins,455,51.216,6.784,44.43
+Giannis Antetokounmpo,Tim Hardaway Jr.,455,51.207,6.775,44.43
+Simone Fontecchio,Dru Smith,455,51.145,6.713,44.43
+Giannis Antetokounmpo,Nikola Jovic,455,51.059,6.627,44.43
+Giannis Antetokounmpo,Bobby Portis,455,51.047,6.615,44.43
+Bam Adebayo,Vladislav Goldin,455,50.983,6.551,44.43
+Davion Mitchell,Myron Gardner,455,50.89,6.458,44.43
+Giannis Antetokounmpo,Klay Thompson,455,50.71,6.278,44.43
+Myron Gardner,Dru Smith,455,50.621,6.189,44.43
+Bam Adebayo,Pelle Larsson,455,50.608,6.176,44.43
+Myron Gardner,Keshad Johnson,455,50.586,6.154,44.43
+Davion Mitchell,Simone Fontecchio,455,50.467,6.035,44.43
+Bam Adebayo,Andrew Wiggins,455,50.169,5.737,44.43
+Giannis Antetokounmpo,Ryan Conwell,455,50.154,5.722,44.43
+Simone Fontecchio,Keshad Johnson,455,50.129,5.697,44.43
+Bam Adebayo,Bobby Portis,455,49.914,5.482,44.43
+Keshad Johnson,Vladislav Goldin,455,49.862,5.43,44.43
+Giannis Antetokounmpo,Nick Richards,455,49.771,5.339,44.43
+Bam Adebayo,Nikola Jovic,455,49.749,5.317,44.43
+Bam Adebayo,Tim Hardaway Jr.,455,49.655,5.223,44.43
+Dru Smith,Vladislav Goldin,455,49.518,5.086,44.43
+Pelle Larsson,Dru Smith,455,49.473,5.041,44.43
+Pelle Larsson,Keshad Johnson,455,49.219,4.787,44.43
+Bam Adebayo,Ryan Conwell,455,49.207,4.775,44.43
+Davion Mitchell,Vladislav Goldin,455,49.158,4.726,44.43
+Davion Mitchell,Pelle Larsson,455,49.053,4.621,44.43
+Bam Adebayo,Klay Thompson,455,48.946,4.514,44.43
+Andrew Wiggins,Dru Smith,455,48.811,4.379,44.43
+Bobby Portis,Dru Smith,455,48.775,4.344,44.43
+Tim Hardaway Jr.,Dru Smith,455,48.379,3.947,44.43
+Andrew Wiggins,Keshad Johnson,455,48.3,3.868,44.43
+Bam Adebayo,Nick Richards,455,48.236,3.804,44.43
+Bobby Portis,Keshad Johnson,455,48.234,3.802,44.43
+Ryan Conwell,Dru Smith,455,48.035,3.603,44.43
+Nikola Jovic,Dru Smith,455,47.891,3.459,44.43
+Davion Mitchell,Andrew Wiggins,455,47.883,3.451,44.43
+Nikola Jovic,Keshad Johnson,455,47.684,3.252,44.43
+Klay Thompson,Dru Smith,455,47.623,3.191,44.43
+Tim Hardaway Jr.,Keshad Johnson,455,47.61,3.178,44.43
+Davion Mitchell,Bobby Portis,455,47.574,3.142,44.43
+Davion Mitchell,Tim Hardaway Jr.,455,47.426,2.994,44.43
+Ryan Conwell,Keshad Johnson,455,47.262,2.83,44.43
+Davion Mitchell,Ryan Conwell,455,47.199,2.767,44.43
+Klay Thompson,Keshad Johnson,455,47.135,2.703,44.43
+Davion Mitchell,Klay Thompson,455,47.104,2.672,44.43
+Myron Gardner,Simone Fontecchio,455,47.02,2.588,44.43
+Davion Mitchell,Nikola Jovic,455,46.87,2.438,44.43
+Dru Smith,Nick Richards,455,46.802,2.37,44.43
+Davion Mitchell,Nick Richards,455,46.211,1.779,44.43
+Nick Richards,Keshad Johnson,455,46.196,1.764,44.43
+Myron Gardner,Vladislav Goldin,455,45.906,1.474,44.43
+Simone Fontecchio,Vladislav Goldin,455,45.861,1.429,44.43
+Pelle Larsson,Myron Gardner,455,45.688,1.256,44.43
+Pelle Larsson,Simone Fontecchio,455,45.628,1.196,44.43
+Bobby Portis,Myron Gardner,455,44.921,0.489,44.43
+Pelle Larsson,Vladislav Goldin,455,44.672,0.24,44.43
+Andrew Wiggins,Myron Gardner,455,44.604,0.172,44.43
+Bobby Portis,Simone Fontecchio,455,44.594,0.162,44.43
+Andrew Wiggins,Simone Fontecchio,455,44.432,0.0,44.43
+Myron Gardner,Tim Hardaway Jr.,455,44.128,-0.304,44.43
+Nikola Jovic,Myron Gardner,455,44.03,-0.402,44.43
+Tim Hardaway Jr.,Simone Fontecchio,455,43.936,-0.496,44.43
+Klay Thompson,Myron Gardner,455,43.886,-0.546,44.43
+Nikola Jovic,Simone Fontecchio,455,43.754,-0.678,44.43
+Klay Thompson,Simone Fontecchio,455,43.642,-0.79,44.43
+Ryan Conwell,Myron Gardner,455,43.582,-0.85,44.43
+Bobby Portis,Vladislav Goldin,455,43.58,-0.852,44.43
+Nikola Jovic,Vladislav Goldin,455,43.449,-0.983,44.43
+Pelle Larsson,Bobby Portis,455,43.428,-1.004,44.43
+Andrew Wiggins,Vladislav Goldin,455,43.411,-1.021,44.43
+Andrew Wiggins,Pelle Larsson,455,43.133,-1.299,44.43
+Ryan Conwell,Simone Fontecchio,455,43.042,-1.39,44.43
+Tim Hardaway Jr.,Vladislav Goldin,455,42.829,-1.603,44.43
+Myron Gardner,Nick Richards,455,42.738,-1.694,44.43
+Pelle Larsson,Tim Hardaway Jr.,455,42.55,-1.882,44.43
+Pelle Larsson,Nikola Jovic,455,42.534,-1.898,44.43
+Nick Richards,Vladislav Goldin,455,42.534,-1.898,44.43
+Klay Thompson,Vladislav Goldin,455,42.464,-1.968,44.43
+Simone Fontecchio,Nick Richards,455,42.422,-2.01,44.43
+Klay Thompson,Pelle Larsson,455,42.415,-2.017,44.43
+Andrew Wiggins,Bobby Portis,455,42.203,-2.229,44.43
+Ryan Conwell,Vladislav Goldin,455,42.188,-2.244,44.43
+Pelle Larsson,Ryan Conwell,455,42.162,-2.27,44.43
+Bobby Portis,Nikola Jovic,455,41.919,-2.513,44.43
+Klay Thompson,Bobby Portis,455,41.711,-2.721,44.43
+Bobby Portis,Tim Hardaway Jr.,455,41.651,-2.781,44.43
+Pelle Larsson,Nick Richards,455,41.616,-2.816,44.43
+Andrew Wiggins,Nikola Jovic,455,41.501,-2.931,44.43
+Andrew Wiggins,Tim Hardaway Jr.,455,41.404,-3.028,44.43
+Andrew Wiggins,Klay Thompson,455,41.193,-3.239,44.43
+Nikola Jovic,Tim Hardaway Jr.,455,41.051,-3.381,44.43
+Bobby Portis,Ryan Conwell,455,40.978,-3.454,44.43
+Andrew Wiggins,Ryan Conwell,455,40.894,-3.538,44.43
+Nikola Jovic,Nick Richards,455,40.861,-3.571,44.43
+Klay Thompson,Tim Hardaway Jr.,455,40.814,-3.618,44.43
+Klay Thompson,Nikola Jovic,455,40.669,-3.763,44.43
+Bobby Portis,Nick Richards,455,40.394,-4.038,44.43
+Andrew Wiggins,Nick Richards,455,40.323,-4.109,44.43
+Ryan Conwell,Tim Hardaway Jr.,455,40.169,-4.263,44.43
+Ryan Conwell,Nikola Jovic,455,40.125,-4.307,44.43
+Tim Hardaway Jr.,Nick Richards,455,39.886,-4.546,44.43
+Klay Thompson,Ryan Conwell,455,39.878,-4.554,44.43
+Klay Thompson,Nick Richards,455,39.802,-4.63,44.43
+Ryan Conwell,Nick Richards,455,39.086,-5.346,44.43
+Giannis Antetokounmpo,Tre Donaldson,455,32.17,-12.262,44.43
+Dru Smith,Tre Donaldson,455,31.509,-12.923,44.43
+Davion Mitchell,Tre Donaldson,455,31.35,-13.082,44.43
+Bam Adebayo,Tre Donaldson,455,29.322,-15.11,44.43
+Keshad Johnson,Tre Donaldson,455,28.869,-15.563,44.43
+Myron Gardner,Tre Donaldson,455,28.366,-16.066,44.43
+Pelle Larsson,Tre Donaldson,455,27.427,-17.005,44.43
+Simone Fontecchio,Tre Donaldson,455,27.14,-17.292,44.43
+Tre Donaldson,Vladislav Goldin,455,26.803,-17.629,44.43
+Andrew Wiggins,Tre Donaldson,455,26.394,-18.038,44.43
+Ryan Conwell,Tre Donaldson,455,26.25,-18.182,44.43
+Bobby Portis,Tre Donaldson,455,26.1,-18.332,44.43
+Klay Thompson,Tre Donaldson,455,26.052,-18.38,44.43
+Tim Hardaway Jr.,Tre Donaldson,455,26.004,-18.428,44.43
+Nikola Jovic,Tre Donaldson,455,25.851,-18.581,44.43
+Nick Richards,Tre Donaldson,455,25.357,-19.075,44.43
