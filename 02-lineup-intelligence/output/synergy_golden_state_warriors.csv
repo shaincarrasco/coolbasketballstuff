@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Stephen Curry,Al Horford,455,52.374,9.639,42.74
-Stephen Curry,Gary Payton II,455,52.168,9.433,42.74
-Charles Bassey,Stephen Curry,455,51.54,8.805,42.74
-De'Anthony Melton,Stephen Curry,455,51.426,8.691,42.74
-Brandin Podziemski,Stephen Curry,455,51.265,8.53,42.74
-Stephen Curry,Moses Moody,455,50.819,8.084,42.74
-Stephen Curry,Brandon Williams,455,50.693,7.958,42.74
-Gui Santos,Stephen Curry,455,50.547,7.812,42.74
-Stephen Curry,Kristaps Porzingis,455,49.834,7.099,42.74
-Yaxel Lendeborg,Stephen Curry,455,49.74,7.005,42.74
-Georges Niang,Stephen Curry,455,49.615,6.88,42.74
-Will Richard,Stephen Curry,455,49.419,6.684,42.74
-Stephen Curry,Graham Ike,455,49.351,6.616,42.74
-Stephen Curry,LJ Cryer,455,48.596,5.861,42.74
-Stephen Curry,Malevy Leons,455,48.418,5.682,42.74
-Draymond Green,Stephen Curry,455,46.225,3.49,42.74
-Al Horford,Gary Payton II,455,45.003,2.268,42.74
-Brandin Podziemski,Gary Payton II,455,44.959,2.224,42.74
-De'Anthony Melton,Gary Payton II,455,44.628,1.893,42.74
-Gary Payton II,Brandon Williams,455,44.488,1.753,42.74
-Gary Payton II,Moses Moody,455,44.408,1.673,42.74
-Brandin Podziemski,Al Horford,455,44.381,1.645,42.74
-Charles Bassey,Al Horford,455,44.186,1.451,42.74
-Charles Bassey,Gary Payton II,455,44.086,1.351,42.74
-Brandin Podziemski,Brandon Williams,455,44.078,1.342,42.74
-De'Anthony Melton,Al Horford,455,44.07,1.335,42.74
-Gui Santos,Gary Payton II,455,44.018,1.283,42.74
-Brandin Podziemski,De'Anthony Melton,455,43.983,1.248,42.74
-Brandon Williams,Moses Moody,455,43.954,1.219,42.74
-Brandin Podziemski,Charles Bassey,455,43.873,1.138,42.74
-Brandin Podziemski,Moses Moody,455,43.842,1.107,42.74
-Al Horford,Brandon Williams,455,43.822,1.087,42.74
-Gui Santos,Al Horford,455,43.761,1.026,42.74
-Al Horford,Moses Moody,455,43.723,0.988,42.74
-Charles Bassey,Moses Moody,455,43.667,0.932,42.74
-De'Anthony Melton,Moses Moody,455,43.524,0.788,42.74
-De'Anthony Melton,Brandon Williams,455,43.484,0.749,42.74
-De'Anthony Melton,Charles Bassey,455,43.459,0.724,42.74
-Gary Payton II,Graham Ike,455,43.404,0.669,42.74
-Brandin Podziemski,Gui Santos,455,43.384,0.649,42.74
-Charles Bassey,Brandon Williams,455,43.307,0.572,42.74
-Al Horford,Kristaps Porzingis,455,43.267,0.531,42.74
-Gui Santos,Brandon Williams,455,43.222,0.487,42.74
-Gui Santos,Charles Bassey,455,43.195,0.46,42.74
-De'Anthony Melton,Gui Santos,455,43.115,0.38,42.74
-Gui Santos,Moses Moody,455,43.025,0.289,42.74
-Al Horford,Graham Ike,455,43.017,0.282,42.74
-Charles Bassey,Kristaps Porzingis,455,42.94,0.204,42.74
-Georges Niang,Gary Payton II,455,42.935,0.199,42.74
-Georges Niang,Al Horford,455,42.906,0.17,42.74
-Gary Payton II,LJ Cryer,455,42.715,-0.02,42.74
-Gary Payton II,Kristaps Porzingis,455,42.69,-0.045,42.74
-Georges Niang,Brandon Williams,455,42.69,-0.045,42.74
-Brandin Podziemski,Georges Niang,455,42.68,-0.056,42.74
-Kristaps Porzingis,Moses Moody,455,42.671,-0.064,42.74
-Brandin Podziemski,Kristaps Porzingis,455,42.653,-0.082,42.74
-Brandon Williams,LJ Cryer,455,42.637,-0.098,42.74
-Charles Bassey,Graham Ike,455,42.626,-0.109,42.74
-Yaxel Lendeborg,Gary Payton II,455,42.605,-0.131,42.74
-Brandon Williams,Graham Ike,455,42.567,-0.169,42.74
-Brandin Podziemski,LJ Cryer,455,42.516,-0.219,42.74
-Charles Bassey,LJ Cryer,455,42.485,-0.25,42.74
-Brandin Podziemski,Graham Ike,455,42.463,-0.272,42.74
-Al Horford,LJ Cryer,455,42.393,-0.342,42.74
-Georges Niang,Charles Bassey,455,42.374,-0.361,42.74
-Yaxel Lendeborg,Al Horford,455,42.352,-0.384,42.74
-De'Anthony Melton,Graham Ike,455,42.342,-0.393,42.74
-Brandon Williams,Kristaps Porzingis,455,42.306,-0.43,42.74
-Graham Ike,Moses Moody,455,42.269,-0.467,42.74
-Will Richard,Gary Payton II,455,42.258,-0.477,42.74
-Yaxel Lendeborg,Brandin Podziemski,455,42.148,-0.588,42.74
-Yaxel Lendeborg,Brandon Williams,455,42.137,-0.598,42.74
-Gui Santos,Graham Ike,455,42.126,-0.61,42.74
-De'Anthony Melton,Kristaps Porzingis,455,42.111,-0.624,42.74
-Georges Niang,Moses Moody,455,42.092,-0.643,42.74
-De'Anthony Melton,Georges Niang,455,42.089,-0.646,42.74
-Yaxel Lendeborg,Moses Moody,455,42.04,-0.695,42.74
-Georges Niang,Gui Santos,455,41.973,-0.762,42.74
-De'Anthony Melton,LJ Cryer,455,41.947,-0.788,42.74
-Gui Santos,Kristaps Porzingis,455,41.876,-0.859,42.74
-Yaxel Lendeborg,Charles Bassey,455,41.859,-0.876,42.74
-LJ Cryer,Moses Moody,455,41.856,-0.879,42.74
-Georges Niang,Graham Ike,455,41.675,-1.06,42.74
-Graham Ike,Kristaps Porzingis,455,41.664,-1.072,42.74
-Brandin Podziemski,Will Richard,455,41.65,-1.086,42.74
-Yaxel Lendeborg,Gui Santos,455,41.626,-1.109,42.74
-Yaxel Lendeborg,De'Anthony Melton,455,41.588,-1.147,42.74
-Will Richard,Al Horford,455,41.567,-1.169,42.74
-Gui Santos,LJ Cryer,455,41.563,-1.172,42.74
-Georges Niang,LJ Cryer,455,41.446,-1.289,42.74
-Will Richard,Brandon Williams,455,41.391,-1.344,42.74
-Yaxel Lendeborg,Kristaps Porzingis,455,41.345,-1.39,42.74
-Al Horford,Malevy Leons,455,41.298,-1.437,42.74
-Will Richard,Moses Moody,455,41.279,-1.456,42.74
-Yaxel Lendeborg,Graham Ike,455,41.273,-1.462,42.74
-Gary Payton II,Malevy Leons,455,41.249,-1.487,42.74
-Georges Niang,Kristaps Porzingis,455,41.225,-1.51,42.74
-Yaxel Lendeborg,LJ Cryer,455,41.152,-1.584,42.74
-De'Anthony Melton,Will Richard,455,41.046,-1.689,42.74
-Gui Santos,Will Richard,455,40.984,-1.751,42.74
-Yaxel Lendeborg,Georges Niang,455,40.975,-1.76,42.74
-Brandin Podziemski,Malevy Leons,455,40.887,-1.848,42.74
-Charles Bassey,Will Richard,455,40.841,-1.894,42.74
-LJ Cryer,Kristaps Porzingis,455,40.826,-1.909,42.74
-LJ Cryer,Graham Ike,455,40.696,-2.04,42.74
-De'Anthony Melton,Malevy Leons,455,40.508,-2.227,42.74
-Draymond Green,Gary Payton II,455,40.507,-2.228,42.74
-Will Richard,Graham Ike,455,40.466,-2.269,42.74
-Charles Bassey,Malevy Leons,455,40.439,-2.296,42.74
-Brandon Williams,Malevy Leons,455,40.41,-2.326,42.74
-Malevy Leons,Moses Moody,455,40.407,-2.328,42.74
-Georges Niang,Will Richard,455,40.305,-2.43,42.74
-Gui Santos,Malevy Leons,455,40.262,-2.473,42.74
-Will Richard,LJ Cryer,455,39.778,-2.957,42.74
-Graham Ike,Malevy Leons,455,39.747,-2.988,42.74
-Malevy Leons,Kristaps Porzingis,455,39.569,-3.166,42.74
-Yaxel Lendeborg,Will Richard,455,39.495,-3.24,42.74
-Georges Niang,Malevy Leons,455,39.442,-3.293,42.74
-Draymond Green,Moses Moody,455,39.342,-3.394,42.74
-Brandin Podziemski,Draymond Green,455,39.338,-3.397,42.74
-Draymond Green,Al Horford,455,39.307,-3.429,42.74
-Will Richard,Malevy Leons,455,39.286,-3.449,42.74
-Yaxel Lendeborg,Malevy Leons,455,39.178,-3.557,42.74
-De'Anthony Melton,Draymond Green,455,39.175,-3.56,42.74
-Will Richard,Kristaps Porzingis,455,39.154,-3.582,42.74
-Draymond Green,Gui Santos,455,39.129,-3.607,42.74
-LJ Cryer,Malevy Leons,455,38.959,-3.776,42.74
-Draymond Green,Charles Bassey,455,38.956,-3.779,42.74
-Draymond Green,Brandon Williams,455,38.75,-3.985,42.74
-Draymond Green,Graham Ike,455,38.622,-4.113,42.74
-Draymond Green,Georges Niang,455,38.528,-4.208,42.74
-Draymond Green,Will Richard,455,38.527,-4.208,42.74
-Draymond Green,LJ Cryer,455,38.409,-4.326,42.74
-Draymond Green,Kristaps Porzingis,455,37.755,-4.98,42.74
-Yaxel Lendeborg,Draymond Green,455,37.67,-5.065,42.74
-Draymond Green,Malevy Leons,455,37.632,-5.103,42.74
+Stephen Curry,Al Horford,455,51.713,9.471,42.24
+Stephen Curry,Gary Payton II,455,51.067,8.826,42.24
+Charles Bassey,Stephen Curry,455,50.726,8.484,42.24
+Brandin Podziemski,Stephen Curry,455,50.558,8.316,42.24
+De'Anthony Melton,Stephen Curry,455,50.495,8.254,42.24
+Stephen Curry,Moses Moody,455,50.193,7.952,42.24
+Gui Santos,Stephen Curry,455,49.963,7.721,42.24
+Stephen Curry,Brandon Williams,455,49.891,7.65,42.24
+Stephen Curry,Kristaps Porzingis,455,49.159,6.917,42.24
+Georges Niang,Stephen Curry,455,48.907,6.665,42.24
+Yaxel Lendeborg,Stephen Curry,455,48.886,6.645,42.24
+Stephen Curry,Graham Ike,455,48.681,6.44,42.24
+Will Richard,Stephen Curry,455,48.496,6.255,42.24
+Stephen Curry,Malevy Leons,455,47.741,5.499,42.24
+Stephen Curry,LJ Cryer,455,47.711,5.47,42.24
+Draymond Green,Stephen Curry,455,46.132,3.89,42.24
+Al Horford,Gary Payton II,455,44.388,2.146,42.24
+Gary Payton II,Brandon Williams,455,44.23,1.988,42.24
+Brandin Podziemski,Gary Payton II,455,44.13,1.889,42.24
+Brandin Podziemski,Brandon Williams,455,43.918,1.676,42.24
+Brandon Williams,Moses Moody,455,43.915,1.674,42.24
+Al Horford,Brandon Williams,455,43.777,1.535,42.24
+Gary Payton II,Moses Moody,455,43.743,1.501,42.24
+Brandin Podziemski,Al Horford,455,43.698,1.457,42.24
+Charles Bassey,Al Horford,455,43.577,1.336,42.24
+De'Anthony Melton,Gary Payton II,455,43.552,1.31,42.24
+Gui Santos,Gary Payton II,455,43.485,1.243,42.24
+Gui Santos,Al Horford,455,43.434,1.192,42.24
+De'Anthony Melton,Al Horford,455,43.328,1.087,42.24
+Al Horford,Moses Moody,455,43.315,1.074,42.24
+Charles Bassey,Gary Payton II,455,43.292,1.05,42.24
+Gui Santos,Brandon Williams,455,43.28,1.039,42.24
+Brandin Podziemski,Moses Moody,455,43.259,1.017,42.24
+Charles Bassey,Moses Moody,455,43.174,0.932,42.24
+Brandin Podziemski,De'Anthony Melton,455,43.074,0.833,42.24
+De'Anthony Melton,Brandon Williams,455,43.047,0.805,42.24
+Brandin Podziemski,Charles Bassey,455,42.993,0.751,42.24
+Brandin Podziemski,Gui Santos,455,42.951,0.709,42.24
+Al Horford,Kristaps Porzingis,455,42.897,0.655,42.24
+Gui Santos,Moses Moody,455,42.872,0.631,42.24
+Gary Payton II,Graham Ike,455,42.794,0.553,42.24
+Kristaps Porzingis,Moses Moody,455,42.784,0.543,42.24
+Charles Bassey,Brandon Williams,455,42.735,0.493,42.24
+Al Horford,Graham Ike,455,42.707,0.465,42.24
+De'Anthony Melton,Moses Moody,455,42.679,0.437,42.24
+Gui Santos,Charles Bassey,455,42.538,0.297,42.24
+Georges Niang,Brandon Williams,455,42.53,0.288,42.24
+De'Anthony Melton,Charles Bassey,455,42.497,0.256,42.24
+Brandon Williams,Graham Ike,455,42.475,0.233,42.24
+Georges Niang,Al Horford,455,42.439,0.198,42.24
+Brandon Williams,Kristaps Porzingis,455,42.369,0.128,42.24
+De'Anthony Melton,Gui Santos,455,42.347,0.105,42.24
+Georges Niang,Gary Payton II,455,42.314,0.072,42.24
+Gary Payton II,Kristaps Porzingis,455,42.276,0.034,42.24
+Brandin Podziemski,Kristaps Porzingis,455,42.221,-0.021,42.24
+Brandon Williams,LJ Cryer,455,42.183,-0.059,42.24
+Graham Ike,Moses Moody,455,42.123,-0.119,42.24
+Brandin Podziemski,Georges Niang,455,42.078,-0.164,42.24
+Charles Bassey,Kristaps Porzingis,455,42.052,-0.19,42.24
+Charles Bassey,Graham Ike,455,41.986,-0.255,42.24
+Brandin Podziemski,Graham Ike,455,41.983,-0.258,42.24
+Gui Santos,Graham Ike,455,41.941,-0.3,42.24
+Gui Santos,Kristaps Porzingis,455,41.824,-0.418,42.24
+Georges Niang,Moses Moody,455,41.81,-0.432,42.24
+Gary Payton II,LJ Cryer,455,41.788,-0.454,42.24
+Georges Niang,Gui Santos,455,41.785,-0.456,42.24
+Yaxel Lendeborg,Brandon Williams,455,41.712,-0.529,42.24
+Georges Niang,Charles Bassey,455,41.696,-0.546,42.24
+Yaxel Lendeborg,Gary Payton II,455,41.679,-0.563,42.24
+Brandin Podziemski,LJ Cryer,455,41.663,-0.579,42.24
+Graham Ike,Kristaps Porzingis,455,41.643,-0.598,42.24
+Yaxel Lendeborg,Al Horford,455,41.6,-0.642,42.24
+De'Anthony Melton,Graham Ike,455,41.583,-0.659,42.24
+Will Richard,Gary Payton II,455,41.541,-0.7,42.24
+Charles Bassey,LJ Cryer,455,41.529,-0.713,42.24
+Al Horford,LJ Cryer,455,41.512,-0.729,42.24
+Yaxel Lendeborg,Moses Moody,455,41.424,-0.818,42.24
+De'Anthony Melton,Kristaps Porzingis,455,41.386,-0.855,42.24
+Yaxel Lendeborg,Brandin Podziemski,455,41.353,-0.888,42.24
+Will Richard,Brandon Williams,455,41.319,-0.923,42.24
+Georges Niang,Graham Ike,455,41.309,-0.933,42.24
+Al Horford,Malevy Leons,455,41.305,-0.937,42.24
+De'Anthony Melton,Georges Niang,455,41.276,-0.965,42.24
+Will Richard,Al Horford,455,41.261,-0.981,42.24
+LJ Cryer,Moses Moody,455,41.122,-1.119,42.24
+Gui Santos,LJ Cryer,455,41.11,-1.132,42.24
+Brandin Podziemski,Will Richard,455,41.062,-1.18,42.24
+Yaxel Lendeborg,Gui Santos,455,41.007,-1.234,42.24
+Georges Niang,Kristaps Porzingis,455,40.936,-1.306,42.24
+Will Richard,Moses Moody,455,40.848,-1.394,42.24
+Gary Payton II,Malevy Leons,455,40.778,-1.464,42.24
+De'Anthony Melton,LJ Cryer,455,40.763,-1.479,42.24
+Gui Santos,Will Richard,455,40.678,-1.563,42.24
+Yaxel Lendeborg,Kristaps Porzingis,455,40.622,-1.62,42.24
+Yaxel Lendeborg,Charles Bassey,455,40.592,-1.65,42.24
+Brandon Williams,Malevy Leons,455,40.586,-1.656,42.24
+Brandin Podziemski,Malevy Leons,455,40.569,-1.673,42.24
+Charles Bassey,Will Richard,455,40.521,-1.72,42.24
+Yaxel Lendeborg,Graham Ike,455,40.502,-1.74,42.24
+Georges Niang,LJ Cryer,455,40.487,-1.755,42.24
+Yaxel Lendeborg,De'Anthony Melton,455,40.479,-1.763,42.24
+LJ Cryer,Kristaps Porzingis,455,40.436,-1.805,42.24
+Malevy Leons,Moses Moody,455,40.362,-1.879,42.24
+Yaxel Lendeborg,Georges Niang,455,40.359,-1.882,42.24
+Gui Santos,Malevy Leons,455,40.304,-1.938,42.24
+De'Anthony Melton,Will Richard,455,40.285,-1.957,42.24
+Will Richard,Graham Ike,455,40.2,-2.041,42.24
+LJ Cryer,Graham Ike,455,40.195,-2.047,42.24
+Charles Bassey,Malevy Leons,455,40.183,-2.058,42.24
+Yaxel Lendeborg,LJ Cryer,455,40.094,-2.147,42.24
+Draymond Green,Gary Payton II,455,39.958,-2.283,42.24
+Graham Ike,Malevy Leons,455,39.864,-2.378,42.24
+De'Anthony Melton,Malevy Leons,455,39.855,-2.387,42.24
+Georges Niang,Will Richard,455,39.788,-2.454,42.24
+Malevy Leons,Kristaps Porzingis,455,39.701,-2.54,42.24
+Draymond Green,Al Horford,455,39.413,-2.828,42.24
+Georges Niang,Malevy Leons,455,39.228,-3.014,42.24
+Draymond Green,Gui Santos,455,39.174,-3.067,42.24
+Will Richard,Kristaps Porzingis,455,39.132,-3.11,42.24
+Draymond Green,Brandon Williams,455,39.09,-3.152,42.24
+Draymond Green,Moses Moody,455,39.09,-3.152,42.24
+Brandin Podziemski,Draymond Green,455,39.032,-3.21,42.24
+Will Richard,Malevy Leons,455,39.016,-3.226,42.24
+Yaxel Lendeborg,Will Richard,455,39.007,-3.234,42.24
+Will Richard,LJ Cryer,455,38.781,-3.461,42.24
+De'Anthony Melton,Draymond Green,455,38.778,-3.463,42.24
+Yaxel Lendeborg,Malevy Leons,455,38.677,-3.564,42.24
+Draymond Green,Charles Bassey,455,38.613,-3.628,42.24
+LJ Cryer,Malevy Leons,455,38.502,-3.739,42.24
+Draymond Green,Graham Ike,455,38.451,-3.791,42.24
+Draymond Green,Georges Niang,455,38.334,-3.907,42.24
+Draymond Green,Kristaps Porzingis,455,38.229,-4.013,42.24
+Draymond Green,Will Richard,455,37.822,-4.42,42.24
+Yaxel Lendeborg,Draymond Green,455,37.651,-4.591,42.24
+Draymond Green,Malevy Leons,455,37.501,-4.741,42.24
+Draymond Green,LJ Cryer,455,37.392,-4.849,42.24
