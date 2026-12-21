@@ -61,6 +61,7 @@ d,winner,loser,score,home_won,p_winner,elo_gap,missed
 2026-12-13,IND,DET,122-108,True,0.33,192,margin 14 | no pre-game signal: noise
 2026-12-14,PHX,ATL,124-106,True,0.33,196,margin 18 | no pre-game signal: noise
 2026-12-18,WSH,NY,108-105,True,0.33,230,margin 3 | no pre-game signal: noise
+2026-12-20,TOR,HOU,108-106,True,0.33,243,margin 2 | no pre-game signal: noise
 2026-11-18,WSH,TOR,99-103,False,0.332,165,margin 4 | favourite on B2B
 2026-11-09,CHA,CLE,124-112,True,0.336,128,margin 12 | no pre-game signal: noise
 2026-11-16,MIA,HOU,128-110,True,0.336,130,margin 18 | favourite on B2B

@@ -1,12 +1,12 @@
 {
-  "today_et": "2026-12-20",
+  "today_et": "2026-12-21",
   "n_cached_events": 5422,
   "n_games": 5175,
   "n_regular": 4924,
-  "n_final": 4108,
-  "n_scheduled_7d": 63,
-  "n_scheduled_total": 816,
-  "last_final": "2026-12-19",
+  "n_final": 4118,
+  "n_scheduled_7d": 57,
+  "n_scheduled_total": 806,
+  "last_final": "2026-12-20",
   "seasons": {
     "2023-24": 1231,
     "2024-25": 1231,
@@ -14,7 +14,7 @@
     "2026-27": 1231
   },
   "source": "espn",
-  "updated_at": "2026-12-20T16:13:12+00:00",
+  "updated_at": "2026-12-21T20:19:12+00:00",
   "requests": 19,
   "cache": "/home/runner/work/coolbasketballstuff/coolbasketballstuff/03-game-predictor/data/cache/espn_games.csv",
   "start": "2023-10-24",
