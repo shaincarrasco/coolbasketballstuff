@@ -1215,7 +1215,7 @@
   "model": {
     "steps": 250,
     "final_loss": 1.792768120765686,
-    "train_seconds": 3.0230953693389893,
+    "train_seconds": 2.960517406463623,
     "n_shots": 3,
     "views_per_shot": 24
   },

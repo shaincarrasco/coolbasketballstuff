@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Nikola Jokic,Jamal Murray,455,53.151,9.806,43.35
-Nikola Jokic,Cameron Johnson,455,52.527,9.182,43.35
-Nikola Jokic,Christian Braun,455,52.512,9.167,43.35
-Nikola Jokic,Derrick Jones Jr.,455,52.439,9.093,43.35
-Nikola Jokic,Kris Dunn,455,51.315,7.97,43.35
-Nikola Jokic,Cam Whitmore,455,51.28,7.935,43.35
-Nikola Jokic,Julian Strawther,455,50.763,7.418,43.35
-Nikola Jokic,Spencer Jones,455,50.25,6.905,43.35
-Nikola Jokic,Trevon Brazile,455,50.12,6.775,43.35
-Nikola Jokic,Rui Hachimura,455,50.022,6.677,43.35
-Jamal Murray,Christian Braun,455,48.166,4.821,43.35
-Nikola Jokic,Ryan Nembhard,455,48.017,4.672,43.35
-Jamal Murray,Derrick Jones Jr.,455,47.625,4.28,43.35
-Jamal Murray,Cam Whitmore,455,47.573,4.227,43.35
-Christian Braun,Derrick Jones Jr.,455,47.364,4.019,43.35
-Jamal Murray,Cameron Johnson,455,47.313,3.968,43.35
-Christian Braun,Cameron Johnson,455,47.089,3.744,43.35
-Christian Braun,Cam Whitmore,455,46.987,3.642,43.35
-Jamal Murray,Kris Dunn,455,46.906,3.561,43.35
-Christian Braun,Kris Dunn,455,46.856,3.511,43.35
-Jamal Murray,Julian Strawther,455,46.789,3.443,43.35
-Derrick Jones Jr.,Cam Whitmore,455,46.72,3.374,43.35
-Nikola Jokic,Marvin Bagley III,455,46.67,3.325,43.35
-Derrick Jones Jr.,Kris Dunn,455,46.553,3.208,43.35
-Derrick Jones Jr.,Cameron Johnson,455,46.489,3.144,43.35
-Cameron Johnson,Cam Whitmore,455,46.416,3.07,43.35
-Cameron Johnson,Kris Dunn,455,46.229,2.884,43.35
-Kris Dunn,Cam Whitmore,455,46.159,2.814,43.35
-Jamal Murray,Rui Hachimura,455,46.003,2.658,43.35
-Christian Braun,Julian Strawther,455,45.948,2.603,43.35
-Jamal Murray,Spencer Jones,455,45.89,2.544,43.35
-Jamal Murray,Trevon Brazile,455,45.805,2.46,43.35
-Nikola Jokic,Bryce Hopkins,455,45.663,2.318,43.35
-Christian Braun,Trevon Brazile,455,45.548,2.203,43.35
-Christian Braun,Rui Hachimura,455,45.48,2.135,43.35
-Derrick Jones Jr.,Julian Strawther,455,45.32,1.975,43.35
-Julian Strawther,Cam Whitmore,455,45.259,1.914,43.35
-Christian Braun,Ryan Nembhard,455,45.255,1.91,43.35
-Derrick Jones Jr.,Ryan Nembhard,455,45.171,1.826,43.35
-Kris Dunn,Trevon Brazile,455,45.125,1.78,43.35
-Jamal Murray,Ryan Nembhard,455,45.115,1.77,43.35
-Kris Dunn,Ryan Nembhard,455,45.035,1.69,43.35
-Christian Braun,Spencer Jones,455,45.014,1.669,43.35
-Kris Dunn,Julian Strawther,455,44.963,1.618,43.35
-Nikola Jokic,DeMar DeRozan,455,44.917,1.572,43.35
-Cameron Johnson,Julian Strawther,455,44.916,1.571,43.35
-Nikola Jokic,Alpha Diallo,455,44.881,1.536,43.35
-Cameron Johnson,Trevon Brazile,455,44.867,1.522,43.35
-Rui Hachimura,Cameron Johnson,455,44.865,1.519,43.35
-Rui Hachimura,Derrick Jones Jr.,455,44.786,1.441,43.35
-Cameron Johnson,Ryan Nembhard,455,44.711,1.366,43.35
-Derrick Jones Jr.,Trevon Brazile,455,44.63,1.285,43.35
-Rui Hachimura,Kris Dunn,455,44.612,1.267,43.35
-Rui Hachimura,Cam Whitmore,455,44.606,1.26,43.35
-Jamal Murray,Marvin Bagley III,455,44.571,1.226,43.35
-Trevon Brazile,Cam Whitmore,455,44.509,1.163,43.35
-Ryan Nembhard,Cam Whitmore,455,44.432,1.087,43.35
-Derrick Jones Jr.,Spencer Jones,455,44.213,0.868,43.35
-Cameron Johnson,Spencer Jones,455,44.136,0.791,43.35
-Kris Dunn,Spencer Jones,455,44.073,0.728,43.35
-Spencer Jones,Cam Whitmore,455,43.949,0.604,43.35
-Cameron Johnson,Marvin Bagley III,455,43.949,0.603,43.35
-Christian Braun,Marvin Bagley III,455,43.875,0.53,43.35
-Nikola Jokic,Tyus Jones,455,43.797,0.452,43.35
-Trevon Brazile,Ryan Nembhard,455,43.777,0.432,43.35
-Rui Hachimura,Julian Strawther,455,43.449,0.104,43.35
-Derrick Jones Jr.,Marvin Bagley III,455,43.43,0.085,43.35
-Julian Strawther,Ryan Nembhard,455,43.403,0.057,43.35
-Trevon Brazile,Julian Strawther,455,43.347,0.002,43.35
-Kris Dunn,Marvin Bagley III,455,43.301,-0.044,43.35
-Rui Hachimura,Trevon Brazile,455,43.297,-0.048,43.35
-Spencer Jones,Ryan Nembhard,455,43.171,-0.175,43.35
-Rui Hachimura,Ryan Nembhard,455,43.089,-0.256,43.35
-Jamal Murray,Bryce Hopkins,455,43.039,-0.306,43.35
-Spencer Jones,Julian Strawther,455,42.909,-0.436,43.35
-Rui Hachimura,Spencer Jones,455,42.908,-0.437,43.35
-Marvin Bagley III,Cam Whitmore,455,42.487,-0.858,43.35
-Trevon Brazile,Spencer Jones,455,42.403,-0.942,43.35
-Rui Hachimura,Marvin Bagley III,455,42.387,-0.959,43.35
-Marvin Bagley III,Julian Strawther,455,42.379,-0.966,43.35
-Christian Braun,Bryce Hopkins,455,42.286,-1.059,43.35
-Jamal Murray,DeMar DeRozan,455,41.984,-1.361,43.35
-Derrick Jones Jr.,Bryce Hopkins,455,41.908,-1.437,43.35
-Cameron Johnson,Bryce Hopkins,455,41.886,-1.459,43.35
-Kris Dunn,Bryce Hopkins,455,41.855,-1.49,43.35
-Marvin Bagley III,Spencer Jones,455,41.852,-1.493,43.35
-Trevon Brazile,Marvin Bagley III,455,41.731,-1.614,43.35
-Marvin Bagley III,Ryan Nembhard,455,41.694,-1.651,43.35
-Bryce Hopkins,Cam Whitmore,455,41.62,-1.725,43.35
-Christian Braun,DeMar DeRozan,455,41.482,-1.863,43.35
-Kris Dunn,Tyus Jones,455,41.249,-2.096,43.35
-Jamal Murray,Tyus Jones,455,41.131,-2.214,43.35
-Jamal Murray,Alpha Diallo,455,41.12,-2.225,43.35
-Cameron Johnson,DeMar DeRozan,455,41.089,-2.256,43.35
-Christian Braun,Tyus Jones,455,41.058,-2.287,43.35
-DeMar DeRozan,Cam Whitmore,455,41.006,-2.339,43.35
-Julian Strawther,Bryce Hopkins,455,40.822,-2.523,43.35
-Derrick Jones Jr.,DeMar DeRozan,455,40.758,-2.587,43.35
-Christian Braun,Alpha Diallo,455,40.747,-2.598,43.35
-Derrick Jones Jr.,Tyus Jones,455,40.737,-2.608,43.35
-Spencer Jones,Bryce Hopkins,455,40.689,-2.656,43.35
-Tyus Jones,Cam Whitmore,455,40.657,-2.688,43.35
-Rui Hachimura,Bryce Hopkins,455,40.556,-2.789,43.35
-Cameron Johnson,Tyus Jones,455,40.516,-2.83,43.35
-Trevon Brazile,Bryce Hopkins,455,40.425,-2.92,43.35
-Ryan Nembhard,Bryce Hopkins,455,40.415,-2.93,43.35
-Alpha Diallo,Cam Whitmore,455,40.253,-3.092,43.35
-Cameron Johnson,Alpha Diallo,455,40.153,-3.192,43.35
-DeMar DeRozan,Julian Strawther,455,40.129,-3.217,43.35
-Kris Dunn,Alpha Diallo,455,40.071,-3.274,43.35
-Kris Dunn,DeMar DeRozan,455,39.986,-3.359,43.35
-Derrick Jones Jr.,Alpha Diallo,455,39.924,-3.421,43.35
-Trevon Brazile,Tyus Jones,455,39.755,-3.59,43.35
-DeMar DeRozan,Trevon Brazile,455,39.722,-3.623,43.35
-Julian Strawther,Tyus Jones,455,39.681,-3.665,43.35
-Rui Hachimura,DeMar DeRozan,455,39.652,-3.694,43.35
-DeMar DeRozan,Spencer Jones,455,39.502,-3.843,43.35
-Spencer Jones,Tyus Jones,455,39.24,-4.105,43.35
-Tyus Jones,Ryan Nembhard,455,39.063,-4.282,43.35
-Rui Hachimura,Tyus Jones,455,39.014,-4.331,43.35
-Julian Strawther,Alpha Diallo,455,38.971,-4.374,43.35
-Marvin Bagley III,Bryce Hopkins,455,38.874,-4.471,43.35
-Ryan Nembhard,Alpha Diallo,455,38.732,-4.613,43.35
-Trevon Brazile,Alpha Diallo,455,38.595,-4.75,43.35
-Marvin Bagley III,Tyus Jones,455,38.503,-4.842,43.35
-Spencer Jones,Alpha Diallo,455,38.499,-4.847,43.35
-DeMar DeRozan,Ryan Nembhard,455,38.147,-5.198,43.35
-DeMar DeRozan,Marvin Bagley III,455,37.921,-5.424,43.35
-Rui Hachimura,Alpha Diallo,455,37.719,-5.626,43.35
-DeMar DeRozan,Bryce Hopkins,455,37.298,-6.047,43.35
-Tyus Jones,Bryce Hopkins,455,37.143,-6.202,43.35
-Marvin Bagley III,Alpha Diallo,455,37.108,-6.237,43.35
-Tyus Jones,Alpha Diallo,455,36.863,-6.482,43.35
-Bryce Hopkins,Alpha Diallo,455,36.617,-6.728,43.35
-DeMar DeRozan,Alpha Diallo,455,35.91,-7.435,43.35
-DeMar DeRozan,Tyus Jones,455,35.655,-7.691,43.35
+Nikola Jokic,Jamal Murray,455,53.278,9.59,43.69
+Nikola Jokic,Christian Braun,455,52.769,9.08,43.69
+Nikola Jokic,Cameron Johnson,455,52.663,8.974,43.69
+Nikola Jokic,Derrick Jones Jr.,455,52.612,8.924,43.69
+Nikola Jokic,Kris Dunn,455,51.685,7.996,43.69
+Nikola Jokic,Cam Whitmore,455,51.591,7.902,43.69
+Nikola Jokic,Julian Strawther,455,50.884,7.195,43.69
+Nikola Jokic,Rui Hachimura,455,50.498,6.809,43.69
+Nikola Jokic,Trevon Brazile,455,50.324,6.635,43.69
+Nikola Jokic,Spencer Jones,455,50.012,6.323,43.69
+Nikola Jokic,Ryan Nembhard,455,48.071,4.383,43.69
+Jamal Murray,Christian Braun,455,47.808,4.119,43.69
+Christian Braun,Derrick Jones Jr.,455,47.688,3.999,43.69
+Christian Braun,Cameron Johnson,455,47.414,3.726,43.69
+Christian Braun,Cam Whitmore,455,47.372,3.683,43.69
+Jamal Murray,Derrick Jones Jr.,455,47.349,3.66,43.69
+Christian Braun,Kris Dunn,455,47.188,3.5,43.69
+Jamal Murray,Cam Whitmore,455,47.185,3.496,43.69
+Jamal Murray,Cameron Johnson,455,47.003,3.314,43.69
+Derrick Jones Jr.,Cam Whitmore,455,46.923,3.235,43.69
+Nikola Jokic,Marvin Bagley III,455,46.908,3.219,43.69
+Derrick Jones Jr.,Kris Dunn,455,46.84,3.151,43.69
+Jamal Murray,Kris Dunn,455,46.76,3.071,43.69
+Kris Dunn,Cam Whitmore,455,46.71,3.022,43.69
+Cameron Johnson,Cam Whitmore,455,46.691,3.002,43.69
+Derrick Jones Jr.,Cameron Johnson,455,46.688,3.0,43.69
+Jamal Murray,Julian Strawther,455,46.417,2.728,43.69
+Cameron Johnson,Kris Dunn,455,46.386,2.697,43.69
+Christian Braun,Julian Strawther,455,46.268,2.579,43.69
+Christian Braun,Rui Hachimura,455,45.967,2.278,43.69
+Christian Braun,Trevon Brazile,455,45.888,2.199,43.69
+Jamal Murray,Rui Hachimura,455,45.873,2.185,43.69
+Nikola Jokic,Bryce Hopkins,455,45.849,2.16,43.69
+Derrick Jones Jr.,Julian Strawther,455,45.549,1.86,43.69
+Christian Braun,Ryan Nembhard,455,45.544,1.855,43.69
+Nikola Jokic,DeMar DeRozan,455,45.528,1.84,43.69
+Jamal Murray,Trevon Brazile,455,45.521,1.832,43.69
+Julian Strawther,Cam Whitmore,455,45.513,1.824,43.69
+Jamal Murray,Spencer Jones,455,45.477,1.789,43.69
+Kris Dunn,Ryan Nembhard,455,45.411,1.722,43.69
+Derrick Jones Jr.,Ryan Nembhard,455,45.411,1.722,43.69
+Kris Dunn,Trevon Brazile,455,45.358,1.669,43.69
+Kris Dunn,Julian Strawther,455,45.296,1.607,43.69
+Cameron Johnson,Julian Strawther,455,45.281,1.592,43.69
+Rui Hachimura,Cameron Johnson,455,45.228,1.539,43.69
+Rui Hachimura,Cam Whitmore,455,45.201,1.512,43.69
+Christian Braun,Spencer Jones,455,45.198,1.51,43.69
+Cameron Johnson,Trevon Brazile,455,45.093,1.404,43.69
+Rui Hachimura,Derrick Jones Jr.,455,44.963,1.274,43.69
+Trevon Brazile,Cam Whitmore,455,44.943,1.255,43.69
+Jamal Murray,Ryan Nembhard,455,44.882,1.194,43.69
+Nikola Jokic,Alpha Diallo,455,44.875,1.186,43.69
+Derrick Jones Jr.,Trevon Brazile,455,44.859,1.171,43.69
+Ryan Nembhard,Cam Whitmore,455,44.841,1.153,43.69
+Cameron Johnson,Ryan Nembhard,455,44.834,1.145,43.69
+Rui Hachimura,Kris Dunn,455,44.826,1.138,43.69
+Kris Dunn,Spencer Jones,455,44.429,0.741,43.69
+Derrick Jones Jr.,Spencer Jones,455,44.404,0.715,43.69
+Jamal Murray,Marvin Bagley III,455,44.377,0.689,43.69
+Christian Braun,Marvin Bagley III,455,44.238,0.549,43.69
+Spencer Jones,Cam Whitmore,455,44.224,0.535,43.69
+Cameron Johnson,Spencer Jones,455,44.211,0.523,43.69
+Cameron Johnson,Marvin Bagley III,455,44.149,0.46,43.69
+Trevon Brazile,Ryan Nembhard,455,43.996,0.307,43.69
+Rui Hachimura,Julian Strawther,455,43.92,0.232,43.69
+Julian Strawther,Ryan Nembhard,455,43.741,0.053,43.69
+Trevon Brazile,Julian Strawther,455,43.715,0.027,43.69
+Nikola Jokic,Tyus Jones,455,43.689,0.001,43.69
+Derrick Jones Jr.,Marvin Bagley III,455,43.687,-0.002,43.69
+Rui Hachimura,Ryan Nembhard,455,43.68,-0.009,43.69
+Rui Hachimura,Trevon Brazile,455,43.542,-0.146,43.69
+Spencer Jones,Ryan Nembhard,455,43.486,-0.202,43.69
+Kris Dunn,Marvin Bagley III,455,43.421,-0.268,43.69
+Spencer Jones,Julian Strawther,455,43.172,-0.517,43.69
+Marvin Bagley III,Cam Whitmore,455,43.05,-0.639,43.69
+Rui Hachimura,Spencer Jones,455,42.985,-0.703,43.69
+Jamal Murray,Bryce Hopkins,455,42.931,-0.758,43.69
+Christian Braun,Bryce Hopkins,455,42.779,-0.909,43.69
+Rui Hachimura,Marvin Bagley III,455,42.777,-0.912,43.69
+Jamal Murray,DeMar DeRozan,455,42.716,-0.973,43.69
+Marvin Bagley III,Julian Strawther,455,42.664,-1.024,43.69
+Trevon Brazile,Spencer Jones,455,42.595,-1.093,43.69
+Christian Braun,DeMar DeRozan,455,42.498,-1.191,43.69
+Kris Dunn,Bryce Hopkins,455,42.354,-1.335,43.69
+Marvin Bagley III,Spencer Jones,455,42.214,-1.474,43.69
+Trevon Brazile,Marvin Bagley III,455,42.206,-1.483,43.69
+Cameron Johnson,Bryce Hopkins,455,42.203,-1.485,43.69
+Derrick Jones Jr.,Bryce Hopkins,455,42.191,-1.497,43.69
+Cameron Johnson,DeMar DeRozan,455,42.164,-1.525,43.69
+Bryce Hopkins,Cam Whitmore,455,42.127,-1.561,43.69
+Marvin Bagley III,Ryan Nembhard,455,42.042,-1.646,43.69
+Kris Dunn,Tyus Jones,455,41.979,-1.71,43.69
+DeMar DeRozan,Cam Whitmore,455,41.883,-1.806,43.69
+Derrick Jones Jr.,DeMar DeRozan,455,41.758,-1.93,43.69
+Christian Braun,Tyus Jones,455,41.671,-2.018,43.69
+Tyus Jones,Cam Whitmore,455,41.383,-2.305,43.69
+Julian Strawther,Bryce Hopkins,455,41.263,-2.426,43.69
+Derrick Jones Jr.,Tyus Jones,455,41.242,-2.447,43.69
+DeMar DeRozan,Julian Strawther,455,41.191,-2.498,43.69
+Rui Hachimura,Bryce Hopkins,455,41.129,-2.56,43.69
+Spencer Jones,Bryce Hopkins,455,41.089,-2.6,43.69
+Jamal Murray,Tyus Jones,455,41.069,-2.62,43.69
+Rui Hachimura,DeMar DeRozan,455,41.041,-2.648,43.69
+Cameron Johnson,Tyus Jones,455,41.039,-2.65,43.69
+Jamal Murray,Alpha Diallo,455,41.004,-2.685,43.69
+Ryan Nembhard,Bryce Hopkins,455,40.893,-2.796,43.69
+Christian Braun,Alpha Diallo,455,40.86,-2.829,43.69
+Kris Dunn,DeMar DeRozan,455,40.834,-2.855,43.69
+DeMar DeRozan,Trevon Brazile,455,40.793,-2.896,43.69
+Trevon Brazile,Bryce Hopkins,455,40.724,-2.965,43.69
+Alpha Diallo,Cam Whitmore,455,40.621,-3.068,43.69
+Kris Dunn,Alpha Diallo,455,40.486,-3.203,43.69
+DeMar DeRozan,Spencer Jones,455,40.346,-3.343,43.69
+Julian Strawther,Tyus Jones,455,40.331,-3.358,43.69
+Cameron Johnson,Alpha Diallo,455,40.161,-3.528,43.69
+Trevon Brazile,Tyus Jones,455,40.063,-3.625,43.69
+Rui Hachimura,Tyus Jones,455,40.028,-3.66,43.69
+Derrick Jones Jr.,Alpha Diallo,455,39.983,-3.705,43.69
+Spencer Jones,Tyus Jones,455,39.671,-4.017,43.69
+Tyus Jones,Ryan Nembhard,455,39.619,-4.069,43.69
+Ryan Nembhard,Alpha Diallo,455,39.519,-4.17,43.69
+Marvin Bagley III,Bryce Hopkins,455,39.319,-4.37,43.69
+DeMar DeRozan,Ryan Nembhard,455,39.297,-4.392,43.69
+Julian Strawther,Alpha Diallo,455,39.113,-4.575,43.69
+Marvin Bagley III,Tyus Jones,455,38.993,-4.696,43.69
+DeMar DeRozan,Marvin Bagley III,455,38.906,-4.783,43.69
+Trevon Brazile,Alpha Diallo,455,38.575,-5.114,43.69
+Spencer Jones,Alpha Diallo,455,38.349,-5.339,43.69
+DeMar DeRozan,Bryce Hopkins,455,38.179,-5.51,43.69
+Rui Hachimura,Alpha Diallo,455,38.144,-5.545,43.69
+Tyus Jones,Bryce Hopkins,455,37.979,-5.71,43.69
+Marvin Bagley III,Alpha Diallo,455,37.506,-6.183,43.69
+Tyus Jones,Alpha Diallo,455,37.448,-6.24,43.69
+Bryce Hopkins,Alpha Diallo,455,36.952,-6.737,43.69
+DeMar DeRozan,Tyus Jones,455,36.918,-6.771,43.69
+DeMar DeRozan,Alpha Diallo,455,36.538,-7.151,43.69
