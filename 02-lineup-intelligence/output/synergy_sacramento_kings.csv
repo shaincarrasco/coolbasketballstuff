@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Domantas Sabonis,Jonathan Mogbo,455,32.279,4.846,27.43
-Domantas Sabonis,Ben Simmons,455,31.584,4.15,27.43
-Domantas Sabonis,Gabe Vincent,455,31.144,3.711,27.43
-Domantas Sabonis,Dylan Cardwell,455,30.938,3.505,27.43
-Domantas Sabonis,Leaky Black,455,30.767,3.333,27.43
-Domantas Sabonis,Precious Achiuwa,455,30.534,3.1,27.43
-De'Andre Hunter,Domantas Sabonis,455,30.447,3.013,27.43
-Jonathan Mogbo,Ben Simmons,455,30.402,2.968,27.43
-Domantas Sabonis,Maxime Raynaud,455,30.216,2.782,27.43
-Domantas Sabonis,Daeqwon Plowden,455,30.01,2.577,27.43
-Dylan Cardwell,Jonathan Mogbo,455,29.86,2.426,27.43
-Domantas Sabonis,Sean Pedulla,455,29.796,2.362,27.43
-Domantas Sabonis,Keegan Murray,455,29.737,2.303,27.43
-Domantas Sabonis,Malik Monk,455,29.687,2.253,27.43
-Dylan Cardwell,Ben Simmons,455,29.574,2.14,27.43
-Malik Monk,Jonathan Mogbo,455,29.571,2.138,27.43
-Domantas Sabonis,Zach LaVine,455,29.527,2.093,27.43
-Domantas Sabonis,Emanuel Sharp,455,29.38,1.946,27.43
-Precious Achiuwa,Malik Monk,455,29.228,1.795,27.43
-Malik Monk,Ben Simmons,455,29.138,1.705,27.43
-Gabe Vincent,Jonathan Mogbo,455,29.137,1.703,27.43
-Precious Achiuwa,Ben Simmons,455,29.022,1.588,27.43
-Malik Monk,Dylan Cardwell,455,29.017,1.583,27.43
-Darius Acuff Jr.,Jonathan Mogbo,455,29.008,1.574,27.43
-Precious Achiuwa,Jonathan Mogbo,455,28.951,1.517,27.43
-Malik Monk,Sean Pedulla,455,28.897,1.463,27.43
-Jonathan Mogbo,Sean Pedulla,455,28.881,1.448,27.43
-Leaky Black,Jonathan Mogbo,455,28.871,1.437,27.43
-Ben Simmons,Sean Pedulla,455,28.865,1.432,27.43
-Domantas Sabonis,Alex Karaban,455,28.859,1.425,27.43
-Gabe Vincent,Sean Pedulla,455,28.785,1.351,27.43
-Darius Acuff Jr.,Domantas Sabonis,455,28.741,1.307,27.43
-Dylan Cardwell,Gabe Vincent,455,28.72,1.286,27.43
-Darius Acuff Jr.,Malik Monk,455,28.716,1.282,27.43
-Malik Monk,Gabe Vincent,455,28.644,1.21,27.43
-Darius Acuff Jr.,Sean Pedulla,455,28.607,1.174,27.43
-Maxime Raynaud,Jonathan Mogbo,455,28.518,1.084,27.43
-Maxime Raynaud,Ben Simmons,455,28.502,1.069,27.43
-Darius Acuff Jr.,Precious Achiuwa,455,28.42,0.986,27.43
-Darius Acuff Jr.,Ben Simmons,455,28.415,0.981,27.43
-Gabe Vincent,Ben Simmons,455,28.403,0.969,27.43
-Darius Acuff Jr.,Dylan Cardwell,455,28.333,0.899,27.43
-Precious Achiuwa,Dylan Cardwell,455,28.316,0.882,27.43
-Malik Monk,Maxime Raynaud,455,28.311,0.878,27.43
-Leaky Black,Dylan Cardwell,455,28.276,0.842,27.43
-Darius Acuff Jr.,Gabe Vincent,455,28.266,0.832,27.43
-Leaky Black,Ben Simmons,455,28.249,0.815,27.43
-Precious Achiuwa,Gabe Vincent,455,28.239,0.805,27.43
-Precious Achiuwa,Leaky Black,455,28.169,0.736,27.43
-De'Andre Hunter,Jonathan Mogbo,455,28.156,0.722,27.43
-De'Andre Hunter,Malik Monk,455,28.043,0.609,27.43
-Darius Acuff Jr.,Zach LaVine,455,28.03,0.596,27.43
-Zach LaVine,Malik Monk,455,28.029,0.596,27.43
-De'Andre Hunter,Dylan Cardwell,455,28.012,0.579,27.43
-Darius Acuff Jr.,Leaky Black,455,27.99,0.557,27.43
-Leaky Black,Malik Monk,455,27.917,0.483,27.43
-Precious Achiuwa,Sean Pedulla,455,27.858,0.424,27.43
-Dylan Cardwell,Sean Pedulla,455,27.834,0.4,27.43
-Dylan Cardwell,Maxime Raynaud,455,27.731,0.297,27.43
-Daeqwon Plowden,Jonathan Mogbo,455,27.674,0.24,27.43
-Keegan Murray,Jonathan Mogbo,455,27.666,0.232,27.43
-Dylan Cardwell,Daeqwon Plowden,455,27.553,0.12,27.43
-Malik Monk,Daeqwon Plowden,455,27.512,0.078,27.43
-Darius Acuff Jr.,Maxime Raynaud,455,27.497,0.064,27.43
-De'Andre Hunter,Precious Achiuwa,455,27.438,0.005,27.43
-Leaky Black,Maxime Raynaud,455,27.358,-0.075,27.43
-Darius Acuff Jr.,De'Andre Hunter,455,27.35,-0.084,27.43
-De'Andre Hunter,Ben Simmons,455,27.348,-0.086,27.43
-Precious Achiuwa,Maxime Raynaud,455,27.33,-0.104,27.43
-Leaky Black,Sean Pedulla,455,27.314,-0.12,27.43
-Keegan Murray,Malik Monk,455,27.311,-0.123,27.43
-Leaky Black,Gabe Vincent,455,27.308,-0.126,27.43
-Zach LaVine,Jonathan Mogbo,455,27.215,-0.218,27.43
-Keegan Murray,Dylan Cardwell,455,27.196,-0.237,27.43
-Precious Achiuwa,Daeqwon Plowden,455,27.098,-0.336,27.43
-Keegan Murray,Leaky Black,455,27.095,-0.339,27.43
-Emanuel Sharp,Jonathan Mogbo,455,27.076,-0.357,27.43
-Zach LaVine,Ben Simmons,455,27.074,-0.36,27.43
-Emanuel Sharp,Malik Monk,455,27.053,-0.381,27.43
-Keegan Murray,Ben Simmons,455,27.046,-0.388,27.43
-Gabe Vincent,Maxime Raynaud,455,26.994,-0.439,27.43
-Zach LaVine,Sean Pedulla,455,26.973,-0.461,27.43
-Zach LaVine,Precious Achiuwa,455,26.958,-0.476,27.43
-Zach LaVine,Dylan Cardwell,455,26.945,-0.488,27.43
-Emanuel Sharp,Dylan Cardwell,455,26.937,-0.497,27.43
-Darius Acuff Jr.,Daeqwon Plowden,455,26.909,-0.524,27.43
-Maxime Raynaud,Sean Pedulla,455,26.899,-0.535,27.43
-Daeqwon Plowden,Ben Simmons,455,26.872,-0.561,27.43
-De'Andre Hunter,Sean Pedulla,455,26.852,-0.582,27.43
-Alex Karaban,Jonathan Mogbo,455,26.774,-0.659,27.43
-De'Andre Hunter,Leaky Black,455,26.732,-0.701,27.43
-Precious Achiuwa,Keegan Murray,455,26.727,-0.707,27.43
-De'Andre Hunter,Maxime Raynaud,455,26.622,-0.812,27.43
-De'Andre Hunter,Gabe Vincent,455,26.542,-0.892,27.43
-Darius Acuff Jr.,Keegan Murray,455,26.462,-0.972,27.43
-Darius Acuff Jr.,Emanuel Sharp,455,26.453,-0.98,27.43
-Zach LaVine,Gabe Vincent,455,26.362,-1.072,27.43
-Daeqwon Plowden,Sean Pedulla,455,26.343,-1.091,27.43
-Precious Achiuwa,Emanuel Sharp,455,26.315,-1.119,27.43
-Emanuel Sharp,Sean Pedulla,455,26.301,-1.132,27.43
-Daeqwon Plowden,Maxime Raynaud,455,26.269,-1.165,27.43
-Dylan Cardwell,Alex Karaban,455,26.249,-1.185,27.43
-Emanuel Sharp,Leaky Black,455,26.242,-1.192,27.43
-Leaky Black,Daeqwon Plowden,455,26.209,-1.224,27.43
-Keegan Murray,Maxime Raynaud,455,26.208,-1.226,27.43
-Keegan Murray,Sean Pedulla,455,26.148,-1.286,27.43
-Emanuel Sharp,Ben Simmons,455,26.109,-1.325,27.43
-Keegan Murray,Gabe Vincent,455,26.042,-1.391,27.43
-Zach LaVine,Maxime Raynaud,455,25.975,-1.458,27.43
-Emanuel Sharp,Gabe Vincent,455,25.859,-1.575,27.43
-De'Andre Hunter,Keegan Murray,455,25.803,-1.63,27.43
-Daeqwon Plowden,Gabe Vincent,455,25.798,-1.636,27.43
-Malik Monk,Alex Karaban,455,25.737,-1.696,27.43
-Leaky Black,Alex Karaban,455,25.654,-1.78,27.43
-De'Andre Hunter,Daeqwon Plowden,455,25.582,-1.852,27.43
-Precious Achiuwa,Alex Karaban,455,25.559,-1.875,27.43
-Zach LaVine,Leaky Black,455,25.558,-1.875,27.43
-De'Andre Hunter,Zach LaVine,455,25.524,-1.909,27.43
-Darius Acuff Jr.,Alex Karaban,455,25.199,-2.234,27.43
-Alex Karaban,Ben Simmons,455,25.18,-2.254,27.43
-Keegan Murray,Daeqwon Plowden,455,25.168,-2.266,27.43
-Emanuel Sharp,Maxime Raynaud,455,25.154,-2.28,27.43
-Keegan Murray,Emanuel Sharp,455,24.969,-2.464,27.43
-Zach LaVine,Keegan Murray,455,24.959,-2.475,27.43
-Zach LaVine,Daeqwon Plowden,455,24.947,-2.487,27.43
-Alex Karaban,Sean Pedulla,455,24.86,-2.574,27.43
-Keegan Murray,Alex Karaban,455,24.745,-2.689,27.43
-De'Andre Hunter,Emanuel Sharp,455,24.73,-2.704,27.43
-Maxime Raynaud,Alex Karaban,455,24.613,-2.82,27.43
-Gabe Vincent,Alex Karaban,455,24.604,-2.83,27.43
-Zach LaVine,Emanuel Sharp,455,24.598,-2.835,27.43
-De'Andre Hunter,Alex Karaban,455,24.513,-2.921,27.43
-Emanuel Sharp,Daeqwon Plowden,455,24.163,-3.271,27.43
-Emanuel Sharp,Alex Karaban,455,23.904,-3.53,27.43
-Daeqwon Plowden,Alex Karaban,455,23.562,-3.871,27.43
-Zach LaVine,Alex Karaban,455,23.549,-3.885,27.43
+Domantas Sabonis,Jonathan Mogbo,455,32.596,4.878,27.72
+Domantas Sabonis,Ben Simmons,455,32.206,4.489,27.72
+Jonathan Mogbo,Ben Simmons,455,31.697,3.979,27.72
+Domantas Sabonis,Gabe Vincent,455,31.503,3.785,27.72
+Domantas Sabonis,Dylan Cardwell,455,31.327,3.61,27.72
+Domantas Sabonis,Precious Achiuwa,455,31.049,3.331,27.72
+De'Andre Hunter,Domantas Sabonis,455,31.036,3.319,27.72
+Domantas Sabonis,Leaky Black,455,31.023,3.305,27.72
+Domantas Sabonis,Maxime Raynaud,455,30.975,3.257,27.72
+Domantas Sabonis,Daeqwon Plowden,455,30.58,2.863,27.72
+Dylan Cardwell,Ben Simmons,455,30.409,2.692,27.72
+Malik Monk,Jonathan Mogbo,455,30.278,2.561,27.72
+Dylan Cardwell,Jonathan Mogbo,455,30.203,2.486,27.72
+Domantas Sabonis,Malik Monk,455,30.198,2.481,27.72
+Domantas Sabonis,Keegan Murray,455,30.171,2.453,27.72
+Precious Achiuwa,Ben Simmons,455,30.004,2.287,27.72
+Domantas Sabonis,Zach LaVine,455,29.999,2.282,27.72
+Maxime Raynaud,Ben Simmons,455,29.985,2.268,27.72
+Domantas Sabonis,Sean Pedulla,455,29.885,2.167,27.72
+Malik Monk,Ben Simmons,455,29.85,2.133,27.72
+Precious Achiuwa,Malik Monk,455,29.709,1.992,27.72
+Gabe Vincent,Ben Simmons,455,29.664,1.947,27.72
+Darius Acuff Jr.,Jonathan Mogbo,455,29.63,1.913,27.72
+Jonathan Mogbo,Sean Pedulla,455,29.568,1.851,27.72
+Ben Simmons,Sean Pedulla,455,29.48,1.762,27.72
+Gabe Vincent,Jonathan Mogbo,455,29.443,1.726,27.72
+Domantas Sabonis,Emanuel Sharp,455,29.425,1.707,27.72
+Darius Acuff Jr.,Domantas Sabonis,455,29.397,1.679,27.72
+Malik Monk,Dylan Cardwell,455,29.247,1.53,27.72
+Leaky Black,Ben Simmons,455,29.225,1.508,27.72
+Darius Acuff Jr.,Malik Monk,455,29.156,1.439,27.72
+Precious Achiuwa,Jonathan Mogbo,455,29.147,1.429,27.72
+Maxime Raynaud,Jonathan Mogbo,455,29.128,1.411,27.72
+Malik Monk,Gabe Vincent,455,29.113,1.396,27.72
+Darius Acuff Jr.,Ben Simmons,455,29.104,1.387,27.72
+Gabe Vincent,Sean Pedulla,455,29.085,1.368,27.72
+Leaky Black,Jonathan Mogbo,455,28.988,1.27,27.72
+Malik Monk,Sean Pedulla,455,28.962,1.245,27.72
+Domantas Sabonis,Alex Karaban,455,28.947,1.229,27.72
+Malik Monk,Maxime Raynaud,455,28.892,1.175,27.72
+Darius Acuff Jr.,Precious Achiuwa,455,28.834,1.117,27.72
+De'Andre Hunter,Ben Simmons,455,28.813,1.095,27.72
+Dylan Cardwell,Gabe Vincent,455,28.801,1.084,27.72
+De'Andre Hunter,Malik Monk,455,28.67,0.952,27.72
+Zach LaVine,Malik Monk,455,28.623,0.906,27.72
+Darius Acuff Jr.,Gabe Vincent,455,28.612,0.895,27.72
+Precious Achiuwa,Dylan Cardwell,455,28.545,0.828,27.72
+Darius Acuff Jr.,Sean Pedulla,455,28.541,0.824,27.72
+Darius Acuff Jr.,Zach LaVine,455,28.522,0.805,27.72
+Darius Acuff Jr.,Dylan Cardwell,455,28.479,0.762,27.72
+De'Andre Hunter,Jonathan Mogbo,455,28.466,0.749,27.72
+Daeqwon Plowden,Ben Simmons,455,28.411,0.694,27.72
+Zach LaVine,Ben Simmons,455,28.288,0.571,27.72
+Precious Achiuwa,Gabe Vincent,455,28.266,0.548,27.72
+Dylan Cardwell,Sean Pedulla,455,28.2,0.483,27.72
+Keegan Murray,Ben Simmons,455,28.151,0.433,27.72
+Daeqwon Plowden,Jonathan Mogbo,455,28.133,0.416,27.72
+De'Andre Hunter,Dylan Cardwell,455,28.123,0.406,27.72
+Precious Achiuwa,Sean Pedulla,455,28.105,0.387,27.72
+Leaky Black,Dylan Cardwell,455,28.064,0.346,27.72
+Darius Acuff Jr.,Maxime Raynaud,455,28.059,0.342,27.72
+Dylan Cardwell,Maxime Raynaud,455,27.91,0.193,27.72
+Precious Achiuwa,Leaky Black,455,27.862,0.144,27.72
+Malik Monk,Leaky Black,455,27.82,0.103,27.72
+Malik Monk,Daeqwon Plowden,455,27.817,0.1,27.72
+Darius Acuff Jr.,Leaky Black,455,27.749,0.032,27.72
+Darius Acuff Jr.,De'Andre Hunter,455,27.726,0.009,27.72
+Keegan Murray,Jonathan Mogbo,455,27.69,-0.027,27.72
+Zach LaVine,Jonathan Mogbo,455,27.677,-0.04,27.72
+Keegan Murray,Malik Monk,455,27.657,-0.06,27.72
+Dylan Cardwell,Daeqwon Plowden,455,27.647,-0.07,27.72
+Precious Achiuwa,Maxime Raynaud,455,27.557,-0.161,27.72
+Maxime Raynaud,Sean Pedulla,455,27.509,-0.208,27.72
+Gabe Vincent,Maxime Raynaud,455,27.431,-0.286,27.72
+De'Andre Hunter,Precious Achiuwa,455,27.418,-0.3,27.72
+Leaky Black,Maxime Raynaud,455,27.392,-0.326,27.72
+Leaky Black,Sean Pedulla,455,27.314,-0.404,27.72
+Emanuel Sharp,Ben Simmons,455,27.288,-0.429,27.72
+Zach LaVine,Sean Pedulla,455,27.249,-0.468,27.72
+Keegan Murray,Dylan Cardwell,455,27.22,-0.497,27.72
+Emanuel Sharp,Jonathan Mogbo,455,27.21,-0.507,27.72
+Leaky Black,Gabe Vincent,455,27.165,-0.553,27.72
+Darius Acuff Jr.,Daeqwon Plowden,455,27.145,-0.573,27.72
+Precious Achiuwa,Daeqwon Plowden,455,27.11,-0.607,27.72
+De'Andre Hunter,Sean Pedulla,455,27.071,-0.646,27.72
+Emanuel Sharp,Malik Monk,455,27.065,-0.652,27.72
+De'Andre Hunter,Maxime Raynaud,455,27.014,-0.703,27.72
+Zach LaVine,Precious Achiuwa,455,26.958,-0.759,27.72
+Zach LaVine,Dylan Cardwell,455,26.884,-0.833,27.72
+Alex Karaban,Jonathan Mogbo,455,26.88,-0.837,27.72
+Darius Acuff Jr.,Keegan Murray,455,26.833,-0.885,27.72
+Keegan Murray,Leaky Black,455,26.778,-0.94,27.72
+Alex Karaban,Ben Simmons,455,26.708,-1.01,27.72
+Daeqwon Plowden,Maxime Raynaud,455,26.69,-1.028,27.72
+Emanuel Sharp,Dylan Cardwell,455,26.652,-1.066,27.72
+Daeqwon Plowden,Sean Pedulla,455,26.644,-1.073,27.72
+Precious Achiuwa,Keegan Murray,455,26.637,-1.081,27.72
+De'Andre Hunter,Gabe Vincent,455,26.593,-1.124,27.72
+De'Andre Hunter,Leaky Black,455,26.494,-1.224,27.72
+Zach LaVine,Gabe Vincent,455,26.441,-1.277,27.72
+Darius Acuff Jr.,Emanuel Sharp,455,26.424,-1.293,27.72
+Keegan Murray,Maxime Raynaud,455,26.423,-1.295,27.72
+Zach LaVine,Maxime Raynaud,455,26.384,-1.334,27.72
+Keegan Murray,Sean Pedulla,455,26.351,-1.367,27.72
+Emanuel Sharp,Sean Pedulla,455,26.266,-1.452,27.72
+Precious Achiuwa,Emanuel Sharp,455,26.129,-1.588,27.72
+Dylan Cardwell,Alex Karaban,455,26.123,-1.594,27.72
+Daeqwon Plowden,Gabe Vincent,455,26.014,-1.704,27.72
+Leaky Black,Daeqwon Plowden,455,26.008,-1.709,27.72
+Emanuel Sharp,Leaky Black,455,25.99,-1.727,27.72
+Keegan Murray,Gabe Vincent,455,25.977,-1.74,27.72
+Malik Monk,Alex Karaban,455,25.855,-1.863,27.72
+De'Andre Hunter,Keegan Murray,455,25.819,-1.899,27.72
+Emanuel Sharp,Gabe Vincent,455,25.762,-1.956,27.72
+De'Andre Hunter,Daeqwon Plowden,455,25.678,-2.039,27.72
+De'Andre Hunter,Zach LaVine,455,25.663,-2.055,27.72
+Darius Acuff Jr.,Alex Karaban,455,25.544,-2.173,27.72
+Leaky Black,Alex Karaban,455,25.481,-2.237,27.72
+Zach LaVine,Leaky Black,455,25.365,-2.353,27.72
+Precious Achiuwa,Alex Karaban,455,25.357,-2.36,27.72
+Alex Karaban,Sean Pedulla,455,25.307,-2.41,27.72
+Emanuel Sharp,Maxime Raynaud,455,25.249,-2.469,27.72
+Keegan Murray,Daeqwon Plowden,455,25.163,-2.554,27.72
+Zach LaVine,Daeqwon Plowden,455,25.054,-2.664,27.72
+Zach LaVine,Keegan Murray,455,25.018,-2.7,27.72
+Maxime Raynaud,Alex Karaban,455,24.947,-2.77,27.72
+Keegan Murray,Emanuel Sharp,455,24.889,-2.829,27.72
+Gabe Vincent,Alex Karaban,455,24.745,-2.972,27.72
+Keegan Murray,Alex Karaban,455,24.689,-3.028,27.72
+De'Andre Hunter,Emanuel Sharp,455,24.483,-3.234,27.72
+De'Andre Hunter,Alex Karaban,455,24.462,-3.255,27.72
+Zach LaVine,Emanuel Sharp,455,24.344,-3.373,27.72
+Emanuel Sharp,Daeqwon Plowden,455,24.011,-3.707,27.72
+Emanuel Sharp,Alex Karaban,455,23.768,-3.95,27.72
+Daeqwon Plowden,Alex Karaban,455,23.526,-4.192,27.72
+Zach LaVine,Alex Karaban,455,23.409,-4.309,27.72
