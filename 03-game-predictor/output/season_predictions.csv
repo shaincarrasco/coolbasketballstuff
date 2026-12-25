@@ -505,3 +505,9 @@ date,id,h,a,ph,eh,ea,ep,pick,rh,ra,eid,t,hp,ap,w,ok,drivers
 2026-12-31,E401910229,IND,ORL,0.527,1560,1508,0.682,IND,2,2,401910229,3:00 PM,,,,,season win% -.08 ↓ | L10 margin +5.5 ↑ | home/away split -.28 ↓
 2026-12-31,E401910233,OKC,MIA,0.527,1518,1564,0.548,OKC,2,2,401910233,8:00 PM,,,,,season win% -.13 ↓ | L10 defence +4.8 pts ↑ | home/away split +.08 ↓
 2026-12-31,E401910234,PHX,NY,0.527,1522,1454,0.7,PHX,1,1,401910234,9:00 PM,,,,,L10 margin +2.6 ↑ | home/away split -.06 ↓ | home rest 1d ↓
+2027-01-01,E401910235,WSH,SA,0.152,1328,1721,0.141,SA,2,1,401910235,5:00 PM,,,,,Elo -393 ↓ | season win% -.43 ↓ | L10 margin -11.3 ↓
+2027-01-01,E401910240,UTAH,BOS,0.152,1372,1775,0.135,BOS,2,2,401910240,9:30 PM,,,,,Elo -402 ↓ | season win% -.48 ↓ | L10 margin -14.7 ↓
+2027-01-01,E401910239,HOU,DAL,0.676,1688,1587,0.739,HOU,2,3,401910239,8:30 PM,,,,,L10 defence +3.2 pts ↑ | L10 margin +3.4 ↑ | season win% +.11 ↑
+2027-01-01,E401910238,MIL,PHI,0.33,1250,1475,0.303,PHI,1,2,401910238,8:00 PM,,,,,Elo -225 ↓ | season win% -.48 ↓ | Elo p(home) 30% ↓
+2027-01-01,E401910237,TOR,LAC,0.613,1413,1322,0.729,TOR,2,1,401910237,7:30 PM,,,,,L10 margin +2.4 ↑ | season win% +.19 ↑ | home/away split +.40 ↑
+2027-01-01,E401910236,DET,ORL,0.527,1560,1508,0.682,DET,2,1,401910236,7:30 PM,,,,,season win% +.05 ↑ | home/away split -.21 ↓ | L10 defence -5.6 pts ↓

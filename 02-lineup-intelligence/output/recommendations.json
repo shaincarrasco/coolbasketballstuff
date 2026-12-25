@@ -4,7 +4,7 @@
     "source": "espn",
     "label": "ESPN",
     "chip": "Live data \u00b7 ESPN",
-    "fetched_at": "2026-12-24 17:49 UTC",
+    "fetched_at": "2026-12-25 17:50 UTC",
     "seasons": [
       "2025-26",
       "2026-27"
@@ -13,8 +13,8 @@
     "games_used": 1105,
     "games_current_season": 453,
     "games_cached": 1109,
-    "new_games_fetched": 15,
-    "requests": 59,
+    "new_games_fetched": 0,
+    "requests": 44,
     "latest_game_date": "2026-12-24",
     "prev_games_per_team": 40,
     "players": 648,
@@ -24,7 +24,7 @@
     "lineups_starting": 809,
     "lineups_closing": 935,
     "lineup_definition": "starting five / closing five (top-5 minutes) per game; net = sum(+/-)/5 per 100 est. possessions; NOT stint-level data",
-    "seconds": 24.2
+    "seconds": 16.9
   },
   "fit_score_transform": "100 * sigmoid((net_pred - 0.506) / 15.145)",
   "metrics": {
@@ -6655,7 +6655,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -6827,7 +6827,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -6999,7 +6999,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -7331,7 +7331,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -7637,7 +7637,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5281370,
@@ -7829,7 +7829,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -7989,7 +7989,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -8161,7 +8161,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576060,
@@ -8440,7 +8440,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 18.0,
               "budget": 25.3
             },
@@ -8580,7 +8580,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 0.0,
               "budget": 25.3
             },
@@ -10343,7 +10343,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5095151,
@@ -14588,7 +14588,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 18.0,
               "budget": 19.4
             },
@@ -15055,7 +15055,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Out"
             },
             {
               "player_id": 3138196,
@@ -15227,7 +15227,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Out"
             },
             {
               "player_id": 3138196,
@@ -15585,7 +15585,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Out"
             },
             {
               "player_id": 3112335,
@@ -15757,7 +15757,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Out"
             },
             {
               "player_id": 3112335,
@@ -16738,7 +16738,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "",
+              "injury_status": "Out",
               "minutes_assigned": 16.1,
               "budget": 16.1
             },
@@ -19179,7 +19179,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -19351,7 +19351,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -19511,7 +19511,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -19657,7 +19657,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -19849,7 +19849,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4709138,
@@ -20021,7 +20021,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -20193,7 +20193,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4709138,
@@ -20385,7 +20385,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -20557,7 +20557,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3213,
@@ -20709,7 +20709,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3134903,
@@ -20954,7 +20954,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "",
+              "injury_status": "Out",
               "minutes_assigned": 19.1,
               "budget": 19.1
             },
@@ -21050,7 +21050,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 16.0,
               "budget": 16.0
             },
@@ -21212,7 +21212,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 0.0,
               "budget": 16.0
             },
@@ -23819,7 +23819,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4396993,
@@ -24335,7 +24335,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4396993,
@@ -25426,7 +25426,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 8.1,
               "budget": 8.1
             }
@@ -25693,7 +25693,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3448,
@@ -25845,7 +25845,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3913176,
@@ -26209,7 +26209,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3448,
@@ -26725,7 +26725,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3448,
@@ -27049,7 +27049,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4431690,
@@ -27468,7 +27468,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 25.3,
               "budget": 25.3
             },
@@ -27542,7 +27542,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 17.4,
               "budget": 17.4
             },
@@ -27682,7 +27682,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 0.0,
               "budget": 17.4
             },
@@ -28159,7 +28159,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day"
+              "injury_status": "Out"
             },
             {
               "player_id": 4278077,
@@ -28331,7 +28331,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day"
+              "injury_status": "Out"
             },
             {
               "player_id": 4278077,
@@ -28543,7 +28543,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day"
+              "injury_status": "Out"
             },
             {
               "player_id": 5105817,
@@ -28695,7 +28695,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day"
+              "injury_status": "Out"
             },
             {
               "player_id": 4278077,
@@ -29039,7 +29039,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day"
+              "injury_status": "Out"
             },
             {
               "player_id": 4278077,
@@ -29211,7 +29211,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day"
+              "injury_status": "Out"
             },
             {
               "player_id": 4278077,
@@ -29584,7 +29584,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Day-To-Day",
+              "injury_status": "Out",
               "minutes_assigned": 29.8,
               "budget": 29.8
             },
@@ -36941,7 +36941,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Out"
             },
             {
               "player_id": 4432247,
@@ -37617,7 +37617,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4432816,
@@ -37978,7 +37978,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 18.0,
               "budget": 30.9
             },
@@ -38000,7 +38000,7 @@
               "is_shooter": 1,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "",
+              "injury_status": "Out",
               "minutes_assigned": 16.8,
               "budget": 16.8
             },
@@ -38423,7 +38423,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576086,
@@ -38595,7 +38595,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576086,
@@ -38767,7 +38767,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4431675,
@@ -38959,7 +38959,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4869780,
@@ -39111,7 +39111,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4576086,
@@ -39283,7 +39283,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4869780,
@@ -39627,7 +39627,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4277813,
@@ -40064,7 +40064,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 28.3,
               "budget": 28.3
             },
@@ -40819,7 +40819,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 3136195,
@@ -40979,7 +40979,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 3136195,
@@ -41125,7 +41125,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 3147657,
@@ -41291,7 +41291,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 3147657,
@@ -41797,7 +41797,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 3136195,
@@ -42539,7 +42539,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 4593803,
@@ -43381,7 +43381,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 4593803,
@@ -43561,7 +43561,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 4593803,
@@ -43713,7 +43713,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": ""
             },
             {
               "player_id": 4593803,
@@ -44396,7 +44396,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "",
               "minutes_assigned": 14.2,
               "budget": 14.2
             },
@@ -44492,7 +44492,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "",
               "minutes_assigned": 0.0,
               "budget": 14.2
             },
@@ -46616,7 +46616,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 9.5,
               "budget": 9.5
             }
@@ -46843,7 +46843,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -46903,7 +46903,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             }
           ],
           "predicted_net": 13.17,
@@ -46989,7 +46989,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -47049,7 +47049,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -47181,7 +47181,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -47221,7 +47221,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -47353,7 +47353,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -47393,7 +47393,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -47525,7 +47525,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4870562,
@@ -47565,7 +47565,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -47677,7 +47677,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -47717,7 +47717,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -47877,7 +47877,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105637,
@@ -47897,7 +47897,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -48029,7 +48029,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -48089,7 +48089,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             }
           ],
           "predicted_net": 10.35,
@@ -48201,7 +48201,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -48241,7 +48241,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": ""
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3059318,
@@ -48373,7 +48373,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 3912848,
@@ -48692,7 +48692,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 18.0,
               "budget": 25.2
             },
@@ -48780,7 +48780,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 10.7,
               "budget": 10.7
             }
@@ -48810,7 +48810,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 1,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 0.0,
               "budget": 25.2
             },
@@ -48876,7 +48876,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 0.0,
               "budget": 10.7
             },
@@ -53082,7 +53082,7 @@
               "is_shooter": 0,
               "is_handler": 1,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 13.8,
               "budget": 13.8
             },
@@ -57865,7 +57865,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4433134,
@@ -58855,7 +58855,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4433134,
@@ -59448,7 +59448,7 @@
               "is_shooter": 1,
               "is_handler": 0,
               "is_big": 0,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 18.3,
               "budget": 18.3
             },
@@ -62037,7 +62037,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105841,
@@ -62189,7 +62189,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105841,
@@ -62361,7 +62361,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5160992,
@@ -62533,7 +62533,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5160992,
@@ -62897,7 +62897,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 4278129,
@@ -63049,7 +63049,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105841,
@@ -63221,7 +63221,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105841,
@@ -63413,7 +63413,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105841,
@@ -63545,7 +63545,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out"
+              "injury_status": "Day-To-Day"
             },
             {
               "player_id": 5105841,
@@ -63812,7 +63812,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 28.8,
               "budget": 28.8
             },
@@ -64026,7 +64026,7 @@
               "is_shooter": 0,
               "is_handler": 0,
               "is_big": 1,
-              "injury_status": "Out",
+              "injury_status": "Day-To-Day",
               "minutes_assigned": 0.0,
               "budget": 28.8
             },

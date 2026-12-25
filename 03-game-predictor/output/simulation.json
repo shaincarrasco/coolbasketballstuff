@@ -1,11 +1,11 @@
 {
   "season": "2026-27",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "n_sims": 2000,
   "seed": 42,
   "sample_data": false,
   "live": true,
-  "schedule_note": "Published schedule as of 2026-12-24: 778 unplayed games. ",
+  "schedule_note": "Published schedule as of 2026-12-25: 778 unplayed games. ",
   "games_played": 453,
   "games_remaining": 778,
   "playoff_spots": 6,

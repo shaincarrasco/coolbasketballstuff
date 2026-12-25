@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-24T17:50:10+00:00",
+  "generated_at": "2026-12-25T17:51:16+00:00",
   "source": "espn",
-  "data_updated_at": "2026-12-24T17:49:54+00:00",
+  "data_updated_at": "2026-12-25T17:51:00+00:00",
   "sample_data": false,
   "disclaimer": "Not betting advice. Nothing here is guaranteed.",
   "model": {
@@ -153,7 +153,7 @@
       },
       "espn_id": "401909097",
       "tip_et": "12:00 PM",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_IN_PROGRESS"
     },
     {
       "game_id": "E401909101",
