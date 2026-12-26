@@ -1,158 +1,146 @@
 {
   "season": "2026-27",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "n_sims": 2000,
   "seed": 42,
   "sample_data": false,
   "live": true,
-  "schedule_note": "Published schedule as of 2026-12-25: 778 unplayed games. ",
-  "games_played": 453,
-  "games_remaining": 778,
+  "schedule_note": "Published schedule as of 2026-12-26: 773 unplayed games. ",
+  "games_played": 458,
+  "games_remaining": 773,
   "playoff_spots": 6,
   "method": "Elo win probabilities with in-path Elo updates (K=20, +80 home), random tiebreaks",
   "season_complete": false,
   "playoff_brier": null,
-  "focus": "IND",
+  "focus": "MIN",
   "focus_hist": [
     {
-      "wins": 25,
-      "n": 1
-    },
-    {
-      "wins": 26,
-      "n": 1
-    },
-    {
-      "wins": 27,
-      "n": 2
-    },
-    {
-      "wins": 28,
-      "n": 2
-    },
-    {
-      "wins": 29,
-      "n": 7
-    },
-    {
-      "wins": 30,
+      "wins": 32,
       "n": 3
     },
     {
-      "wins": 31,
-      "n": 12
-    },
-    {
-      "wins": 32,
-      "n": 23
-    },
-    {
       "wins": 33,
-      "n": 40
-    },
-    {
-      "wins": 34,
-      "n": 38
-    },
-    {
-      "wins": 35,
-      "n": 43
-    },
-    {
-      "wins": 36,
-      "n": 63
-    },
-    {
-      "wins": 37,
-      "n": 75
-    },
-    {
-      "wins": 38,
-      "n": 91
-    },
-    {
-      "wins": 39,
-      "n": 118
-    },
-    {
-      "wins": 40,
-      "n": 113
-    },
-    {
-      "wins": 41,
-      "n": 134
-    },
-    {
-      "wins": 42,
-      "n": 141
-    },
-    {
-      "wins": 43,
-      "n": 142
-    },
-    {
-      "wins": 44,
-      "n": 136
-    },
-    {
-      "wins": 45,
-      "n": 151
-    },
-    {
-      "wins": 46,
-      "n": 137
-    },
-    {
-      "wins": 47,
-      "n": 121
-    },
-    {
-      "wins": 48,
-      "n": 100
-    },
-    {
-      "wins": 49,
-      "n": 83
-    },
-    {
-      "wins": 50,
-      "n": 77
-    },
-    {
-      "wins": 51,
-      "n": 51
-    },
-    {
-      "wins": 52,
-      "n": 33
-    },
-    {
-      "wins": 53,
-      "n": 28
-    },
-    {
-      "wins": 54,
-      "n": 16
-    },
-    {
-      "wins": 55,
-      "n": 10
-    },
-    {
-      "wins": 56,
-      "n": 2
-    },
-    {
-      "wins": 57,
       "n": 4
     },
     {
+      "wins": 34,
+      "n": 4
+    },
+    {
+      "wins": 35,
+      "n": 8
+    },
+    {
+      "wins": 36,
+      "n": 18
+    },
+    {
+      "wins": 37,
+      "n": 26
+    },
+    {
+      "wins": 38,
+      "n": 39
+    },
+    {
+      "wins": 39,
+      "n": 32
+    },
+    {
+      "wins": 40,
+      "n": 60
+    },
+    {
+      "wins": 41,
+      "n": 68
+    },
+    {
+      "wins": 42,
+      "n": 100
+    },
+    {
+      "wins": 43,
+      "n": 95
+    },
+    {
+      "wins": 44,
+      "n": 126
+    },
+    {
+      "wins": 45,
+      "n": 115
+    },
+    {
+      "wins": 46,
+      "n": 143
+    },
+    {
+      "wins": 47,
+      "n": 158
+    },
+    {
+      "wins": 48,
+      "n": 150
+    },
+    {
+      "wins": 49,
+      "n": 150
+    },
+    {
+      "wins": 50,
+      "n": 122
+    },
+    {
+      "wins": 51,
+      "n": 124
+    },
+    {
+      "wins": 52,
+      "n": 106
+    },
+    {
+      "wins": 53,
+      "n": 83
+    },
+    {
+      "wins": 54,
+      "n": 87
+    },
+    {
+      "wins": 55,
+      "n": 51
+    },
+    {
+      "wins": 56,
+      "n": 46
+    },
+    {
+      "wins": 57,
+      "n": 30
+    },
+    {
       "wins": 58,
-      "n": 1
+      "n": 14
     },
     {
       "wins": 59,
+      "n": 15
+    },
+    {
+      "wins": 60,
+      "n": 7
+    },
+    {
+      "wins": 61,
+      "n": 11
+    },
+    {
+      "wins": 62,
       "n": 1
+    },
+    {
+      "wins": 63,
+      "n": 4
     }
   ],
   "teams": [
@@ -160,18 +148,18 @@
       "team": "BOS",
       "name": "Boston Celtics",
       "conf": "East",
-      "elo": 1774.6,
-      "w": 22,
+      "elo": 1785.4,
+      "w": 23,
       "l": 8,
-      "gp": 30,
+      "gp": 31,
       "sched_g": 82,
-      "exp_w": 64.1,
-      "sd_w": 4.0,
-      "w_lo": 57,
+      "exp_w": 64.7,
+      "sd_w": 3.8,
+      "w_lo": 58,
       "w_hi": 70,
       "playoff": 1.0,
-      "top_seed": 0.944,
-      "seed_mean": 1.07,
+      "top_seed": 0.958,
+      "seed_mean": 1.05,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -185,13 +173,13 @@
       "l": 11,
       "gp": 29,
       "sched_g": 82,
-      "exp_w": 51.8,
-      "sd_w": 5.1,
-      "w_lo": 43,
+      "exp_w": 51.6,
+      "sd_w": 5.4,
+      "w_lo": 42,
       "w_hi": 60,
-      "playoff": 0.945,
-      "top_seed": 0.0315,
-      "seed_mean": 3.24,
+      "playoff": 0.921,
+      "top_seed": 0.0255,
+      "seed_mean": 3.44,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -200,18 +188,38 @@
       "team": "MIA",
       "name": "Miami Heat",
       "conf": "East",
-      "elo": 1564.3,
+      "elo": 1553.5,
       "w": 20,
-      "l": 10,
-      "gp": 30,
+      "l": 11,
+      "gp": 31,
       "sched_g": 82,
-      "exp_w": 49.9,
+      "exp_w": 48.4,
+      "sd_w": 5.4,
+      "w_lo": 39,
+      "w_hi": 57,
+      "playoff": 0.82,
+      "top_seed": 0.004,
+      "seed_mean": 4.53,
+      "final_w": null,
+      "final_l": null,
+      "made_playoffs": null
+    },
+    {
+      "team": "PHI",
+      "name": "Philadelphia 76ers",
+      "conf": "East",
+      "elo": 1534.6,
+      "w": 20,
+      "l": 11,
+      "gp": 31,
+      "sched_g": 82,
+      "exp_w": 48.2,
       "sd_w": 5.3,
-      "w_lo": 41,
-      "w_hi": 58,
-      "playoff": 0.896,
-      "top_seed": 0.0145,
-      "seed_mean": 3.85,
+      "w_lo": 39,
+      "w_hi": 57,
+      "playoff": 0.816,
+      "top_seed": 0.0075,
+      "seed_mean": 4.61,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -225,33 +233,13 @@
       "l": 13,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 48.1,
+      "exp_w": 48.0,
       "sd_w": 5.5,
       "w_lo": 39,
       "w_hi": 57,
-      "playoff": 0.8085,
-      "top_seed": 0.0065,
-      "seed_mean": 4.6,
-      "final_w": null,
-      "final_l": null,
-      "made_playoffs": null
-    },
-    {
-      "team": "PHI",
-      "name": "Philadelphia 76ers",
-      "conf": "East",
-      "elo": 1475.0,
-      "w": 19,
-      "l": 11,
-      "gp": 30,
-      "sched_g": 82,
-      "exp_w": 43.6,
-      "sd_w": 5.4,
-      "w_lo": 35,
-      "w_hi": 53,
-      "playoff": 0.543,
-      "top_seed": 0.001,
-      "seed_mean": 6.46,
+      "playoff": 0.792,
+      "top_seed": 0.0035,
+      "seed_mean": 4.73,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -265,13 +253,13 @@
       "l": 17,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 43.0,
-      "sd_w": 5.3,
+      "exp_w": 43.1,
+      "sd_w": 5.2,
       "w_lo": 34,
-      "w_hi": 51,
-      "playoff": 0.495,
-      "top_seed": 0.001,
-      "seed_mean": 6.74,
+      "w_hi": 52,
+      "playoff": 0.4685,
+      "top_seed": 0.0015,
+      "seed_mean": 6.86,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -285,13 +273,13 @@
       "l": 14,
       "gp": 29,
       "sched_g": 82,
-      "exp_w": 41.5,
-      "sd_w": 5.4,
+      "exp_w": 41.6,
+      "sd_w": 5.6,
       "w_lo": 32,
-      "w_hi": 50,
-      "playoff": 0.3895,
-      "top_seed": 0.0005,
-      "seed_mean": 7.44,
+      "w_hi": 51,
+      "playoff": 0.3785,
+      "top_seed": 0.0,
+      "seed_mean": 7.52,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -305,13 +293,13 @@
       "l": 17,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 41.2,
-      "sd_w": 5.5,
+      "exp_w": 41.0,
+      "sd_w": 5.4,
       "w_lo": 32,
       "w_hi": 50,
-      "playoff": 0.377,
-      "top_seed": 0.001,
-      "seed_mean": 7.56,
+      "playoff": 0.314,
+      "top_seed": 0.0,
+      "seed_mean": 7.8,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -327,11 +315,11 @@
       "sched_g": 82,
       "exp_w": 38.9,
       "sd_w": 5.2,
-      "w_lo": 31,
-      "w_hi": 48,
-      "playoff": 0.2055,
+      "w_lo": 30,
+      "w_hi": 47,
+      "playoff": 0.1885,
       "top_seed": 0.0,
-      "seed_mean": 8.71,
+      "seed_mean": 8.79,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -340,18 +328,18 @@
       "team": "NY",
       "name": "New York Knicks",
       "conf": "East",
-      "elo": 1454.5,
+      "elo": 1449.3,
       "w": 15,
-      "l": 15,
-      "gp": 30,
+      "l": 16,
+      "gp": 31,
       "sched_g": 82,
-      "exp_w": 37.8,
+      "exp_w": 37.4,
       "sd_w": 5.4,
       "w_lo": 29,
-      "w_hi": 47,
-      "playoff": 0.1575,
+      "w_hi": 46,
+      "playoff": 0.1305,
       "top_seed": 0.0,
-      "seed_mean": 9.22,
+      "seed_mean": 9.5,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -365,13 +353,13 @@
       "l": 18,
       "gp": 29,
       "sched_g": 82,
-      "exp_w": 35.9,
-      "sd_w": 5.6,
-      "w_lo": 27,
-      "w_hi": 45,
-      "playoff": 0.1065,
+      "exp_w": 36.4,
+      "sd_w": 5.5,
+      "w_lo": 28,
+      "w_hi": 46,
+      "playoff": 0.114,
       "top_seed": 0.0,
-      "seed_mean": 9.96,
+      "seed_mean": 9.89,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -385,13 +373,13 @@
       "l": 18,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 32.6,
+      "exp_w": 32.4,
       "sd_w": 5.5,
       "w_lo": 24,
       "w_hi": 42,
-      "playoff": 0.0455,
+      "playoff": 0.033,
       "top_seed": 0.0,
-      "seed_mean": 11.35,
+      "seed_mean": 11.48,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -409,9 +397,9 @@
       "sd_w": 5.2,
       "w_lo": 24,
       "w_hi": 41,
-      "playoff": 0.029,
+      "playoff": 0.022,
       "top_seed": 0.0,
-      "seed_mean": 11.56,
+      "seed_mean": 11.59,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -425,13 +413,13 @@
       "l": 20,
       "gp": 31,
       "sched_g": 82,
-      "exp_w": 26.6,
+      "exp_w": 26.7,
       "sd_w": 4.8,
-      "w_lo": 20,
+      "w_lo": 19,
       "w_hi": 35,
       "playoff": 0.002,
       "top_seed": 0.0,
-      "seed_mean": 13.35,
+      "seed_mean": 13.32,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -445,13 +433,13 @@
       "l": 27,
       "gp": 32,
       "sched_g": 82,
-      "exp_w": 16.9,
-      "sd_w": 4.3,
-      "w_lo": 10,
+      "exp_w": 16.8,
+      "sd_w": 4.1,
+      "w_lo": 11,
       "w_hi": 24,
       "playoff": 0.0,
       "top_seed": 0.0,
-      "seed_mean": 14.89,
+      "seed_mean": 14.9,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -460,18 +448,18 @@
       "team": "SA",
       "name": "San Antonio Spurs",
       "conf": "West",
-      "elo": 1721.3,
-      "w": 26,
+      "elo": 1726.4,
+      "w": 27,
       "l": 6,
-      "gp": 32,
+      "gp": 33,
       "sched_g": 82,
-      "exp_w": 62.4,
-      "sd_w": 4.5,
+      "exp_w": 63.1,
+      "sd_w": 4.4,
       "w_lo": 55,
-      "w_hi": 69,
-      "playoff": 0.9945,
-      "top_seed": 0.5195,
-      "seed_mean": 1.81,
+      "w_hi": 70,
+      "playoff": 0.9975,
+      "top_seed": 0.648,
+      "seed_mean": 1.53,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -485,13 +473,13 @@
       "l": 8,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 59.4,
-      "sd_w": 4.8,
-      "w_lo": 51,
-      "w_hi": 66,
-      "playoff": 0.977,
-      "top_seed": 0.247,
-      "seed_mean": 2.59,
+      "exp_w": 59.6,
+      "sd_w": 4.7,
+      "w_lo": 52,
+      "w_hi": 67,
+      "playoff": 0.983,
+      "top_seed": 0.2525,
+      "seed_mean": 2.37,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -500,18 +488,38 @@
       "team": "LAL",
       "name": "Los Angeles Lakers",
       "conf": "West",
-      "elo": 1670.9,
+      "elo": 1611.4,
       "w": 23,
-      "l": 7,
-      "gp": 30,
+      "l": 8,
+      "gp": 31,
       "sched_g": 82,
-      "exp_w": 59.1,
-      "sd_w": 4.8,
-      "w_lo": 51,
-      "w_hi": 67,
-      "playoff": 0.9815,
-      "top_seed": 0.204,
-      "seed_mean": 2.67,
+      "exp_w": 54.3,
+      "sd_w": 5.2,
+      "w_lo": 45,
+      "w_hi": 62,
+      "playoff": 0.8825,
+      "top_seed": 0.052,
+      "seed_mean": 4.0,
+      "final_w": null,
+      "final_l": null,
+      "made_playoffs": null
+    },
+    {
+      "team": "DEN",
+      "name": "Denver Nuggets",
+      "conf": "West",
+      "elo": 1613.3,
+      "w": 17,
+      "l": 12,
+      "gp": 29,
+      "sched_g": 82,
+      "exp_w": 51.8,
+      "sd_w": 5.0,
+      "w_lo": 43,
+      "w_hi": 60,
+      "playoff": 0.792,
+      "top_seed": 0.0195,
+      "seed_mean": 4.93,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -525,33 +533,13 @@
       "l": 11,
       "gp": 29,
       "sched_g": 82,
-      "exp_w": 50.4,
-      "sd_w": 5.5,
-      "w_lo": 41,
-      "w_hi": 59,
-      "playoff": 0.677,
-      "top_seed": 0.0085,
-      "seed_mean": 5.59,
-      "final_w": null,
-      "final_l": null,
-      "made_playoffs": null
-    },
-    {
-      "team": "DEN",
-      "name": "Denver Nuggets",
-      "conf": "West",
-      "elo": 1597.5,
-      "w": 16,
-      "l": 12,
-      "gp": 28,
-      "sched_g": 82,
-      "exp_w": 50.4,
-      "sd_w": 5.2,
-      "w_lo": 41,
-      "w_hi": 59,
-      "playoff": 0.6945,
-      "top_seed": 0.008,
-      "seed_mean": 5.62,
+      "exp_w": 50.8,
+      "sd_w": 5.3,
+      "w_lo": 42,
+      "w_hi": 60,
+      "playoff": 0.6955,
+      "top_seed": 0.019,
+      "seed_mean": 5.39,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -560,18 +548,18 @@
       "team": "MIN",
       "name": "Minnesota Timberwolves",
       "conf": "West",
-      "elo": 1590.1,
+      "elo": 1558.6,
       "w": 21,
-      "l": 10,
-      "gp": 31,
+      "l": 11,
+      "gp": 32,
       "sched_g": 82,
-      "exp_w": 50.0,
+      "exp_w": 47.5,
       "sd_w": 5.3,
-      "w_lo": 41,
-      "w_hi": 58,
-      "playoff": 0.6805,
-      "top_seed": 0.01,
-      "seed_mean": 5.69,
+      "w_lo": 38,
+      "w_hi": 56,
+      "playoff": 0.468,
+      "top_seed": 0.005,
+      "seed_mean": 6.65,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -585,13 +573,33 @@
       "l": 11,
       "gp": 32,
       "sched_g": 82,
-      "exp_w": 46.8,
+      "exp_w": 46.9,
       "sd_w": 5.2,
       "w_lo": 38,
       "w_hi": 55,
-      "playoff": 0.399,
-      "top_seed": 0.003,
-      "seed_mean": 6.98,
+      "playoff": 0.4225,
+      "top_seed": 0.0025,
+      "seed_mean": 6.88,
+      "final_w": null,
+      "final_l": null,
+      "made_playoffs": null
+    },
+    {
+      "team": "OKC",
+      "name": "Oklahoma City Thunder",
+      "conf": "West",
+      "elo": 1549.3,
+      "w": 17,
+      "l": 14,
+      "gp": 31,
+      "sched_g": 82,
+      "exp_w": 45.3,
+      "sd_w": 5.4,
+      "w_lo": 36,
+      "w_hi": 54,
+      "playoff": 0.329,
+      "top_seed": 0.0005,
+      "seed_mean": 7.47,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -605,33 +613,13 @@
       "l": 13,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 44.3,
-      "sd_w": 5.4,
-      "w_lo": 36,
-      "w_hi": 54,
-      "playoff": 0.2465,
-      "top_seed": 0.0,
-      "seed_mean": 7.87,
-      "final_w": null,
-      "final_l": null,
-      "made_playoffs": null
-    },
-    {
-      "team": "OKC",
-      "name": "Oklahoma City Thunder",
-      "conf": "West",
-      "elo": 1517.7,
-      "w": 16,
-      "l": 14,
-      "gp": 30,
-      "sched_g": 82,
-      "exp_w": 42.7,
+      "exp_w": 44.6,
       "sd_w": 5.5,
-      "w_lo": 33,
-      "w_hi": 52,
-      "playoff": 0.182,
-      "top_seed": 0.0,
-      "seed_mean": 8.43,
+      "w_lo": 36,
+      "w_hi": 53,
+      "playoff": 0.279,
+      "top_seed": 0.001,
+      "seed_mean": 7.74,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -645,13 +633,13 @@
       "l": 15,
       "gp": 30,
       "sched_g": 82,
-      "exp_w": 42.2,
-      "sd_w": 5.3,
+      "exp_w": 42.0,
+      "sd_w": 5.4,
       "w_lo": 33,
       "w_hi": 51,
-      "playoff": 0.1495,
+      "playoff": 0.142,
       "top_seed": 0.0,
-      "seed_mean": 8.62,
+      "seed_mean": 8.67,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -660,18 +648,18 @@
       "team": "GS",
       "name": "Golden State Warriors",
       "conf": "West",
-      "elo": 1427.4,
+      "elo": 1411.7,
       "w": 15,
-      "l": 15,
-      "gp": 30,
+      "l": 16,
+      "gp": 31,
       "sched_g": 82,
-      "exp_w": 36.2,
-      "sd_w": 5.3,
-      "w_lo": 28,
-      "w_hi": 45,
-      "playoff": 0.018,
+      "exp_w": 35.0,
+      "sd_w": 5.2,
+      "w_lo": 27,
+      "w_hi": 44,
+      "playoff": 0.009,
       "top_seed": 0.0,
-      "seed_mean": 10.35,
+      "seed_mean": 10.64,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -686,12 +674,12 @@
       "gp": 31,
       "sched_g": 82,
       "exp_w": 27.2,
-      "sd_w": 4.9,
+      "sd_w": 5.1,
       "w_lo": 19,
-      "w_hi": 35,
+      "w_hi": 36,
       "playoff": 0.0,
       "top_seed": 0.0,
-      "seed_mean": 12.15,
+      "seed_mean": 12.11,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -705,13 +693,13 @@
       "l": 23,
       "gp": 29,
       "sched_g": 82,
-      "exp_w": 21.3,
-      "sd_w": 4.9,
+      "exp_w": 21.1,
+      "sd_w": 4.7,
       "w_lo": 14,
       "w_hi": 30,
       "playoff": 0.0,
       "top_seed": 0.0,
-      "seed_mean": 13.26,
+      "seed_mean": 13.25,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -725,13 +713,13 @@
       "l": 24,
       "gp": 32,
       "sched_g": 82,
-      "exp_w": 18.3,
-      "sd_w": 3.9,
-      "w_lo": 13,
+      "exp_w": 18.2,
+      "sd_w": 4.0,
+      "w_lo": 12,
       "w_hi": 25,
       "playoff": 0.0,
       "top_seed": 0.0,
-      "seed_mean": 13.89,
+      "seed_mean": 13.87,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
@@ -745,13 +733,13 @@
       "l": 25,
       "gp": 29,
       "sched_g": 82,
-      "exp_w": 15.2,
-      "sd_w": 4.3,
+      "exp_w": 15.0,
+      "sd_w": 4.0,
       "w_lo": 9,
-      "w_hi": 23,
+      "w_hi": 22,
       "playoff": 0.0,
       "top_seed": 0.0,
-      "seed_mean": 14.48,
+      "seed_mean": 14.51,
       "final_w": null,
       "final_l": null,
       "made_playoffs": null
