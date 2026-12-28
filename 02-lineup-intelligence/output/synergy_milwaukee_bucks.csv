@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Kasparas Jakucionis,Jericho Sims,455,36.632,4.775,31.86
-Pete Nance,Jericho Sims,455,35.672,3.814,31.86
-Jaime Jaquez Jr.,Jericho Sims,455,35.653,3.796,31.86
-Kel'el Ware,Jericho Sims,455,35.35,3.493,31.86
-Kel'el Ware,Kasparas Jakucionis,455,35.093,3.235,31.86
-Jaime Jaquez Jr.,Kasparas Jakucionis,455,35.045,3.188,31.86
-Kel'el Ware,Jaime Jaquez Jr.,455,35.024,3.166,31.86
-Jericho Sims,Bogoljub Markovic,455,34.896,3.039,31.86
-Tyler Herro,Jericho Sims,455,34.812,2.955,31.86
-Jericho Sims,Caris LeVert,455,34.51,2.652,31.86
-Kasparas Jakucionis,Caris LeVert,455,34.484,2.626,31.86
-Ousmane Dieng,Jericho Sims,455,34.309,2.452,31.86
-Kyle Kuzma,Jericho Sims,455,34.258,2.4,31.86
-Kasparas Jakucionis,Cormac Ryan,455,34.121,2.264,31.86
-Jaime Jaquez Jr.,Caris LeVert,455,34.116,2.258,31.86
-Myles Turner,Jericho Sims,455,34.107,2.249,31.86
-Jaime Jaquez Jr.,Cormac Ryan,455,33.937,2.079,31.86
-Brayden Burries,Kasparas Jakucionis,455,33.932,2.075,31.86
-Jericho Sims,Cormac Ryan,455,33.854,1.997,31.86
-Tyler Herro,Jaime Jaquez Jr.,455,33.844,1.987,31.86
-Kel'el Ware,Caris LeVert,455,33.843,1.985,31.86
-Kyle Kuzma,Jaime Jaquez Jr.,455,33.599,1.742,31.86
-Tyler Herro,Kel'el Ware,455,33.568,1.711,31.86
-Jaime Jaquez Jr.,Pete Nance,455,33.55,1.693,31.86
-Jaime Jaquez Jr.,Bogoljub Markovic,455,33.425,1.567,31.86
-Kasparas Jakucionis,Bogoljub Markovic,455,33.42,1.563,31.86
-Kyle Kuzma,Kasparas Jakucionis,455,33.402,1.545,31.86
-Brayden Burries,Jaime Jaquez Jr.,455,33.396,1.538,31.86
-Kel'el Ware,Kyle Kuzma,455,33.351,1.494,31.86
-Tyler Herro,Kasparas Jakucionis,455,33.323,1.466,31.86
-Kasparas Jakucionis,Pete Nance,455,33.321,1.463,31.86
-Brayden Burries,Jericho Sims,455,33.29,1.433,31.86
-Nate Ament,Jericho Sims,455,33.191,1.333,31.86
-AJ Green,Jericho Sims,455,33.176,1.319,31.86
-Kel'el Ware,Pete Nance,455,33.16,1.302,31.86
-Ryan Rollins,Kasparas Jakucionis,455,33.143,1.285,31.86
-Ryan Rollins,Jericho Sims,455,33.123,1.266,31.86
-Jaime Jaquez Jr.,Myles Turner,455,33.087,1.23,31.86
-Kel'el Ware,Ousmane Dieng,455,33.007,1.15,31.86
-Myles Turner,Kasparas Jakucionis,455,32.998,1.141,31.86
-Kel'el Ware,Bogoljub Markovic,455,32.937,1.079,31.86
-Kel'el Ware,Cormac Ryan,455,32.909,1.052,31.86
-Ryan Rollins,Kel'el Ware,455,32.847,0.989,31.86
-Ryan Rollins,Jaime Jaquez Jr.,455,32.83,0.973,31.86
-Brayden Burries,Ryan Rollins,455,32.718,0.86,31.86
-Tyler Herro,Cormac Ryan,455,32.666,0.808,31.86
-Tyler Herro,Brayden Burries,455,32.644,0.786,31.86
-Jericho Sims,Kam Jones,455,32.624,0.767,31.86
-Brayden Burries,Kel'el Ware,455,32.534,0.677,31.86
-Tyler Herro,Kyle Kuzma,455,32.529,0.672,31.86
-Ryan Rollins,Cormac Ryan,455,32.506,0.648,31.86
-Brayden Burries,Caris LeVert,455,32.479,0.621,31.86
-Jaime Jaquez Jr.,AJ Green,455,32.471,0.614,31.86
-Brayden Burries,Cormac Ryan,455,32.411,0.554,31.86
-Tyler Herro,Caris LeVert,455,32.295,0.437,31.86
-AJ Green,Kasparas Jakucionis,455,32.281,0.423,31.86
-Ryan Rollins,Caris LeVert,455,32.276,0.418,31.86
-Kyle Kuzma,Caris LeVert,455,32.117,0.26,31.86
-Ousmane Dieng,Kasparas Jakucionis,455,32.07,0.213,31.86
-Caris LeVert,Bogoljub Markovic,455,32.05,0.192,31.86
-Tyler Herro,Ryan Rollins,455,32.019,0.162,31.86
-Jaime Jaquez Jr.,Ousmane Dieng,455,32.005,0.148,31.86
-Ryan Rollins,Kyle Kuzma,455,31.98,0.122,31.86
-Pete Nance,Bogoljub Markovic,455,31.972,0.115,31.86
-Kyle Kuzma,Bogoljub Markovic,455,31.915,0.058,31.86
-Caris LeVert,Cormac Ryan,455,31.893,0.035,31.86
-Tyler Herro,Bogoljub Markovic,455,31.819,-0.039,31.86
-Kel'el Ware,Myles Turner,455,31.804,-0.054,31.86
-Pete Nance,Caris LeVert,455,31.796,-0.062,31.86
-Kyle Kuzma,Cormac Ryan,455,31.786,-0.071,31.86
-Kyle Kuzma,Pete Nance,455,31.72,-0.137,31.86
-Jaime Jaquez Jr.,Nate Ament,455,31.633,-0.224,31.86
-Kel'el Ware,Nate Ament,455,31.609,-0.249,31.86
-Kel'el Ware,AJ Green,455,31.587,-0.27,31.86
-Ousmane Dieng,Bogoljub Markovic,455,31.579,-0.278,31.86
-Brayden Burries,Kyle Kuzma,455,31.577,-0.28,31.86
-Tyler Herro,Myles Turner,455,31.498,-0.359,31.86
-Kyle Kuzma,Myles Turner,455,31.487,-0.371,31.86
-Ousmane Dieng,Pete Nance,455,31.474,-0.383,31.86
-Myles Turner,Pete Nance,455,31.405,-0.452,31.86
-Cormac Ryan,Bogoljub Markovic,455,31.376,-0.481,31.86
-Ousmane Dieng,Caris LeVert,455,31.358,-0.499,31.86
-Nate Ament,Kasparas Jakucionis,455,31.324,-0.533,31.86
-Ryan Rollins,Bogoljub Markovic,455,31.32,-0.537,31.86
-Myles Turner,Caris LeVert,455,31.294,-0.564,31.86
-Kel'el Ware,Kam Jones,455,31.274,-0.584,31.86
-Brayden Burries,Bogoljub Markovic,455,31.252,-0.605,31.86
-Brayden Burries,Pete Nance,455,31.219,-0.639,31.86
-Myles Turner,Bogoljub Markovic,455,31.203,-0.654,31.86
-Myles Turner,Ousmane Dieng,455,31.071,-0.787,31.86
-Tyler Herro,Pete Nance,455,31.059,-0.799,31.86
-Kasparas Jakucionis,Kam Jones,455,31.055,-0.802,31.86
-Ryan Rollins,Myles Turner,455,30.94,-0.917,31.86
-Kyle Kuzma,Ousmane Dieng,455,30.881,-0.976,31.86
-Brayden Burries,Myles Turner,455,30.849,-1.008,31.86
-Pete Nance,Cormac Ryan,455,30.744,-1.114,31.86
-Brayden Burries,AJ Green,455,30.732,-1.125,31.86
-Ryan Rollins,Pete Nance,455,30.667,-1.191,31.86
-Tyler Herro,AJ Green,455,30.586,-1.272,31.86
-Tyler Herro,Ousmane Dieng,455,30.576,-1.282,31.86
-Myles Turner,Cormac Ryan,455,30.572,-1.286,31.86
-Jaime Jaquez Jr.,Kam Jones,455,30.506,-1.351,31.86
-Brayden Burries,Ousmane Dieng,455,30.495,-1.363,31.86
-Ousmane Dieng,Cormac Ryan,455,30.428,-1.429,31.86
-Caris LeVert,Kam Jones,455,30.325,-1.532,31.86
-Ryan Rollins,Ousmane Dieng,455,30.302,-1.556,31.86
-Kyle Kuzma,AJ Green,455,30.294,-1.563,31.86
-AJ Green,Caris LeVert,455,30.268,-1.59,31.86
-Ryan Rollins,AJ Green,455,30.207,-1.65,31.86
-AJ Green,Cormac Ryan,455,30.012,-1.845,31.86
-Nate Ament,Bogoljub Markovic,455,29.994,-1.863,31.86
-Kyle Kuzma,Nate Ament,455,29.982,-1.875,31.86
-Nate Ament,Ousmane Dieng,455,29.932,-1.926,31.86
-Nate Ament,Caris LeVert,455,29.925,-1.933,31.86
-Cormac Ryan,Kam Jones,455,29.909,-1.949,31.86
-Tyler Herro,Nate Ament,455,29.908,-1.95,31.86
-Brayden Burries,Kam Jones,455,29.875,-1.982,31.86
-Bogoljub Markovic,Kam Jones,455,29.85,-2.007,31.86
-AJ Green,Bogoljub Markovic,455,29.761,-2.096,31.86
-Nate Ament,Pete Nance,455,29.754,-2.104,31.86
-AJ Green,Myles Turner,455,29.698,-2.159,31.86
-Pete Nance,Kam Jones,455,29.66,-2.197,31.86
-Ryan Rollins,Nate Ament,455,29.611,-2.246,31.86
-Myles Turner,Nate Ament,455,29.562,-2.295,31.86
-Brayden Burries,Nate Ament,455,29.5,-2.357,31.86
-AJ Green,Pete Nance,455,29.391,-2.466,31.86
-Myles Turner,Kam Jones,455,29.386,-2.471,31.86
-Kyle Kuzma,Kam Jones,455,29.366,-2.492,31.86
-AJ Green,Ousmane Dieng,455,29.096,-2.762,31.86
-Ryan Rollins,Kam Jones,455,29.02,-2.838,31.86
-Nate Ament,Cormac Ryan,455,28.991,-2.866,31.86
-Tyler Herro,Kam Jones,455,28.918,-2.939,31.86
-Ousmane Dieng,Kam Jones,455,28.704,-3.153,31.86
-Nate Ament,Kam Jones,455,28.449,-3.408,31.86
-AJ Green,Kam Jones,455,28.126,-3.731,31.86
-AJ Green,Nate Ament,455,27.276,-4.582,31.86
+Kasparas Jakucionis,Jericho Sims,455,37.495,5.155,32.34
+Kel'el Ware,Jericho Sims,455,37.053,4.713,32.34
+Jaime Jaquez Jr.,Jericho Sims,455,36.631,4.291,32.34
+Pete Nance,Jericho Sims,455,36.383,4.042,32.34
+Jericho Sims,Bogoljub Markovic,455,36.061,3.72,32.34
+Kel'el Ware,Kasparas Jakucionis,455,35.94,3.599,32.34
+Kel'el Ware,Jaime Jaquez Jr.,455,35.818,3.477,32.34
+Jaime Jaquez Jr.,Kasparas Jakucionis,455,35.649,3.308,32.34
+Myles Turner,Jericho Sims,455,35.633,3.292,32.34
+Tyler Herro,Jericho Sims,455,35.556,3.215,32.34
+Jericho Sims,Caris LeVert,455,35.399,3.058,32.34
+Jericho Sims,Cormac Ryan,455,35.266,2.925,32.34
+Kyle Kuzma,Jericho Sims,455,35.193,2.853,32.34
+Ousmane Dieng,Jericho Sims,455,35.172,2.832,32.34
+Nate Ament,Jericho Sims,455,34.844,2.503,32.34
+Kel'el Ware,Caris LeVert,455,34.646,2.305,32.34
+Kel'el Ware,Bogoljub Markovic,455,34.631,2.29,32.34
+Kasparas Jakucionis,Caris LeVert,455,34.542,2.201,32.34
+Tyler Herro,Jaime Jaquez Jr.,455,34.514,2.174,32.34
+Brayden Burries,Kasparas Jakucionis,455,34.511,2.17,32.34
+Kasparas Jakucionis,Cormac Ryan,455,34.375,2.034,32.34
+Kel'el Ware,Pete Nance,455,34.349,2.009,32.34
+Brayden Burries,Jericho Sims,455,34.205,1.864,32.34
+Tyler Herro,Kel'el Ware,455,34.202,1.861,32.34
+Kasparas Jakucionis,Bogoljub Markovic,455,34.174,1.834,32.34
+Jaime Jaquez Jr.,Caris LeVert,455,34.152,1.811,32.34
+Jaime Jaquez Jr.,Cormac Ryan,455,34.14,1.799,32.34
+Kel'el Ware,Kyle Kuzma,455,34.093,1.752,32.34
+Jaime Jaquez Jr.,Bogoljub Markovic,455,34.075,1.734,32.34
+Kyle Kuzma,Jaime Jaquez Jr.,455,34.059,1.718,32.34
+Kyle Kuzma,Kasparas Jakucionis,455,34.001,1.66,32.34
+Brayden Burries,Jaime Jaquez Jr.,455,33.916,1.575,32.34
+Tyler Herro,Kasparas Jakucionis,455,33.877,1.536,32.34
+AJ Green,Jericho Sims,455,33.831,1.49,32.34
+Kel'el Ware,Myles Turner,455,33.798,1.458,32.34
+Ryan Rollins,Jericho Sims,455,33.742,1.401,32.34
+Kel'el Ware,Cormac Ryan,455,33.644,1.304,32.34
+Kel'el Ware,Ousmane Dieng,455,33.638,1.298,32.34
+Ryan Rollins,Kasparas Jakucionis,455,33.612,1.271,32.34
+Jericho Sims,Kam Jones,455,33.581,1.24,32.34
+Myles Turner,Kasparas Jakucionis,455,33.564,1.223,32.34
+Jaime Jaquez Jr.,Myles Turner,455,33.53,1.189,32.34
+Jaime Jaquez Jr.,Pete Nance,455,33.481,1.141,32.34
+Kasparas Jakucionis,Pete Nance,455,33.401,1.061,32.34
+Ryan Rollins,Jaime Jaquez Jr.,455,33.359,1.018,32.34
+Brayden Burries,Kel'el Ware,455,33.315,0.974,32.34
+Kel'el Ware,Nate Ament,455,33.264,0.924,32.34
+Ryan Rollins,Kel'el Ware,455,33.146,0.805,32.34
+Tyler Herro,Brayden Burries,455,32.856,0.516,32.34
+Brayden Burries,Ryan Rollins,455,32.832,0.492,32.34
+Tyler Herro,Cormac Ryan,455,32.78,0.439,32.34
+Tyler Herro,Kyle Kuzma,455,32.753,0.413,32.34
+Caris LeVert,Bogoljub Markovic,455,32.719,0.378,32.34
+Myles Turner,Caris LeVert,455,32.544,0.203,32.34
+Jaime Jaquez Jr.,Nate Ament,455,32.511,0.171,32.34
+Nate Ament,Kasparas Jakucionis,455,32.509,0.168,32.34
+Pete Nance,Bogoljub Markovic,455,32.48,0.14,32.34
+Brayden Burries,Cormac Ryan,455,32.459,0.118,32.34
+Ryan Rollins,Cormac Ryan,455,32.452,0.111,32.34
+Caris LeVert,Cormac Ryan,455,32.434,0.093,32.34
+Brayden Burries,Caris LeVert,455,32.429,0.088,32.34
+Ousmane Dieng,Kasparas Jakucionis,455,32.417,0.076,32.34
+Jaime Jaquez Jr.,AJ Green,455,32.352,0.011,32.34
+Myles Turner,Bogoljub Markovic,455,32.33,-0.011,32.34
+Tyler Herro,Caris LeVert,455,32.319,-0.022,32.34
+Tyler Herro,Bogoljub Markovic,455,32.316,-0.025,32.34
+Kyle Kuzma,Bogoljub Markovic,455,32.313,-0.027,32.34
+Kyle Kuzma,Caris LeVert,455,32.3,-0.041,32.34
+Ryan Rollins,Caris LeVert,455,32.242,-0.099,32.34
+Myles Turner,Pete Nance,455,32.166,-0.174,32.34
+Pete Nance,Caris LeVert,455,32.165,-0.176,32.34
+Ousmane Dieng,Bogoljub Markovic,455,32.113,-0.228,32.34
+Ryan Rollins,Kyle Kuzma,455,32.107,-0.233,32.34
+Jaime Jaquez Jr.,Ousmane Dieng,455,32.085,-0.256,32.34
+Kasparas Jakucionis,Kam Jones,455,32.028,-0.312,32.34
+Tyler Herro,Ryan Rollins,455,31.986,-0.355,32.34
+Kyle Kuzma,Myles Turner,455,31.965,-0.376,32.34
+Bogoljub Markovic,Cormac Ryan,455,31.963,-0.378,32.34
+Kel'el Ware,AJ Green,455,31.959,-0.382,32.34
+Brayden Burries,Kyle Kuzma,455,31.906,-0.435,32.34
+Kel'el Ware,Kam Jones,455,31.856,-0.484,32.34
+Kyle Kuzma,Cormac Ryan,455,31.838,-0.503,32.34
+Kyle Kuzma,Pete Nance,455,31.788,-0.553,32.34
+Ousmane Dieng,Caris LeVert,455,31.777,-0.564,32.34
+AJ Green,Kasparas Jakucionis,455,31.679,-0.662,32.34
+Brayden Burries,Bogoljub Markovic,455,31.638,-0.703,32.34
+Ousmane Dieng,Pete Nance,455,31.63,-0.711,32.34
+Myles Turner,Ousmane Dieng,455,31.606,-0.735,32.34
+Tyler Herro,Myles Turner,455,31.6,-0.741,32.34
+Ryan Rollins,Bogoljub Markovic,455,31.503,-0.837,32.34
+Brayden Burries,Myles Turner,455,31.272,-1.069,32.34
+Jaime Jaquez Jr.,Kam Jones,455,31.26,-1.081,32.34
+Brayden Burries,Pete Nance,455,31.207,-1.134,32.34
+Nate Ament,Bogoljub Markovic,455,31.199,-1.142,32.34
+Tyler Herro,Pete Nance,455,31.14,-1.201,32.34
+Ryan Rollins,Myles Turner,455,31.048,-1.292,32.34
+Kyle Kuzma,Ousmane Dieng,455,31.046,-1.295,32.34
+Nate Ament,Caris LeVert,455,31.011,-1.33,32.34
+Nate Ament,Myles Turner,455,30.964,-1.377,32.34
+Myles Turner,Cormac Ryan,455,30.946,-1.394,32.34
+Pete Nance,Cormac Ryan,455,30.878,-1.462,32.34
+Kyle Kuzma,Nate Ament,455,30.852,-1.488,32.34
+Nate Ament,Ousmane Dieng,455,30.841,-1.499,32.34
+Caris LeVert,Kam Jones,455,30.813,-1.527,32.34
+Tyler Herro,Nate Ament,455,30.738,-1.603,32.34
+Nate Ament,Pete Nance,455,30.708,-1.633,32.34
+Ryan Rollins,Pete Nance,455,30.63,-1.711,32.34
+Brayden Burries,Ousmane Dieng,455,30.588,-1.752,32.34
+Tyler Herro,Ousmane Dieng,455,30.553,-1.788,32.34
+Cormac Ryan,Kam Jones,455,30.525,-1.815,32.34
+Brayden Burries,Kam Jones,455,30.525,-1.816,32.34
+Brayden Burries,AJ Green,455,30.458,-1.882,32.34
+Ousmane Dieng,Cormac Ryan,455,30.377,-1.964,32.34
+Bogoljub Markovic,Kam Jones,455,30.322,-2.019,32.34
+Brayden Burries,Nate Ament,455,30.292,-2.049,32.34
+Ryan Rollins,Nate Ament,455,30.277,-2.064,32.34
+AJ Green,Caris LeVert,455,30.186,-2.154,32.34
+Ryan Rollins,Ousmane Dieng,455,30.112,-2.228,32.34
+Tyler Herro,AJ Green,455,30.098,-2.242,32.34
+Myles Turner,Kam Jones,455,29.922,-2.419,32.34
+Kyle Kuzma,AJ Green,455,29.914,-2.427,32.34
+Kyle Kuzma,Kam Jones,455,29.889,-2.451,32.34
+Nate Ament,Cormac Ryan,455,29.841,-2.5,32.34
+Ryan Rollins,AJ Green,455,29.827,-2.514,32.34
+Ryan Rollins,Kam Jones,455,29.801,-2.54,32.34
+AJ Green,Bogoljub Markovic,455,29.747,-2.594,32.34
+Pete Nance,Kam Jones,455,29.711,-2.63,32.34
+Tyler Herro,Kam Jones,455,29.696,-2.644,32.34
+AJ Green,Cormac Ryan,455,29.475,-2.866,32.34
+AJ Green,Myles Turner,455,29.3,-3.04,32.34
+Ousmane Dieng,Kam Jones,455,29.268,-3.072,32.34
+Nate Ament,Kam Jones,455,28.968,-3.372,32.34
+AJ Green,Ousmane Dieng,455,28.662,-3.679,32.34
+AJ Green,Pete Nance,455,28.384,-3.957,32.34
+AJ Green,Kam Jones,455,28.137,-4.204,32.34
+AJ Green,Nate Ament,455,27.762,-4.579,32.34
