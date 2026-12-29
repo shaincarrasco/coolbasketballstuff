@@ -40,8 +40,8 @@
     "stl_x_blk",
     "spacing_x_rim"
   ],
-  "fit_center": 0.5241041887035711,
-  "fit_scale": 15.155873466502909,
+  "fit_center": 0.5262017674119888,
+  "fit_scale": 15.154267370885883,
   "xgb_params": {
     "n_estimators": 600,
     "learning_rate": 0.02,
@@ -68,34 +68,34 @@
   "ridge_alpha": 100.0,
   "off_rating_model": "xgboost, same params, 500 rounds; def = off - net",
   "evaluation": {
-    "n_rows": 1780,
+    "n_rows": 1783,
     "n_teams": 30,
     "n_features": 39,
     "folds": 10,
     "metrics": {
       "ridge": {
-        "rmse_weighted": 13.036133431739904,
-        "r2_weighted": 0.26016367201614576,
-        "spearman_pooled": 0.4779599111487905,
-        "spearman_fold_mean": 0.4253013254951933,
+        "rmse_weighted": 13.028863058202466,
+        "r2_weighted": 0.260832015512537,
+        "spearman_pooled": 0.47804181552851077,
+        "spearman_fold_mean": 0.4254229232169049,
         "folds_won": 5
       },
       "xgboost": {
-        "rmse_weighted": 13.132316793315955,
-        "r2_weighted": 0.2492060576267784,
-        "spearman_pooled": 0.4641510213063047,
-        "spearman_fold_mean": 0.40820391638566367,
+        "rmse_weighted": 13.116288148099894,
+        "r2_weighted": 0.2508789387239938,
+        "spearman_pooled": 0.46689763562896397,
+        "spearman_fold_mean": 0.41258847776642,
         "folds_won": 3
       },
       "hgb": {
-        "rmse_weighted": 13.407916293424893,
-        "r2_weighted": 0.21736252679197776,
-        "spearman_pooled": 0.44468919346474606,
-        "spearman_fold_mean": 0.38521761590659886,
+        "rmse_weighted": 13.357364077144497,
+        "r2_weighted": 0.2230883454774104,
+        "spearman_pooled": 0.44540377257837077,
+        "spearman_fold_mean": 0.3825097052653175,
         "folds_won": 2
       },
       "mean_baseline": {
-        "rmse_weighted": 15.155873466502909,
+        "rmse_weighted": 15.154267370885883,
         "r2_weighted": 0.0,
         "spearman_pooled": 0.0,
         "spearman_fold_mean": 0.0,
@@ -111,12 +111,12 @@
         ],
         "label": "LAL MEM NY",
         "n": 172,
-        "ridge_spearman": 0.509316008560734,
-        "ridge_rmse": 11.595286741332766,
-        "xgb_spearman": 0.5062536150938892,
-        "xgb_rmse": 11.658777001756897,
-        "hgb_spearman": 0.5110435428036787,
-        "hgb_rmse": 11.675216598481105
+        "ridge_spearman": 0.505385720757502,
+        "ridge_rmse": 11.588198385216735,
+        "xgb_spearman": 0.517028004430262,
+        "xgb_rmse": 11.686763848058813,
+        "hgb_spearman": 0.5368551448813697,
+        "hgb_rmse": 11.589918883692713
       },
       {
         "held_out_teams": [
@@ -126,12 +126,12 @@
         ],
         "label": "DET MIL MIN",
         "n": 185,
-        "ridge_spearman": 0.4315314594302266,
-        "ridge_rmse": 13.537852391356608,
-        "xgb_spearman": 0.4209934275109356,
-        "xgb_rmse": 13.881334449613142,
-        "hgb_spearman": 0.4065358542231025,
-        "hgb_rmse": 14.366959310054437
+        "ridge_spearman": 0.43069961386995,
+        "ridge_rmse": 13.505233158770343,
+        "xgb_spearman": 0.4205349570421799,
+        "xgb_rmse": 13.85151550869258,
+        "hgb_spearman": 0.3872851761863957,
+        "hgb_rmse": 14.495082533090764
       },
       {
         "held_out_teams": [
@@ -140,13 +140,13 @@
           "Utah Jazz"
         ],
         "label": "CLE DEN UTAH",
-        "n": 183,
-        "ridge_spearman": 0.39862654663445807,
-        "ridge_rmse": 12.785155943930878,
-        "xgb_spearman": 0.3855969500234031,
-        "xgb_rmse": 12.98640940904496,
-        "hgb_spearman": 0.345983373311404,
-        "hgb_rmse": 13.236489343781919
+        "n": 184,
+        "ridge_spearman": 0.3801803503165308,
+        "ridge_rmse": 12.720488183089223,
+        "xgb_spearman": 0.35142294086780385,
+        "xgb_rmse": 12.906369361091782,
+        "hgb_spearman": 0.3263507487472798,
+        "hgb_rmse": 13.268463656292134
       },
       {
         "held_out_teams": [
@@ -155,13 +155,13 @@
           "Portland Trail Blazers"
         ],
         "label": "GS PHX POR",
-        "n": 184,
-        "ridge_spearman": 0.413121455458492,
-        "ridge_rmse": 14.31887444929444,
-        "xgb_spearman": 0.23006661479776228,
-        "xgb_rmse": 14.637299666826511,
-        "hgb_spearman": 0.18537807454080107,
-        "hgb_rmse": 14.84220227671395
+        "n": 185,
+        "ridge_spearman": 0.4237206058601204,
+        "ridge_rmse": 14.281352945411934,
+        "xgb_spearman": 0.2667220102847834,
+        "xgb_rmse": 14.675568795620599,
+        "hgb_spearman": 0.20710160668826752,
+        "hgb_rmse": 14.827953725646346
       },
       {
         "held_out_teams": [
@@ -171,12 +171,12 @@
         ],
         "label": "MIA ORL WSH",
         "n": 178,
-        "ridge_spearman": 0.5107616229369218,
-        "ridge_rmse": 13.071609396146364,
-        "xgb_spearman": 0.561040691028277,
-        "xgb_rmse": 12.86450423845311,
-        "hgb_spearman": 0.5316465124081925,
-        "hgb_rmse": 13.179904915394294
+        "ridge_spearman": 0.5116691527748737,
+        "ridge_rmse": 13.0741039675326,
+        "xgb_spearman": 0.5625035908256788,
+        "xgb_rmse": 12.84905987952041,
+        "hgb_spearman": 0.5419410712733994,
+        "hgb_rmse": 13.096732858272297
       },
       {
         "held_out_teams": [
@@ -185,13 +185,13 @@
           "Toronto Raptors"
         ],
         "label": "IND PHI TOR",
-        "n": 183,
-        "ridge_spearman": 0.3291187327134915,
-        "ridge_rmse": 12.646984766054246,
-        "xgb_spearman": 0.34453234384508824,
-        "xgb_rmse": 12.5842693770285,
-        "hgb_spearman": 0.3374878839523207,
-        "hgb_rmse": 12.771021883793447
+        "n": 184,
+        "ridge_spearman": 0.34271425905104574,
+        "ridge_rmse": 12.644724484737484,
+        "xgb_spearman": 0.37593213681628274,
+        "xgb_rmse": 12.514381034930661,
+        "hgb_spearman": 0.3167357923474704,
+        "hgb_rmse": 12.812117301290451
       },
       {
         "held_out_teams": [
@@ -201,12 +201,12 @@
         ],
         "label": "DAL HOU SAC",
         "n": 167,
-        "ridge_spearman": 0.42203834763945436,
-        "ridge_rmse": 12.274190337292701,
-        "xgb_spearman": 0.4346267197307567,
-        "xgb_rmse": 12.258593415879092,
-        "hgb_spearman": 0.4422987856199908,
-        "hgb_rmse": 12.654117169671455
+        "ridge_spearman": 0.42223546369000897,
+        "ridge_rmse": 12.269239423514545,
+        "xgb_spearman": 0.43827143415571773,
+        "xgb_rmse": 12.202569227666007,
+        "hgb_spearman": 0.43945799547964465,
+        "hgb_rmse": 12.620063214128038
       },
       {
         "held_out_teams": [
@@ -216,12 +216,12 @@
         ],
         "label": "BKN NO SA",
         "n": 176,
-        "ridge_spearman": 0.4942993776709979,
-        "ridge_rmse": 12.91211289159682,
-        "xgb_spearman": 0.4687145397051853,
-        "xgb_rmse": 13.208362465723896,
-        "hgb_spearman": 0.4107419779666819,
-        "hgb_rmse": 13.745721884770786
+        "ridge_spearman": 0.48864333007974303,
+        "ridge_rmse": 13.016437121176612,
+        "xgb_spearman": 0.4515769026078064,
+        "xgb_rmse": 13.293538259251616,
+        "hgb_spearman": 0.40456974311714744,
+        "hgb_rmse": 13.415105805373917
       },
       {
         "held_out_teams": [
@@ -231,12 +231,12 @@
         ],
         "label": "ATL CHI LAC",
         "n": 176,
-        "ridge_spearman": 0.46125061018664537,
-        "ridge_rmse": 13.898033660308485,
-        "xgb_spearman": 0.4426360228334543,
-        "xgb_rmse": 13.91644558220363,
-        "hgb_spearman": 0.4506231369126896,
-        "hgb_rmse": 13.893257765849604
+        "ridge_spearman": 0.46225876734477944,
+        "ridge_rmse": 13.908293122023487,
+        "xgb_spearman": 0.4486299353696973,
+        "xgb_rmse": 13.860225318570567,
+        "hgb_spearman": 0.4365419549463487,
+        "hgb_rmse": 13.839872661109057
       },
       {
         "held_out_teams": [
@@ -246,12 +246,12 @@
         ],
         "label": "BOS CHA OKC",
         "n": 176,
-        "ridge_spearman": 0.28294909372051047,
-        "ridge_rmse": 13.168972439577063,
-        "xgb_spearman": 0.28757823928788495,
-        "xgb_rmse": 13.11640076646647,
-        "hgb_spearman": 0.230437017327127,
-        "hgb_rmse": 13.454531181524068
+        "ridge_spearman": 0.2867219684244952,
+        "ridge_rmse": 13.12402280174972,
+        "xgb_spearman": 0.2932628652639879,
+        "xgb_rmse": 13.08994707690012,
+        "hgb_spearman": 0.22825781898585226,
+        "hgb_rmse": 13.329996964552338
       }
     ],
     "learning_curve": {
@@ -262,235 +262,235 @@
         1.0
       ],
       "n_train": [
-        333,
-        667,
-        1001,
-        1335
+        334,
+        668,
+        1002,
+        1337
       ],
       "folds": 4,
       "ridge": [
-        0.4556182510245772,
-        0.457155517207661,
-        0.4596074739274611,
-        0.46529844960976474
+        0.44365188558893637,
+        0.4661419600283221,
+        0.46515286423643465,
+        0.46644505209042986
       ],
       "ridge_sd": [
-        0.05996075452285567,
-        0.05279455596262752,
-        0.056589075388154164,
-        0.05305993124375459
+        0.04390550016581189,
+        0.04604746714477065,
+        0.049287780974398676,
+        0.04651686636522689
       ],
       "xgboost": [
-        0.4377618977217089,
-        0.45239230790716417,
-        0.4506196971720121,
-        0.45909342339170517
+        0.4000892650820974,
+        0.44862136446565026,
+        0.4483943738834355,
+        0.44944599245676226
       ],
       "xgboost_sd": [
-        0.037974066613698246,
-        0.05108784846399428,
-        0.051149228167171476,
-        0.04658399680267419
+        0.048636095582844555,
+        0.044417775263028904,
+        0.053343846130872584,
+        0.0476208927166367
       ],
       "hgb": [
-        0.40371127001917534,
-        0.44418950277864583,
-        0.4292140587245691,
-        0.44158097819294473
+        0.3770777736207278,
+        0.41130698433637125,
+        0.42077377553125406,
+        0.4272563278441718
       ],
       "hgb_sd": [
-        0.033353369884908855,
-        0.05180091774227832,
-        0.060457965522834445,
-        0.056534367228380115
+        0.047605177850593164,
+        0.0529731433321108,
+        0.07383288181458654,
+        0.0628318671727175
       ]
     }
   },
   "feature_importance": [
     [
-      "dbpm_sum",
-      0.16247364003338982
+      "bpm_sum",
+      0.15335290969020313
     ],
     [
-      "bpm_sum",
-      0.11997011647981899
+      "dbpm_sum",
+      0.10355446767366573
     ],
     [
       "obpm_sum",
-      0.09024333974651126
+      0.09657138347083385
     ],
     [
       "def_rating_proxy_mean",
-      0.07618391750986969
+      0.09086913594188643
     ],
     [
       "obpm_min",
-      0.04143753417871733
-    ],
-    [
-      "minutes_mean_log",
-      0.020087950888407292
-    ],
-    [
-      "ast_pct_max",
-      0.01747345529399501
-    ],
-    [
-      "usage_sum",
-      0.01743220197394479
-    ],
-    [
-      "pair_usage_absdiff_mean",
-      0.017065068212102692
-    ],
-    [
-      "bigs",
-      0.01698394693075722
-    ],
-    [
-      "height_min",
-      0.01676652402276059
-    ],
-    [
-      "tov_pct_sum",
-      0.01675130623647287
-    ],
-    [
-      "usage_std",
-      0.01665297937195586
-    ],
-    [
-      "handlers_x_usage_max",
-      0.016303277729937053
-    ],
-    [
-      "pair_height_absdiff_mean",
-      0.01624622410078031
-    ],
-    [
-      "usage_max",
-      0.016228170872225008
-    ],
-    [
-      "fg3_pct_mean",
-      0.016115592113957435
-    ],
-    [
-      "height_mean",
-      0.01604867293808742
-    ],
-    [
-      "zero_minute_players",
-      0.01604054251276177
-    ],
-    [
-      "ast_pct_sum",
-      0.015862134941849113
-    ],
-    [
-      "stl_x_blk",
-      0.015767930546511308
+      0.03150517008135462
     ],
     [
       "pair_both_nonshooters",
-      0.015737412823281928
+      0.027096240891054797
     ],
     [
-      "blk_pct_max",
-      0.015511585654446538
+      "minutes_mean_log",
+      0.020632739071597957
+    ],
+    [
+      "pair_usage_absdiff_mean",
+      0.018514084649094032
     ],
     [
       "shooters_x_bigs",
-      0.015429581875924721
-    ],
-    [
-      "blk_pct_sum",
-      0.015187813746105618
-    ],
-    [
-      "fg3_pct_min",
-      0.015163253189993288
-    ],
-    [
-      "tov_pct_max",
-      0.015094901356506948
-    ],
-    [
-      "non_shooters",
-      0.015046514621340178
-    ],
-    [
-      "height_max",
-      0.014678834433178736
+      0.018428523906127238
     ],
     [
       "spacing_x_rim",
-      0.014500862509673302
+      0.017910518274652835
+    ],
+    [
+      "ast_pct_max",
+      0.017726515527429258
+    ],
+    [
+      "bigs",
+      0.017628182966807227
+    ],
+    [
+      "pair_height_absdiff_mean",
+      0.017113767341072703
+    ],
+    [
+      "usage_sum",
+      0.017006429859991474
+    ],
+    [
+      "height_min",
+      0.016814664250303073
+    ],
+    [
+      "stl_x_blk",
+      0.016783992035364195
+    ],
+    [
+      "tov_pct_sum",
+      0.016551568115366184
+    ],
+    [
+      "usage_max",
+      0.016550207705534236
+    ],
+    [
+      "height_max",
+      0.01644426372189546
+    ],
+    [
+      "fg3_pct_min",
+      0.015603410821312306
+    ],
+    [
+      "handlers_x_usage_max",
+      0.015479266106694534
     ],
     [
       "reb_pct_sum",
-      0.01436984217430456
+      0.015422494130068597
+    ],
+    [
+      "non_shooters",
+      0.015422114895148184
+    ],
+    [
+      "zero_minute_players",
+      0.01531339664262854
+    ],
+    [
+      "ast_pct_sum",
+      0.015303068217749113
+    ],
+    [
+      "usage_std",
+      0.015117565074649139
+    ],
+    [
+      "blk_pct_max",
+      0.014869649789932392
+    ],
+    [
+      "blk_pct_sum",
+      0.014784391925861767
+    ],
+    [
+      "tov_pct_max",
+      0.014746678412887172
     ],
     [
       "height_std",
-      0.01432142183205209
+      0.014543108161850626
+    ],
+    [
+      "fg3_pct_mean",
+      0.014488052923169778
     ],
     [
       "fg3a_rate_sum",
-      0.0143206090384609
-    ],
-    [
-      "shooters_x_ast_max",
-      0.014168527018013263
-    ],
-    [
-      "stl_pct_sum",
-      0.014028375512989136
-    ],
-    [
-      "shooters",
-      0.012475631066511504
-    ],
-    [
-      "fg3_pct_std",
-      0.012475485435806804
+      0.014443196304127142
     ],
     [
       "handlers",
-      0.009354821076597663
+      0.014347277866471627
+    ],
+    [
+      "height_mean",
+      0.0134890463347705
+    ],
+    [
+      "fg3_pct_std",
+      0.013415014078864172
+    ],
+    [
+      "stl_pct_sum",
+      0.013186994628864643
+    ],
+    [
+      "shooters_x_ast_max",
+      0.012840819321748895
+    ],
+    [
+      "shooters",
+      0.006129689188966424
     ]
   ],
   "target_summary": {
-    "net_rating_mean_weighted": 0.5241041887035711,
-    "net_rating_std": 19.72503986015072,
-    "off_rating_mean_weighted": 116.69079774484561,
-    "minutes_total": 1779.9999999999998
+    "net_rating_mean_weighted": 0.5262017674119888,
+    "net_rating_std": 19.73486213792996,
+    "off_rating_mean_weighted": 116.68153992999187,
+    "minutes_total": 1783.0
   },
   "data_source": {
     "source": "espn",
     "label": "ESPN",
     "chip": "Live data \u00b7 ESPN",
-    "fetched_at": "2026-12-28 21:33 UTC",
+    "fetched_at": "2026-12-29 18:54 UTC",
     "seasons": [
       "2025-26",
       "2026-27"
     ],
     "current_season": "2026-27",
-    "games_used": 1130,
-    "games_current_season": 478,
-    "games_cached": 1134,
-    "new_games_fetched": 12,
-    "requests": 56,
-    "latest_game_date": "2026-12-28",
+    "games_used": 1134,
+    "games_current_season": 482,
+    "games_cached": 1138,
+    "new_games_fetched": 4,
+    "requests": 48,
+    "latest_game_date": "2026-12-29",
     "prev_games_per_team": 40,
     "players": 648,
-    "players_active": 510,
+    "players_active": 509,
     "teams": 30,
-    "lineups": 1780,
-    "lineups_starting": 826,
-    "lineups_closing": 954,
+    "lineups": 1783,
+    "lineups_starting": 827,
+    "lineups_closing": 956,
     "lineup_definition": "starting five / closing five (top-5 minutes) per game; net = sum(+/-)/5 per 100 est. possessions; NOT stint-level data",
-    "seconds": 23.0
+    "seconds": 19.4
   },
   "data_note": "Real NBA data (ESPN public box scores). Lineups are starting / closing-five approximations, not stint data; fit scores are model point predictions."
 }
