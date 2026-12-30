@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Neemias Queta,Dillon Mitchell,455,67.34,6.918,60.42
-Derrick White,Mitchell Robinson,455,66.914,6.492,60.42
-Mitchell Robinson,Dillon Mitchell,455,66.886,6.465,60.42
-Neemias Queta,Mitchell Robinson,455,66.835,6.414,60.42
-Derrick White,Neemias Queta,455,66.804,6.382,60.42
-Neemias Queta,Sam Hauser,455,66.621,6.199,60.42
-Neemias Queta,Baylor Scheierman,455,66.596,6.174,60.42
-Neemias Queta,Mike Conley,455,66.268,5.846,60.42
-Derrick White,Dillon Mitchell,455,66.236,5.814,60.42
-Mike Conley,Dillon Mitchell,455,66.105,5.683,60.42
-Sam Hauser,Dillon Mitchell,455,66.026,5.604,60.42
-Sam Hauser,Mitchell Robinson,455,65.848,5.427,60.42
-Neemias Queta,Jordan Walsh,455,65.787,5.365,60.42
-Baylor Scheierman,Dillon Mitchell,455,65.741,5.319,60.42
-Baylor Scheierman,Mitchell Robinson,455,65.722,5.3,60.42
-Jayson Tatum,Mitchell Robinson,455,65.563,5.141,60.42
-Paul George,Neemias Queta,455,65.55,5.128,60.42
-Jayson Tatum,Dillon Mitchell,455,65.369,4.947,60.42
-Neemias Queta,Luka Garza,455,65.344,4.923,60.42
-Luka Garza,Dillon Mitchell,455,65.33,4.908,60.42
-Mitchell Robinson,Mike Conley,455,65.25,4.828,60.42
-Jayson Tatum,Neemias Queta,455,65.162,4.741,60.42
-Mitchell Robinson,Luka Garza,455,65.138,4.716,60.42
-Paul George,Dillon Mitchell,455,65.049,4.627,60.42
-Jordan Walsh,Dillon Mitchell,455,65.014,4.593,60.42
-Paul George,Mitchell Robinson,455,64.976,4.555,60.42
-Payton Pritchard,Neemias Queta,455,64.927,4.505,60.42
-Derrick White,Baylor Scheierman,455,64.884,4.463,60.42
-Payton Pritchard,Mitchell Robinson,455,64.769,4.347,60.42
-Payton Pritchard,Dillon Mitchell,455,64.728,4.306,60.42
-Mitchell Robinson,Jordan Walsh,455,64.726,4.304,60.42
-Derrick White,Sam Hauser,455,64.598,4.177,60.42
-Neemias Queta,Hugo Gonzalez,455,64.499,4.078,60.42
-Derrick White,Jordan Walsh,455,64.322,3.901,60.42
-Derrick White,Mike Conley,455,64.011,3.589,60.42
-Hugo Gonzalez,Dillon Mitchell,455,63.8,3.378,60.42
-Jayson Tatum,Jordan Walsh,455,63.761,3.339,60.42
-Jayson Tatum,Sam Hauser,455,63.704,3.282,60.42
-Jayson Tatum,Baylor Scheierman,455,63.595,3.173,60.42
-Mitchell Robinson,Hugo Gonzalez,455,63.462,3.04,60.42
-Jayson Tatum,Paul George,455,63.392,2.97,60.42
-Derrick White,Hugo Gonzalez,455,63.354,2.932,60.42
-Neemias Queta,Ron Harper Jr.,455,63.335,2.913,60.42
-Sam Hauser,Baylor Scheierman,455,63.019,2.598,60.42
-Derrick White,Luka Garza,455,62.909,2.487,60.42
-Jayson Tatum,Derrick White,455,62.789,2.368,60.42
-Ron Harper Jr.,Dillon Mitchell,455,62.767,2.345,60.42
-Baylor Scheierman,Mike Conley,455,62.72,2.298,60.42
-Mitchell Robinson,Ron Harper Jr.,455,62.718,2.297,60.42
-Jayson Tatum,Luka Garza,455,62.666,2.245,60.42
-Derrick White,Payton Pritchard,455,62.662,2.24,60.42
-Jayson Tatum,Hugo Gonzalez,455,62.59,2.168,60.42
-Baylor Scheierman,Jordan Walsh,455,62.559,2.137,60.42
-Sam Hauser,Jordan Walsh,455,62.415,1.994,60.42
-Baylor Scheierman,Luka Garza,455,62.384,1.962,60.42
-Paul George,Baylor Scheierman,455,62.363,1.941,60.42
-Derrick White,Paul George,455,62.318,1.897,60.42
-Payton Pritchard,Baylor Scheierman,455,62.311,1.889,60.42
-Paul George,Sam Hauser,455,62.27,1.848,60.42
-Sam Hauser,Mike Conley,455,62.178,1.756,60.42
-Payton Pritchard,Sam Hauser,455,62.148,1.727,60.42
-Sam Hauser,Luka Garza,455,62.144,1.723,60.42
-Jayson Tatum,Payton Pritchard,455,62.071,1.649,60.42
-Paul George,Jordan Walsh,455,62.009,1.587,60.42
-Jordan Walsh,Mike Conley,455,61.876,1.454,60.42
-Derrick White,Ron Harper Jr.,455,61.867,1.446,60.42
-Payton Pritchard,Jordan Walsh,455,61.789,1.368,60.42
-Jordan Walsh,Luka Garza,455,61.634,1.212,60.42
-Payton Pritchard,Mike Conley,455,61.575,1.154,60.42
-Jayson Tatum,Mike Conley,455,61.419,0.997,60.42
-Baylor Scheierman,Hugo Gonzalez,455,61.287,0.865,60.42
-Luka Garza,Mike Conley,455,61.21,0.789,60.42
-Jayson Tatum,Ron Harper Jr.,455,61.18,0.758,60.42
-Paul George,Luka Garza,455,60.992,0.571,60.42
-Sam Hauser,Hugo Gonzalez,455,60.98,0.559,60.42
-Payton Pritchard,Paul George,455,60.876,0.454,60.42
-Hugo Gonzalez,Mike Conley,455,60.749,0.328,60.42
-Paul George,Hugo Gonzalez,455,60.745,0.324,60.42
-Payton Pritchard,Hugo Gonzalez,455,60.611,0.189,60.42
-Paul George,Mike Conley,455,60.533,0.112,60.42
-Hugo Gonzalez,Luka Garza,455,60.304,-0.118,60.42
-Payton Pritchard,Luka Garza,455,60.168,-0.254,60.42
-Jordan Walsh,Hugo Gonzalez,455,60.107,-0.315,60.42
-Neemias Queta,Chris Cenac Jr.,455,60.025,-0.397,60.42
-Baylor Scheierman,Ron Harper Jr.,455,59.81,-0.612,60.42
-Ron Harper Jr.,Mike Conley,455,59.768,-0.654,60.42
-Sam Hauser,Ron Harper Jr.,455,59.544,-0.877,60.42
-Dillon Mitchell,Amari Williams,455,59.544,-0.878,60.42
-Payton Pritchard,Ron Harper Jr.,455,59.392,-1.03,60.42
-Mitchell Robinson,Chris Cenac Jr.,455,59.371,-1.05,60.42
-Paul George,Ron Harper Jr.,455,59.368,-1.054,60.42
-Chris Cenac Jr.,Dillon Mitchell,455,59.316,-1.106,60.42
-Neemias Queta,Amari Williams,455,58.873,-1.548,60.42
-Jordan Walsh,Ron Harper Jr.,455,58.598,-1.823,60.42
-Luka Garza,Ron Harper Jr.,455,58.342,-2.08,60.42
-Mitchell Robinson,Amari Williams,455,58.235,-2.186,60.42
-Neemias Queta,Devin Carter,455,57.781,-2.641,60.42
-Jayson Tatum,Chris Cenac Jr.,455,57.588,-2.834,60.42
-Derrick White,Chris Cenac Jr.,455,57.447,-2.975,60.42
-Hugo Gonzalez,Ron Harper Jr.,455,57.111,-3.311,60.42
-Mitchell Robinson,Devin Carter,455,56.993,-3.428,60.42
-Devin Carter,Dillon Mitchell,455,56.81,-3.611,60.42
-Derrick White,Devin Carter,455,56.761,-3.661,60.42
-Jayson Tatum,Devin Carter,455,56.602,-3.819,60.42
-Baylor Scheierman,Chris Cenac Jr.,455,56.317,-4.105,60.42
-Derrick White,Amari Williams,455,56.303,-4.119,60.42
-Jayson Tatum,Amari Williams,455,56.209,-4.213,60.42
-Sam Hauser,Chris Cenac Jr.,455,55.988,-4.433,60.42
-Mike Conley,Devin Carter,455,55.961,-4.461,60.42
-Baylor Scheierman,Devin Carter,455,55.489,-4.932,60.42
-Sam Hauser,Devin Carter,455,55.291,-5.13,60.42
-Paul George,Chris Cenac Jr.,455,55.247,-5.175,60.42
-Baylor Scheierman,Amari Williams,455,55.151,-5.27,60.42
-Paul George,Devin Carter,455,55.006,-5.416,60.42
-Mike Conley,Chris Cenac Jr.,455,54.989,-5.432,60.42
-Jordan Walsh,Chris Cenac Jr.,455,54.925,-5.497,60.42
-Paul George,Amari Williams,455,54.552,-5.87,60.42
-Jordan Walsh,Devin Carter,455,54.342,-6.08,60.42
-Sam Hauser,Amari Williams,455,54.278,-6.144,60.42
-Luka Garza,Chris Cenac Jr.,455,54.194,-6.228,60.42
-Payton Pritchard,Devin Carter,455,54.122,-6.3,60.42
-Mike Conley,Amari Williams,455,54.016,-6.406,60.42
-Payton Pritchard,Chris Cenac Jr.,455,53.959,-6.463,60.42
-Luka Garza,Amari Williams,455,53.601,-6.821,60.42
-Jordan Walsh,Amari Williams,455,53.599,-6.823,60.42
-Luka Garza,Devin Carter,455,53.432,-6.989,60.42
-Payton Pritchard,Amari Williams,455,53.422,-6.999,60.42
-Hugo Gonzalez,Chris Cenac Jr.,455,53.258,-7.163,60.42
-Hugo Gonzalez,Devin Carter,455,52.984,-7.437,60.42
-Hugo Gonzalez,Amari Williams,455,52.432,-7.989,60.42
-Ron Harper Jr.,Devin Carter,455,52.088,-8.334,60.42
-Ron Harper Jr.,Chris Cenac Jr.,455,50.952,-9.47,60.42
-Ron Harper Jr.,Amari Williams,455,50.087,-10.335,60.42
-Chris Cenac Jr.,Amari Williams,455,48.723,-11.699,60.42
-Devin Carter,Amari Williams,455,47.725,-12.697,60.42
-Chris Cenac Jr.,Devin Carter,455,46.174,-14.248,60.42
+Neemias Queta,Dillon Mitchell,455,67.818,7.26,60.56
+Neemias Queta,Mitchell Robinson,455,66.995,6.438,60.56
+Mitchell Robinson,Dillon Mitchell,455,66.917,6.359,60.56
+Neemias Queta,Baylor Scheierman,455,66.685,6.128,60.56
+Derrick White,Neemias Queta,455,66.623,6.066,60.56
+Derrick White,Dillon Mitchell,455,66.592,6.035,60.56
+Neemias Queta,Sam Hauser,455,66.57,6.012,60.56
+Sam Hauser,Dillon Mitchell,455,66.509,5.952,60.56
+Derrick White,Mitchell Robinson,455,66.492,5.934,60.56
+Baylor Scheierman,Dillon Mitchell,455,66.443,5.886,60.56
+Mike Conley,Dillon Mitchell,455,66.43,5.872,60.56
+Jayson Tatum,Dillon Mitchell,455,66.18,5.622,60.56
+Neemias Queta,Mike Conley,455,66.112,5.554,60.56
+Baylor Scheierman,Mitchell Robinson,455,65.778,5.22,60.56
+Paul George,Neemias Queta,455,65.683,5.126,60.56
+Neemias Queta,Jordan Walsh,455,65.676,5.118,60.56
+Jayson Tatum,Mitchell Robinson,455,65.652,5.094,60.56
+Sam Hauser,Mitchell Robinson,455,65.65,5.093,60.56
+Paul George,Dillon Mitchell,455,65.545,4.987,60.56
+Jayson Tatum,Neemias Queta,455,65.5,4.942,60.56
+Jordan Walsh,Dillon Mitchell,455,65.434,4.876,60.56
+Payton Pritchard,Dillon Mitchell,455,65.302,4.744,60.56
+Luka Garza,Dillon Mitchell,455,65.294,4.736,60.56
+Mitchell Robinson,Mike Conley,455,65.168,4.611,60.56
+Neemias Queta,Luka Garza,455,65.091,4.534,60.56
+Payton Pritchard,Neemias Queta,455,65.021,4.464,60.56
+Derrick White,Baylor Scheierman,455,64.971,4.413,60.56
+Paul George,Mitchell Robinson,455,64.774,4.216,60.56
+Payton Pritchard,Mitchell Robinson,455,64.644,4.086,60.56
+Mitchell Robinson,Luka Garza,455,64.59,4.032,60.56
+Mitchell Robinson,Jordan Walsh,455,64.447,3.89,60.56
+Neemias Queta,Hugo Gonzalez,455,64.399,3.841,60.56
+Derrick White,Sam Hauser,455,64.341,3.783,60.56
+Hugo Gonzalez,Dillon Mitchell,455,64.282,3.725,60.56
+Jayson Tatum,Baylor Scheierman,455,64.256,3.698,60.56
+Derrick White,Jordan Walsh,455,64.198,3.64,60.56
+Jayson Tatum,Jordan Walsh,455,64.137,3.58,60.56
+Jayson Tatum,Sam Hauser,455,64.081,3.524,60.56
+Derrick White,Mike Conley,455,64.013,3.455,60.56
+Jayson Tatum,Paul George,455,63.91,3.353,60.56
+Sam Hauser,Baylor Scheierman,455,63.519,2.962,60.56
+Baylor Scheierman,Mike Conley,455,63.401,2.843,60.56
+Mitchell Robinson,Hugo Gonzalez,455,63.163,2.606,60.56
+Derrick White,Hugo Gonzalez,455,63.157,2.6,60.56
+Jayson Tatum,Derrick White,455,63.128,2.571,60.56
+Baylor Scheierman,Jordan Walsh,455,63.107,2.549,60.56
+Neemias Queta,Ron Harper Jr.,455,62.98,2.422,60.56
+Jayson Tatum,Hugo Gonzalez,455,62.957,2.4,60.56
+Jayson Tatum,Payton Pritchard,455,62.893,2.336,60.56
+Jayson Tatum,Luka Garza,455,62.839,2.282,60.56
+Ron Harper Jr.,Dillon Mitchell,455,62.824,2.266,60.56
+Payton Pritchard,Baylor Scheierman,455,62.771,2.214,60.56
+Derrick White,Payton Pritchard,455,62.767,2.21,60.56
+Paul George,Baylor Scheierman,455,62.76,2.203,60.56
+Sam Hauser,Mike Conley,455,62.751,2.194,60.56
+Sam Hauser,Jordan Walsh,455,62.628,2.071,60.56
+Derrick White,Luka Garza,455,62.59,2.032,60.56
+Jordan Walsh,Mike Conley,455,62.534,1.977,60.56
+Derrick White,Paul George,455,62.454,1.897,60.56
+Paul George,Sam Hauser,455,62.433,1.876,60.56
+Jayson Tatum,Mike Conley,455,62.364,1.806,60.56
+Payton Pritchard,Sam Hauser,455,62.207,1.65,60.56
+Baylor Scheierman,Luka Garza,455,62.206,1.648,60.56
+Payton Pritchard,Jordan Walsh,455,62.09,1.532,60.56
+Paul George,Jordan Walsh,455,62.066,1.508,60.56
+Mitchell Robinson,Ron Harper Jr.,455,61.894,1.336,60.56
+Payton Pritchard,Mike Conley,455,61.837,1.279,60.56
+Derrick White,Ron Harper Jr.,455,61.822,1.265,60.56
+Sam Hauser,Luka Garza,455,61.8,1.242,60.56
+Baylor Scheierman,Hugo Gonzalez,455,61.742,1.184,60.56
+Jayson Tatum,Ron Harper Jr.,455,61.545,0.987,60.56
+Hugo Gonzalez,Mike Conley,455,61.364,0.807,60.56
+Jordan Walsh,Luka Garza,455,61.277,0.72,60.56
+Payton Pritchard,Paul George,455,61.197,0.64,60.56
+Sam Hauser,Hugo Gonzalez,455,61.147,0.589,60.56
+Luka Garza,Mike Conley,455,61.146,0.589,60.56
+Paul George,Luka Garza,455,61.041,0.483,60.56
+Paul George,Hugo Gonzalez,455,60.875,0.318,60.56
+Payton Pritchard,Hugo Gonzalez,455,60.844,0.286,60.56
+Paul George,Mike Conley,455,60.686,0.129,60.56
+Jordan Walsh,Hugo Gonzalez,455,60.39,-0.167,60.56
+Ron Harper Jr.,Mike Conley,455,60.31,-0.247,60.56
+Payton Pritchard,Luka Garza,455,60.245,-0.313,60.56
+Neemias Queta,Chris Cenac Jr.,455,60.053,-0.505,60.56
+Baylor Scheierman,Ron Harper Jr.,455,60.034,-0.523,60.56
+Dillon Mitchell,Amari Williams,455,59.872,-0.686,60.56
+Hugo Gonzalez,Luka Garza,455,59.838,-0.72,60.56
+Payton Pritchard,Ron Harper Jr.,455,59.721,-0.836,60.56
+Chris Cenac Jr.,Dillon Mitchell,455,59.71,-0.848,60.56
+Sam Hauser,Ron Harper Jr.,455,59.492,-1.066,60.56
+Paul George,Ron Harper Jr.,455,59.339,-1.219,60.56
+Mitchell Robinson,Chris Cenac Jr.,455,59.152,-1.406,60.56
+Neemias Queta,Amari Williams,455,58.912,-1.646,60.56
+Jordan Walsh,Ron Harper Jr.,455,58.707,-1.851,60.56
+Jayson Tatum,Chris Cenac Jr.,455,58.269,-2.288,60.56
+Mitchell Robinson,Amari Williams,455,58.206,-2.351,60.56
+Luka Garza,Ron Harper Jr.,455,57.926,-2.631,60.56
+Derrick White,Chris Cenac Jr.,455,57.58,-2.977,60.56
+Jayson Tatum,Devin Carter,455,57.536,-3.022,60.56
+Neemias Queta,Devin Carter,455,57.393,-3.164,60.56
+Hugo Gonzalez,Ron Harper Jr.,455,57.159,-3.398,60.56
+Jayson Tatum,Amari Williams,455,57.15,-3.408,60.56
+Derrick White,Devin Carter,455,56.702,-3.856,60.56
+Baylor Scheierman,Chris Cenac Jr.,455,56.7,-3.857,60.56
+Mitchell Robinson,Devin Carter,455,56.509,-4.048,60.56
+Devin Carter,Dillon Mitchell,455,56.378,-4.179,60.56
+Derrick White,Amari Williams,455,56.146,-4.412,60.56
+Sam Hauser,Chris Cenac Jr.,455,56.144,-4.414,60.56
+Mike Conley,Devin Carter,455,55.976,-4.581,60.56
+Paul George,Chris Cenac Jr.,455,55.89,-4.668,60.56
+Baylor Scheierman,Devin Carter,455,55.661,-4.897,60.56
+Baylor Scheierman,Amari Williams,455,55.433,-5.125,60.56
+Mike Conley,Chris Cenac Jr.,455,55.406,-5.151,60.56
+Sam Hauser,Devin Carter,455,55.305,-5.253,60.56
+Paul George,Devin Carter,455,55.232,-5.325,60.56
+Jordan Walsh,Chris Cenac Jr.,455,55.18,-5.377,60.56
+Paul George,Amari Williams,455,55.054,-5.504,60.56
+Payton Pritchard,Devin Carter,455,54.655,-5.903,60.56
+Payton Pritchard,Chris Cenac Jr.,455,54.626,-5.931,60.56
+Luka Garza,Chris Cenac Jr.,455,54.442,-6.116,60.56
+Jordan Walsh,Devin Carter,455,54.295,-6.262,60.56
+Sam Hauser,Amari Williams,455,54.211,-6.346,60.56
+Mike Conley,Amari Williams,455,53.912,-6.646,60.56
+Hugo Gonzalez,Chris Cenac Jr.,455,53.749,-6.808,60.56
+Jordan Walsh,Amari Williams,455,53.59,-6.967,60.56
+Payton Pritchard,Amari Williams,455,53.51,-7.048,60.56
+Luka Garza,Amari Williams,455,53.364,-7.194,60.56
+Luka Garza,Devin Carter,455,53.17,-7.388,60.56
+Hugo Gonzalez,Devin Carter,455,52.887,-7.671,60.56
+Hugo Gonzalez,Amari Williams,455,52.598,-7.959,60.56
+Ron Harper Jr.,Devin Carter,455,51.911,-8.646,60.56
+Ron Harper Jr.,Chris Cenac Jr.,455,51.297,-9.261,60.56
+Ron Harper Jr.,Amari Williams,455,49.807,-10.75,60.56
+Chris Cenac Jr.,Amari Williams,455,48.765,-11.793,60.56
+Devin Carter,Amari Williams,455,47.175,-13.383,60.56
+Chris Cenac Jr.,Devin Carter,455,46.147,-14.41,60.56
