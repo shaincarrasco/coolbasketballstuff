@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-Craig Porter Jr.,Ernest Udeh Jr.,455,48.334,7.071,41.26
-Jarrett Allen,Craig Porter Jr.,455,46.837,5.574,41.26
-James Harden,Jarrett Allen,455,46.711,5.448,41.26
-Donovan Mitchell,Craig Porter Jr.,455,46.459,5.196,41.26
-Sam Merrill,Craig Porter Jr.,455,46.295,5.032,41.26
-Donovan Mitchell,Jarrett Allen,455,46.226,4.963,41.26
-James Harden,Ernest Udeh Jr.,455,46.207,4.944,41.26
-Khalifa Diop,Ernest Udeh Jr.,455,46.099,4.836,41.26
-James Harden,Craig Porter Jr.,455,45.881,4.618,41.26
-Ernest Udeh Jr.,Nae'Qwan Tomlin,455,45.71,4.447,41.26
-Norchad Omier,Ernest Udeh Jr.,455,45.573,4.31,41.26
-Sam Merrill,Ernest Udeh Jr.,455,45.488,4.225,41.26
-Donovan Mitchell,James Harden,455,45.439,4.176,41.26
-Jarrett Allen,Evan Mobley,455,45.329,4.066,41.26
-Mario Hezonja,Ernest Udeh Jr.,455,45.184,3.921,41.26
-Donovan Mitchell,Ernest Udeh Jr.,455,45.15,3.887,41.26
-Jaylon Tyson,Ernest Udeh Jr.,455,45.069,3.806,41.26
-Tyrese Proctor,Ernest Udeh Jr.,455,44.89,3.627,41.26
-James Harden,Evan Mobley,455,44.873,3.61,41.26
-Jarrett Allen,Ernest Udeh Jr.,455,44.852,3.589,41.26
-Peyton Watson,Ernest Udeh Jr.,455,44.836,3.573,41.26
-Evan Mobley,Ernest Udeh Jr.,455,44.806,3.543,41.26
-Donovan Mitchell,Evan Mobley,455,44.503,3.24,41.26
-Donovan Mitchell,Sam Merrill,455,44.469,3.206,41.26
-James Harden,Sam Merrill,455,44.433,3.17,41.26
-Meleek Thomas,Ernest Udeh Jr.,455,44.418,3.155,41.26
-Jarrett Allen,Sam Merrill,455,44.299,3.036,41.26
-Thomas Bryant,Ernest Udeh Jr.,455,44.275,3.013,41.26
-Evan Mobley,Craig Porter Jr.,455,44.248,2.985,41.26
-Craig Porter Jr.,Nae'Qwan Tomlin,455,44.218,2.955,41.26
-Zack Austin,Ernest Udeh Jr.,455,44.185,2.922,41.26
-Tyrese Proctor,Craig Porter Jr.,455,44.137,2.874,41.26
-Donovan Mitchell,Thomas Bryant,455,43.869,2.606,41.26
-Craig Porter Jr.,Norchad Omier,455,43.851,2.588,41.26
-James Harden,Thomas Bryant,455,43.821,2.558,41.26
-Meleek Thomas,Craig Porter Jr.,455,43.807,2.544,41.26
-James Harden,Nae'Qwan Tomlin,455,43.73,2.467,41.26
-Thomas Bryant,Craig Porter Jr.,455,43.652,2.389,41.26
-James Harden,Peyton Watson,455,43.578,2.315,41.26
-Donovan Mitchell,Peyton Watson,455,43.549,2.286,41.26
-Jaylon Tyson,Craig Porter Jr.,455,43.521,2.258,41.26
-Donovan Mitchell,Meleek Thomas,455,43.519,2.256,41.26
-Peyton Watson,Craig Porter Jr.,455,43.494,2.231,41.26
-Evan Mobley,Sam Merrill,455,43.364,2.101,41.26
-Donovan Mitchell,Nae'Qwan Tomlin,455,43.202,1.939,41.26
-Jarrett Allen,Thomas Bryant,455,43.199,1.936,41.26
-James Harden,Norchad Omier,455,43.181,1.918,41.26
-James Harden,Meleek Thomas,455,43.041,1.778,41.26
-Donovan Mitchell,Tyrese Proctor,455,42.891,1.628,41.26
-Mario Hezonja,Craig Porter Jr.,455,42.875,1.612,41.26
-Donovan Mitchell,Norchad Omier,455,42.82,1.557,41.26
-Jarrett Allen,Peyton Watson,455,42.619,1.356,41.26
-Evan Mobley,Thomas Bryant,455,42.603,1.34,41.26
-James Harden,Tyrese Proctor,455,42.572,1.309,41.26
-James Harden,Mario Hezonja,455,42.567,1.304,41.26
-Donovan Mitchell,Mario Hezonja,455,42.567,1.304,41.26
-Craig Porter Jr.,Zack Austin,455,42.474,1.211,41.26
-Donovan Mitchell,Jaylon Tyson,455,42.427,1.164,41.26
-James Harden,Jaylon Tyson,455,42.252,0.989,41.26
-Peyton Watson,Evan Mobley,455,42.174,0.911,41.26
-Jarrett Allen,Norchad Omier,455,42.134,0.871,41.26
-Jarrett Allen,Nae'Qwan Tomlin,455,42.038,0.775,41.26
-Donovan Mitchell,Zack Austin,455,41.942,0.679,41.26
-James Harden,Zack Austin,455,41.908,0.645,41.26
-Evan Mobley,Nae'Qwan Tomlin,455,41.78,0.517,41.26
-Jarrett Allen,Meleek Thomas,455,41.709,0.446,41.26
-Evan Mobley,Norchad Omier,455,41.674,0.411,41.26
-Jarrett Allen,Tyrese Proctor,455,41.674,0.411,41.26
-Sam Merrill,Nae'Qwan Tomlin,455,41.57,0.307,41.26
-Sam Merrill,Norchad Omier,455,41.504,0.241,41.26
-Sam Merrill,Tyrese Proctor,455,41.372,0.109,41.26
-Jarrett Allen,Mario Hezonja,455,41.287,0.024,41.26
-Sam Merrill,Meleek Thomas,455,41.26,-0.003,41.26
-Sam Merrill,Thomas Bryant,455,41.214,-0.049,41.26
-Peyton Watson,Sam Merrill,455,41.201,-0.062,41.26
-Evan Mobley,Meleek Thomas,455,41.031,-0.232,41.26
-Jarrett Allen,Jaylon Tyson,455,40.869,-0.394,41.26
-Evan Mobley,Mario Hezonja,455,40.554,-0.709,41.26
-Sam Merrill,Mario Hezonja,455,40.439,-0.824,41.26
-Evan Mobley,Tyrese Proctor,455,40.401,-0.862,41.26
-Jarrett Allen,Zack Austin,455,40.361,-0.901,41.26
-Evan Mobley,Jaylon Tyson,455,40.27,-0.993,41.26
-Norchad Omier,Nae'Qwan Tomlin,455,40.228,-1.035,41.26
-Sam Merrill,Jaylon Tyson,455,40.161,-1.101,41.26
-Peyton Watson,Norchad Omier,455,40.121,-1.142,41.26
-Thomas Bryant,Norchad Omier,455,40.052,-1.211,41.26
-Peyton Watson,Thomas Bryant,455,40.032,-1.231,41.26
-Peyton Watson,Nae'Qwan Tomlin,455,39.893,-1.37,41.26
-Tyrese Proctor,Norchad Omier,455,39.819,-1.443,41.26
-Sam Merrill,Zack Austin,455,39.815,-1.448,41.26
-Tyrese Proctor,Nae'Qwan Tomlin,455,39.744,-1.519,41.26
-Meleek Thomas,Tyrese Proctor,455,39.699,-1.564,41.26
-Meleek Thomas,Norchad Omier,455,39.66,-1.603,41.26
-Thomas Bryant,Nae'Qwan Tomlin,455,39.6,-1.663,41.26
-Peyton Watson,Tyrese Proctor,455,39.473,-1.79,41.26
-Evan Mobley,Zack Austin,455,39.465,-1.798,41.26
-Meleek Thomas,Nae'Qwan Tomlin,455,39.415,-1.848,41.26
-Peyton Watson,Meleek Thomas,455,39.347,-1.916,41.26
-Tyrese Proctor,Thomas Bryant,455,39.326,-1.937,41.26
-Peyton Watson,Mario Hezonja,455,39.236,-2.027,41.26
-Mario Hezonja,Nae'Qwan Tomlin,455,39.131,-2.132,41.26
-Mario Hezonja,Norchad Omier,455,39.03,-2.233,41.26
-Jaylon Tyson,Norchad Omier,455,39.017,-2.246,41.26
-Mario Hezonja,Thomas Bryant,455,38.992,-2.271,41.26
-Meleek Thomas,Thomas Bryant,455,38.939,-2.324,41.26
-Tyrese Proctor,Mario Hezonja,455,38.797,-2.466,41.26
-Jaylon Tyson,Nae'Qwan Tomlin,455,38.719,-2.544,41.26
-Peyton Watson,Jaylon Tyson,455,38.652,-2.611,41.26
-Tyrese Proctor,Jaylon Tyson,455,38.629,-2.634,41.26
-Tyrese Proctor,Zack Austin,455,38.503,-2.76,41.26
-Jaylon Tyson,Thomas Bryant,455,38.47,-2.793,41.26
-Meleek Thomas,Mario Hezonja,455,38.459,-2.804,41.26
-Norchad Omier,Zack Austin,455,38.361,-2.902,41.26
-Mario Hezonja,Jaylon Tyson,455,38.257,-3.006,41.26
-Meleek Thomas,Jaylon Tyson,455,38.209,-3.054,41.26
-Zack Austin,Nae'Qwan Tomlin,455,38.14,-3.123,41.26
-Peyton Watson,Zack Austin,455,37.992,-3.271,41.26
-Meleek Thomas,Zack Austin,455,37.967,-3.295,41.26
-Thomas Bryant,Zack Austin,455,37.929,-3.334,41.26
-James Harden,Khalifa Diop,455,37.539,-3.724,41.26
-Mario Hezonja,Zack Austin,455,37.32,-3.943,41.26
-Craig Porter Jr.,Khalifa Diop,455,37.179,-4.084,41.26
-Jaylon Tyson,Zack Austin,455,37.086,-4.177,41.26
-Donovan Mitchell,Khalifa Diop,455,36.831,-4.432,41.26
-Jarrett Allen,Khalifa Diop,455,36.164,-5.099,41.26
-Evan Mobley,Khalifa Diop,455,36.035,-5.228,41.26
-Sam Merrill,Khalifa Diop,455,35.472,-5.791,41.26
-Norchad Omier,Khalifa Diop,455,34.927,-6.336,41.26
-Khalifa Diop,Nae'Qwan Tomlin,455,34.66,-6.603,41.26
-Thomas Bryant,Khalifa Diop,455,34.556,-6.706,41.26
-Peyton Watson,Khalifa Diop,455,34.491,-6.772,41.26
-Tyrese Proctor,Khalifa Diop,455,34.268,-6.995,41.26
-Mario Hezonja,Khalifa Diop,455,33.91,-7.353,41.26
-Meleek Thomas,Khalifa Diop,455,33.685,-7.577,41.26
-Jaylon Tyson,Khalifa Diop,455,33.571,-7.692,41.26
-Zack Austin,Khalifa Diop,455,31.947,-9.316,41.26
+Craig Porter Jr.,Ernest Udeh Jr.,455,50.418,8.326,42.09
+Jarrett Allen,Craig Porter Jr.,455,48.196,6.104,42.09
+Khalifa Diop,Ernest Udeh Jr.,455,47.961,5.87,42.09
+Ernest Udeh Jr.,Nae'Qwan Tomlin,455,47.659,5.567,42.09
+Norchad Omier,Ernest Udeh Jr.,455,47.565,5.473,42.09
+Sam Merrill,Ernest Udeh Jr.,455,47.202,5.11,42.09
+Jarrett Allen,Ernest Udeh Jr.,455,46.986,4.895,42.09
+Sam Merrill,Craig Porter Jr.,455,46.867,4.775,42.09
+Donovan Mitchell,Craig Porter Jr.,455,46.848,4.757,42.09
+Mario Hezonja,Ernest Udeh Jr.,455,46.811,4.719,42.09
+Tyrese Proctor,Ernest Udeh Jr.,455,46.755,4.664,42.09
+Jaylon Tyson,Ernest Udeh Jr.,455,46.61,4.518,42.09
+James Harden,Craig Porter Jr.,455,46.603,4.511,42.09
+James Harden,Jarrett Allen,455,46.591,4.5,42.09
+James Harden,Ernest Udeh Jr.,455,46.585,4.493,42.09
+Evan Mobley,Ernest Udeh Jr.,455,46.471,4.379,42.09
+Thomas Bryant,Ernest Udeh Jr.,455,46.417,4.325,42.09
+Donovan Mitchell,Ernest Udeh Jr.,455,46.397,4.306,42.09
+Jarrett Allen,Evan Mobley,455,46.396,4.304,42.09
+Peyton Watson,Ernest Udeh Jr.,455,46.387,4.295,42.09
+Zack Austin,Ernest Udeh Jr.,455,46.378,4.287,42.09
+Donovan Mitchell,Jarrett Allen,455,46.316,4.224,42.09
+Meleek Thomas,Ernest Udeh Jr.,455,45.864,3.772,42.09
+Donovan Mitchell,James Harden,455,45.802,3.711,42.09
+Jarrett Allen,Sam Merrill,455,45.39,3.298,42.09
+Craig Porter Jr.,Nae'Qwan Tomlin,455,45.214,3.122,42.09
+Evan Mobley,Craig Porter Jr.,455,45.193,3.101,42.09
+Tyrese Proctor,Craig Porter Jr.,455,44.984,2.892,42.09
+Craig Porter Jr.,Norchad Omier,455,44.796,2.704,42.09
+James Harden,Evan Mobley,455,44.767,2.675,42.09
+Thomas Bryant,Craig Porter Jr.,455,44.735,2.643,42.09
+Peyton Watson,Craig Porter Jr.,455,44.638,2.546,42.09
+Donovan Mitchell,Sam Merrill,455,44.569,2.478,42.09
+Donovan Mitchell,Evan Mobley,455,44.558,2.466,42.09
+Jaylon Tyson,Craig Porter Jr.,455,44.518,2.426,42.09
+Jarrett Allen,Thomas Bryant,455,44.507,2.415,42.09
+Meleek Thomas,Craig Porter Jr.,455,44.482,2.391,42.09
+James Harden,Sam Merrill,455,44.404,2.312,42.09
+Evan Mobley,Sam Merrill,455,44.168,2.077,42.09
+Donovan Mitchell,Thomas Bryant,455,44.062,1.97,42.09
+Mario Hezonja,Craig Porter Jr.,455,43.892,1.801,42.09
+Jarrett Allen,Peyton Watson,455,43.798,1.706,42.09
+James Harden,Thomas Bryant,455,43.69,1.598,42.09
+James Harden,Nae'Qwan Tomlin,455,43.654,1.562,42.09
+Evan Mobley,Thomas Bryant,455,43.645,1.553,42.09
+Donovan Mitchell,Peyton Watson,455,43.624,1.532,42.09
+Donovan Mitchell,Meleek Thomas,455,43.514,1.423,42.09
+Craig Porter Jr.,Zack Austin,455,43.461,1.369,42.09
+Donovan Mitchell,Nae'Qwan Tomlin,455,43.439,1.347,42.09
+Jarrett Allen,Nae'Qwan Tomlin,455,43.422,1.33,42.09
+James Harden,Peyton Watson,455,43.383,1.291,42.09
+Jarrett Allen,Norchad Omier,455,43.303,1.212,42.09
+James Harden,Norchad Omier,455,43.055,0.963,42.09
+Peyton Watson,Evan Mobley,455,42.96,0.868,42.09
+Donovan Mitchell,Tyrese Proctor,455,42.834,0.742,42.09
+Jarrett Allen,Tyrese Proctor,455,42.804,0.712,42.09
+Donovan Mitchell,Norchad Omier,455,42.743,0.652,42.09
+James Harden,Meleek Thomas,455,42.691,0.599,42.09
+Jarrett Allen,Meleek Thomas,455,42.63,0.538,42.09
+Sam Merrill,Nae'Qwan Tomlin,455,42.601,0.51,42.09
+Sam Merrill,Thomas Bryant,455,42.561,0.469,42.09
+Evan Mobley,Nae'Qwan Tomlin,455,42.535,0.444,42.09
+Donovan Mitchell,Jaylon Tyson,455,42.51,0.418,42.09
+Donovan Mitchell,Mario Hezonja,455,42.51,0.418,42.09
+James Harden,Tyrese Proctor,455,42.424,0.332,42.09
+Jarrett Allen,Mario Hezonja,455,42.391,0.3,42.09
+Sam Merrill,Norchad Omier,455,42.385,0.293,42.09
+Sam Merrill,Tyrese Proctor,455,42.273,0.182,42.09
+Evan Mobley,Norchad Omier,455,42.255,0.163,42.09
+James Harden,Mario Hezonja,455,42.238,0.146,42.09
+Donovan Mitchell,Zack Austin,455,42.224,0.132,42.09
+James Harden,Jaylon Tyson,455,42.153,0.061,42.09
+Peyton Watson,Sam Merrill,455,42.134,0.042,42.09
+Jarrett Allen,Jaylon Tyson,455,42.054,-0.038,42.09
+Sam Merrill,Meleek Thomas,455,42.02,-0.072,42.09
+James Harden,Zack Austin,455,41.835,-0.257,42.09
+Evan Mobley,Meleek Thomas,455,41.665,-0.426,42.09
+Jarrett Allen,Zack Austin,455,41.655,-0.437,42.09
+Sam Merrill,Mario Hezonja,455,41.433,-0.658,42.09
+Sam Merrill,Jaylon Tyson,455,41.35,-0.741,42.09
+Evan Mobley,Tyrese Proctor,455,41.26,-0.831,42.09
+Evan Mobley,Mario Hezonja,455,41.253,-0.839,42.09
+Evan Mobley,Jaylon Tyson,455,41.169,-0.923,42.09
+Thomas Bryant,Norchad Omier,455,41.144,-0.948,42.09
+Norchad Omier,Nae'Qwan Tomlin,455,41.059,-1.032,42.09
+Thomas Bryant,Nae'Qwan Tomlin,455,41.031,-1.061,42.09
+Sam Merrill,Zack Austin,455,40.996,-1.096,42.09
+Peyton Watson,Thomas Bryant,455,40.988,-1.103,42.09
+Peyton Watson,Nae'Qwan Tomlin,455,40.845,-1.246,42.09
+Peyton Watson,Norchad Omier,455,40.839,-1.253,42.09
+Tyrese Proctor,Norchad Omier,455,40.837,-1.255,42.09
+Tyrese Proctor,Nae'Qwan Tomlin,455,40.834,-1.258,42.09
+Tyrese Proctor,Thomas Bryant,455,40.508,-1.584,42.09
+Meleek Thomas,Tyrese Proctor,455,40.335,-1.757,42.09
+Peyton Watson,Tyrese Proctor,455,40.3,-1.792,42.09
+Evan Mobley,Zack Austin,455,40.262,-1.83,42.09
+Meleek Thomas,Norchad Omier,455,40.209,-1.883,42.09
+Meleek Thomas,Nae'Qwan Tomlin,455,40.207,-1.885,42.09
+Peyton Watson,Meleek Thomas,455,40.177,-1.915,42.09
+Mario Hezonja,Nae'Qwan Tomlin,455,40.166,-1.925,42.09
+Mario Hezonja,Thomas Bryant,455,40.05,-2.042,42.09
+Jaylon Tyson,Nae'Qwan Tomlin,455,40.04,-2.052,42.09
+Jaylon Tyson,Norchad Omier,455,40.038,-2.054,42.09
+Meleek Thomas,Thomas Bryant,455,39.939,-2.153,42.09
+Peyton Watson,Mario Hezonja,455,39.894,-2.198,42.09
+Tyrese Proctor,Jaylon Tyson,455,39.827,-2.264,42.09
+Mario Hezonja,Norchad Omier,455,39.81,-2.282,42.09
+Jaylon Tyson,Thomas Bryant,455,39.745,-2.347,42.09
+Tyrese Proctor,Mario Hezonja,455,39.743,-2.349,42.09
+Zack Austin,Nae'Qwan Tomlin,455,39.585,-2.507,42.09
+Tyrese Proctor,Zack Austin,455,39.558,-2.533,42.09
+Peyton Watson,Jaylon Tyson,455,39.549,-2.543,42.09
+Norchad Omier,Zack Austin,455,39.417,-2.675,42.09
+Mario Hezonja,Jaylon Tyson,455,39.298,-2.794,42.09
+Thomas Bryant,Zack Austin,455,39.267,-2.825,42.09
+Meleek Thomas,Mario Hezonja,455,39.175,-2.917,42.09
+Meleek Thomas,Jaylon Tyson,455,39.144,-2.948,42.09
+Peyton Watson,Zack Austin,455,38.928,-3.164,42.09
+Meleek Thomas,Zack Austin,455,38.84,-3.252,42.09
+Mario Hezonja,Zack Austin,455,38.374,-3.718,42.09
+Jaylon Tyson,Zack Austin,455,38.357,-3.735,42.09
+Craig Porter Jr.,Khalifa Diop,455,37.774,-4.318,42.09
+Jarrett Allen,Khalifa Diop,455,36.896,-5.196,42.09
+James Harden,Khalifa Diop,455,36.59,-5.502,42.09
+Donovan Mitchell,Khalifa Diop,455,36.587,-5.504,42.09
+Evan Mobley,Khalifa Diop,455,36.453,-5.639,42.09
+Sam Merrill,Khalifa Diop,455,35.952,-6.139,42.09
+Norchad Omier,Khalifa Diop,455,35.876,-6.216,42.09
+Khalifa Diop,Nae'Qwan Tomlin,455,35.61,-6.482,42.09
+Thomas Bryant,Khalifa Diop,455,35.506,-6.586,42.09
+Tyrese Proctor,Khalifa Diop,455,34.865,-7.226,42.09
+Peyton Watson,Khalifa Diop,455,34.785,-7.307,42.09
+Mario Hezonja,Khalifa Diop,455,34.533,-7.559,42.09
+Jaylon Tyson,Khalifa Diop,455,34.2,-7.892,42.09
+Meleek Thomas,Khalifa Diop,455,33.913,-8.179,42.09
+Zack Austin,Khalifa Diop,455,33.129,-8.963,42.09
