@@ -1,137 +1,137 @@
 player_a,player_b,n_lineups,mean_fit,synergy,team_mean_fit
-LeBron James,Joel Embiid,455,52.887,10.135,42.75
-LeBron James,Dean Wade,455,52.125,9.374,42.75
-Joel Embiid,Dean Wade,455,51.87,9.119,42.75
-LeBron James,Adem Bona,455,51.261,8.51,42.75
-LeBron James,Jaylen Brown,455,51.015,8.264,42.75
-LeBron James,Ariel Hukporti,455,50.865,8.114,42.75
-Joel Embiid,Jaylen Brown,455,49.961,7.209,42.75
-Joel Embiid,Ariel Hukporti,455,49.931,7.179,42.75
-Joel Embiid,Adem Bona,455,49.887,7.136,42.75
-Jaylen Brown,Dean Wade,455,49.769,7.018,42.75
-LeBron James,Dominick Barlow,455,49.445,6.694,42.75
-Joel Embiid,Dominick Barlow,455,48.667,5.915,42.75
-Dean Wade,Adem Bona,455,48.613,5.862,42.75
-Jaylen Brown,Adem Bona,455,48.459,5.708,42.75
-Dean Wade,Ariel Hukporti,455,48.284,5.533,42.75
-Jaylen Brown,Ariel Hukporti,455,48.193,5.441,42.75
-Tyrese Maxey,LeBron James,455,48.183,5.432,42.75
-LeBron James,Tacko Fall,455,48.062,5.311,42.75
-VJ Edgecombe,LeBron James,455,48.015,5.264,42.75
-LeBron James,Justin Edwards,455,47.706,4.955,42.75
-Tyrese Maxey,Joel Embiid,455,47.678,4.927,42.75
-LeBron James,Jabari Walker,455,47.562,4.811,42.75
-VJ Edgecombe,Joel Embiid,455,47.553,4.802,42.75
-Joel Embiid,Justin Edwards,455,47.446,4.695,42.75
-Tyrese Maxey,Dean Wade,455,47.293,4.542,42.75
-Dean Wade,Dominick Barlow,455,47.203,4.451,42.75
-Tyrese Maxey,Jaylen Brown,455,47.193,4.442,42.75
-Jaylen Brown,Dominick Barlow,455,47.131,4.38,42.75
-Adem Bona,Ariel Hukporti,455,47.115,4.364,42.75
-Joel Embiid,Tacko Fall,455,46.989,4.238,42.75
-VJ Edgecombe,Jaylen Brown,455,46.866,4.114,42.75
-Joel Embiid,Jabari Walker,455,46.777,4.026,42.75
-VJ Edgecombe,Dean Wade,455,46.641,3.889,42.75
-Jaylen Brown,Justin Edwards,455,46.466,3.715,42.75
-Jaylen Brown,Jabari Walker,455,46.233,3.482,42.75
-Tyrese Maxey,Adem Bona,455,46.02,3.269,42.75
-Dean Wade,Tacko Fall,455,45.916,3.165,42.75
-Jaylen Brown,Tacko Fall,455,45.812,3.061,42.75
-Tacko Fall,Ariel Hukporti,455,45.709,2.958,42.75
-Adem Bona,Dominick Barlow,455,45.618,2.867,42.75
-Tyrese Maxey,Ariel Hukporti,455,45.461,2.709,42.75
-VJ Edgecombe,Adem Bona,455,45.318,2.567,42.75
-Dominick Barlow,Ariel Hukporti,455,45.312,2.561,42.75
-LeBron James,Kentavious Caldwell-Pope,455,45.247,2.496,42.75
-Kentavious Caldwell-Pope,Joel Embiid,455,45.048,2.296,42.75
-VJ Edgecombe,Ariel Hukporti,455,45.011,2.26,42.75
-Dean Wade,Justin Edwards,455,44.943,2.192,42.75
-Dean Wade,Jabari Walker,455,44.894,2.143,42.75
-Tyrese Maxey,VJ Edgecombe,455,44.832,2.081,42.75
-Tyrese Maxey,Dominick Barlow,455,44.753,2.002,42.75
-Adem Bona,Justin Edwards,455,44.709,1.958,42.75
-Kentavious Caldwell-Pope,Jaylen Brown,455,44.686,1.934,42.75
-Justin Edwards,Ariel Hukporti,455,44.488,1.736,42.75
-Adem Bona,Tacko Fall,455,44.387,1.635,42.75
-VJ Edgecombe,Dominick Barlow,455,44.079,1.328,42.75
-LeBron James,Anfernee Simons,455,44.041,1.29,42.75
-Tyrese Maxey,Jabari Walker,455,43.969,1.218,42.75
-Jabari Walker,Adem Bona,455,43.943,1.192,42.75
-Anfernee Simons,Joel Embiid,455,43.861,1.11,42.75
-Jabari Walker,Ariel Hukporti,455,43.738,0.987,42.75
-Tyrese Maxey,Justin Edwards,455,43.675,0.924,42.75
-LeBron James,Labaron Philon Jr.,455,43.38,0.629,42.75
-Anfernee Simons,Jaylen Brown,455,43.337,0.585,42.75
-VJ Edgecombe,Jabari Walker,455,43.15,0.399,42.75
-Dominick Barlow,Tacko Fall,455,43.118,0.367,42.75
-VJ Edgecombe,Justin Edwards,455,43.032,0.281,42.75
-Dominick Barlow,Justin Edwards,455,43.022,0.271,42.75
-Jabari Walker,Dominick Barlow,455,42.857,0.106,42.75
-Tyrese Maxey,Tacko Fall,455,42.764,0.012,42.75
-Joel Embiid,Labaron Philon Jr.,455,42.76,0.009,42.75
-Jaylen Brown,Labaron Philon Jr.,455,42.729,-0.022,42.75
-Tyrese Maxey,Kentavious Caldwell-Pope,455,42.648,-0.103,42.75
-Kentavious Caldwell-Pope,Dean Wade,455,42.613,-0.138,42.75
-Kentavious Caldwell-Pope,Adem Bona,455,42.533,-0.218,42.75
-LeBron James,Caleb Love,455,42.425,-0.327,42.75
-VJ Edgecombe,Tacko Fall,455,42.41,-0.341,42.75
-Kentavious Caldwell-Pope,Ariel Hukporti,455,42.221,-0.53,42.75
-Dean Wade,Labaron Philon Jr.,455,42.03,-0.721,42.75
-Jabari Walker,Justin Edwards,455,41.9,-0.851,42.75
-Tyrese Maxey,Anfernee Simons,455,41.897,-0.854,42.75
-VJ Edgecombe,Kentavious Caldwell-Pope,455,41.877,-0.875,42.75
-Joel Embiid,Caleb Love,455,41.844,-0.908,42.75
-Jaylen Brown,Caleb Love,455,41.825,-0.927,42.75
-Anfernee Simons,Dean Wade,455,41.744,-1.007,42.75
-Justin Edwards,Tacko Fall,455,41.714,-1.037,42.75
-Anfernee Simons,Adem Bona,455,41.477,-1.275,42.75
-Jabari Walker,Tacko Fall,455,41.245,-1.506,42.75
-Kentavious Caldwell-Pope,Dominick Barlow,455,41.197,-1.554,42.75
-Tyrese Maxey,Labaron Philon Jr.,455,41.146,-1.605,42.75
-VJ Edgecombe,Anfernee Simons,455,40.962,-1.79,42.75
-Adem Bona,Labaron Philon Jr.,455,40.951,-1.8,42.75
-Labaron Philon Jr.,Ariel Hukporti,455,40.717,-2.034,42.75
-Anfernee Simons,Ariel Hukporti,455,40.713,-2.039,42.75
-Dean Wade,Caleb Love,455,40.534,-2.217,42.75
-Anfernee Simons,Dominick Barlow,455,40.416,-2.335,42.75
-Kentavious Caldwell-Pope,Jabari Walker,455,40.265,-2.486,42.75
-Kentavious Caldwell-Pope,Tacko Fall,455,40.155,-2.596,42.75
-VJ Edgecombe,Labaron Philon Jr.,455,40.098,-2.653,42.75
-Caleb Love,Ariel Hukporti,455,40.098,-2.654,42.75
-Kentavious Caldwell-Pope,Justin Edwards,455,40.018,-2.733,42.75
-Tyrese Maxey,Caleb Love,455,40.004,-2.748,42.75
-Adem Bona,Caleb Love,455,39.71,-3.041,42.75
-Dominick Barlow,Labaron Philon Jr.,455,39.708,-3.043,42.75
-Anfernee Simons,Jabari Walker,455,39.549,-3.202,42.75
-Anfernee Simons,Tacko Fall,455,39.319,-3.432,42.75
-Anfernee Simons,Justin Edwards,455,39.222,-3.529,42.75
-Jabari Walker,Labaron Philon Jr.,455,39.03,-3.721,42.75
-Labaron Philon Jr.,Justin Edwards,455,38.888,-3.863,42.75
-VJ Edgecombe,Caleb Love,455,38.839,-3.912,42.75
-Labaron Philon Jr.,Tacko Fall,455,38.534,-4.217,42.75
-Dominick Barlow,Caleb Love,455,38.431,-4.32,42.75
-Kentavious Caldwell-Pope,Anfernee Simons,455,38.337,-4.415,42.75
-LeBron James,Rayan Rupert,455,38.244,-4.507,42.75
-Kentavious Caldwell-Pope,Labaron Philon Jr.,455,38.23,-4.522,42.75
-Joel Embiid,Rayan Rupert,455,37.837,-4.914,42.75
-Jabari Walker,Caleb Love,455,37.64,-5.111,42.75
-Justin Edwards,Caleb Love,455,37.571,-5.18,42.75
-Anfernee Simons,Labaron Philon Jr.,455,37.455,-5.297,42.75
-Jaylen Brown,Rayan Rupert,455,37.444,-5.308,42.75
-Tacko Fall,Caleb Love,455,37.27,-5.481,42.75
-Kentavious Caldwell-Pope,Caleb Love,455,36.843,-5.908,42.75
-Rayan Rupert,Ariel Hukporti,455,36.828,-5.923,42.75
-Dean Wade,Rayan Rupert,455,36.421,-6.331,42.75
-Anfernee Simons,Caleb Love,455,36.172,-6.58,42.75
-Labaron Philon Jr.,Caleb Love,455,35.895,-6.856,42.75
-Adem Bona,Rayan Rupert,455,35.752,-6.999,42.75
-Tyrese Maxey,Rayan Rupert,455,34.908,-7.843,42.75
-Dominick Barlow,Rayan Rupert,455,34.373,-8.379,42.75
-VJ Edgecombe,Rayan Rupert,455,34.235,-8.516,42.75
-Tacko Fall,Rayan Rupert,455,34.22,-8.531,42.75
-Justin Edwards,Rayan Rupert,455,33.263,-9.488,42.75
-Jabari Walker,Rayan Rupert,455,33.248,-9.503,42.75
-Kentavious Caldwell-Pope,Rayan Rupert,455,32.478,-10.273,42.75
-Anfernee Simons,Rayan Rupert,455,31.809,-10.942,42.75
-Labaron Philon Jr.,Rayan Rupert,455,31.49,-11.261,42.75
-Rayan Rupert,Caleb Love,455,30.335,-12.416,42.75
+LeBron James,Joel Embiid,455,51.973,9.461,42.51
+LeBron James,Dean Wade,455,51.351,8.839,42.51
+Joel Embiid,Dean Wade,455,51.222,8.71,42.51
+LeBron James,Jaylen Brown,455,50.366,7.854,42.51
+LeBron James,Adem Bona,455,50.09,7.579,42.51
+LeBron James,Ariel Hukporti,455,49.994,7.483,42.51
+Joel Embiid,Jaylen Brown,455,49.93,7.418,42.51
+Joel Embiid,Ariel Hukporti,455,49.852,7.34,42.51
+Joel Embiid,Adem Bona,455,49.607,7.095,42.51
+Jaylen Brown,Dean Wade,455,49.196,6.685,42.51
+Joel Embiid,Dominick Barlow,455,48.468,5.956,42.51
+LeBron James,Dominick Barlow,455,48.342,5.83,42.51
+Jaylen Brown,Ariel Hukporti,455,48.313,5.801,42.51
+Jaylen Brown,Adem Bona,455,48.283,5.771,42.51
+Dean Wade,Adem Bona,455,48.13,5.618,42.51
+Dean Wade,Ariel Hukporti,455,48.059,5.547,42.51
+VJ Edgecombe,Joel Embiid,455,47.676,5.164,42.51
+LeBron James,Tacko Fall,455,47.643,5.131,42.51
+Joel Embiid,Justin Edwards,455,47.619,5.107,42.51
+VJ Edgecombe,LeBron James,455,47.438,4.927,42.51
+Tyrese Maxey,LeBron James,455,47.342,4.83,42.51
+Joel Embiid,Tacko Fall,455,47.307,4.795,42.51
+Tyrese Maxey,Joel Embiid,455,47.303,4.791,42.51
+LeBron James,Jabari Walker,455,47.244,4.732,42.51
+LeBron James,Justin Edwards,455,47.197,4.685,42.51
+Joel Embiid,Jabari Walker,455,47.117,4.606,42.51
+Jaylen Brown,Dominick Barlow,455,46.943,4.431,42.51
+Dean Wade,Dominick Barlow,455,46.876,4.364,42.51
+Tyrese Maxey,Jaylen Brown,455,46.748,4.236,42.51
+VJ Edgecombe,Jaylen Brown,455,46.626,4.115,42.51
+VJ Edgecombe,Dean Wade,455,46.56,4.048,42.51
+Jaylen Brown,Tacko Fall,455,46.541,4.03,42.51
+Jaylen Brown,Jabari Walker,455,46.515,4.004,42.51
+Tyrese Maxey,Dean Wade,455,46.504,3.992,42.51
+Jaylen Brown,Justin Edwards,455,46.473,3.961,42.51
+Adem Bona,Ariel Hukporti,455,46.176,3.665,42.51
+Dean Wade,Tacko Fall,455,46.157,3.645,42.51
+Kentavious Caldwell-Pope,Joel Embiid,455,45.236,2.724,42.51
+Tyrese Maxey,Ariel Hukporti,455,45.235,2.723,42.51
+Tyrese Maxey,Adem Bona,455,45.222,2.71,42.51
+Dean Wade,Jabari Walker,455,45.155,2.643,42.51
+VJ Edgecombe,Ariel Hukporti,455,45.125,2.613,42.51
+Dean Wade,Justin Edwards,455,45.045,2.533,42.51
+VJ Edgecombe,Adem Bona,455,45.016,2.504,42.51
+Dominick Barlow,Ariel Hukporti,455,44.999,2.487,42.51
+Tacko Fall,Ariel Hukporti,455,44.998,2.486,42.51
+Justin Edwards,Ariel Hukporti,455,44.997,2.485,42.51
+LeBron James,Kentavious Caldwell-Pope,455,44.71,2.198,42.51
+Adem Bona,Dominick Barlow,455,44.644,2.132,42.51
+Adem Bona,Justin Edwards,455,44.634,2.122,42.51
+Kentavious Caldwell-Pope,Jaylen Brown,455,44.604,2.093,42.51
+Adem Bona,Tacko Fall,455,44.374,1.862,42.51
+Jabari Walker,Ariel Hukporti,455,44.27,1.758,42.51
+Jabari Walker,Adem Bona,455,44.101,1.589,42.51
+Tyrese Maxey,VJ Edgecombe,455,44.028,1.516,42.51
+VJ Edgecombe,Dominick Barlow,455,43.844,1.332,42.51
+Tyrese Maxey,Dominick Barlow,455,43.829,1.317,42.51
+Anfernee Simons,Joel Embiid,455,43.811,1.299,42.51
+Tyrese Maxey,Jabari Walker,455,43.651,1.139,42.51
+LeBron James,Anfernee Simons,455,43.47,0.958,42.51
+VJ Edgecombe,Jabari Walker,455,43.443,0.931,42.51
+Dominick Barlow,Justin Edwards,455,43.242,0.73,42.51
+Anfernee Simons,Jaylen Brown,455,43.221,0.709,42.51
+Jabari Walker,Dominick Barlow,455,43.169,0.657,42.51
+VJ Edgecombe,Justin Edwards,455,43.118,0.606,42.51
+Dominick Barlow,Tacko Fall,455,43.097,0.585,42.51
+Tyrese Maxey,Justin Edwards,455,43.038,0.526,42.51
+VJ Edgecombe,Tacko Fall,455,42.954,0.442,42.51
+Tyrese Maxey,Tacko Fall,455,42.952,0.44,42.51
+Justin Edwards,Tacko Fall,455,42.635,0.123,42.51
+Kentavious Caldwell-Pope,Dean Wade,455,42.602,0.09,42.51
+Jabari Walker,Justin Edwards,455,42.587,0.075,42.51
+Joel Embiid,Labaron Philon Jr.,455,42.576,0.064,42.51
+LeBron James,Labaron Philon Jr.,455,42.516,0.004,42.51
+Kentavious Caldwell-Pope,Adem Bona,455,42.452,-0.06,42.51
+Kentavious Caldwell-Pope,Ariel Hukporti,455,42.349,-0.163,42.51
+Jaylen Brown,Labaron Philon Jr.,455,42.334,-0.178,42.51
+Jabari Walker,Tacko Fall,455,42.296,-0.216,42.51
+Tyrese Maxey,Kentavious Caldwell-Pope,455,41.958,-0.554,42.51
+VJ Edgecombe,Kentavious Caldwell-Pope,455,41.753,-0.759,42.51
+Joel Embiid,Caleb Love,455,41.724,-0.788,42.51
+Dean Wade,Labaron Philon Jr.,455,41.636,-0.876,42.51
+Anfernee Simons,Dean Wade,455,41.568,-0.944,42.51
+Anfernee Simons,Adem Bona,455,41.513,-0.999,42.51
+LeBron James,Caleb Love,455,41.472,-1.04,42.51
+Tyrese Maxey,Anfernee Simons,455,41.332,-1.18,42.51
+Jaylen Brown,Caleb Love,455,41.317,-1.195,42.51
+Kentavious Caldwell-Pope,Dominick Barlow,455,41.201,-1.311,42.51
+Anfernee Simons,Ariel Hukporti,455,41.036,-1.476,42.51
+Kentavious Caldwell-Pope,Tacko Fall,455,40.97,-1.542,42.51
+Kentavious Caldwell-Pope,Jabari Walker,455,40.804,-1.708,42.51
+VJ Edgecombe,Anfernee Simons,455,40.68,-1.831,42.51
+Adem Bona,Labaron Philon Jr.,455,40.525,-1.987,42.51
+Labaron Philon Jr.,Ariel Hukporti,455,40.501,-2.01,42.51
+Anfernee Simons,Dominick Barlow,455,40.482,-2.03,42.51
+Kentavious Caldwell-Pope,Justin Edwards,455,40.257,-2.255,42.51
+Dean Wade,Caleb Love,455,40.236,-2.276,42.51
+Tyrese Maxey,Labaron Philon Jr.,455,40.231,-2.281,42.51
+Anfernee Simons,Tacko Fall,455,40.076,-2.436,42.51
+Caleb Love,Ariel Hukporti,455,39.955,-2.557,42.51
+Anfernee Simons,Jabari Walker,455,39.923,-2.588,42.51
+Adem Bona,Caleb Love,455,39.439,-3.073,42.51
+Anfernee Simons,Justin Edwards,455,39.353,-3.159,42.51
+Tyrese Maxey,Caleb Love,455,39.224,-3.288,42.51
+VJ Edgecombe,Labaron Philon Jr.,455,39.21,-3.302,42.51
+Dominick Barlow,Labaron Philon Jr.,455,39.153,-3.358,42.51
+Jabari Walker,Labaron Philon Jr.,455,39.039,-3.472,42.51
+Labaron Philon Jr.,Tacko Fall,455,38.654,-3.858,42.51
+Labaron Philon Jr.,Justin Edwards,455,38.646,-3.866,42.51
+Kentavious Caldwell-Pope,Anfernee Simons,455,38.384,-4.128,42.51
+Dominick Barlow,Caleb Love,455,38.173,-4.339,42.51
+VJ Edgecombe,Caleb Love,455,38.088,-4.424,42.51
+Kentavious Caldwell-Pope,Labaron Philon Jr.,455,38.021,-4.491,42.51
+Jabari Walker,Caleb Love,455,37.836,-4.675,42.51
+Tacko Fall,Caleb Love,455,37.546,-4.966,42.51
+Justin Edwards,Caleb Love,455,37.43,-5.081,42.51
+Joel Embiid,Rayan Rupert,455,37.169,-5.343,42.51
+Anfernee Simons,Labaron Philon Jr.,455,37.146,-5.366,42.51
+LeBron James,Rayan Rupert,455,36.982,-5.53,42.51
+Kentavious Caldwell-Pope,Caleb Love,455,36.83,-5.682,42.51
+Jaylen Brown,Rayan Rupert,455,36.678,-5.834,42.51
+Rayan Rupert,Ariel Hukporti,455,36.17,-6.341,42.51
+Anfernee Simons,Caleb Love,455,36.051,-6.461,42.51
+Dean Wade,Rayan Rupert,455,35.8,-6.712,42.51
+Labaron Philon Jr.,Caleb Love,455,35.255,-7.256,42.51
+Adem Bona,Rayan Rupert,455,34.867,-7.645,42.51
+Tacko Fall,Rayan Rupert,455,33.982,-8.53,42.51
+Tyrese Maxey,Rayan Rupert,455,33.659,-8.853,42.51
+Dominick Barlow,Rayan Rupert,455,33.502,-9.01,42.51
+VJ Edgecombe,Rayan Rupert,455,33.396,-9.116,42.51
+Jabari Walker,Rayan Rupert,455,33.139,-9.373,42.51
+Justin Edwards,Rayan Rupert,455,32.971,-9.541,42.51
+Kentavious Caldwell-Pope,Rayan Rupert,455,32.249,-10.262,42.51
+Anfernee Simons,Rayan Rupert,455,31.496,-11.016,42.51
+Labaron Philon Jr.,Rayan Rupert,455,30.707,-11.805,42.51
+Rayan Rupert,Caleb Love,455,29.46,-13.052,42.51
